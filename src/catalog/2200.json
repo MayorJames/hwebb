@@ -1,0 +1,217 @@
+{
+ "family": "2200",
+ "nodes": [
+  {
+   "code": "2201",
+   "title": "Getting data in shape",
+   "real": "Data wrangling and data engineering",
+   "blurb": "Collecting, cleaning and moving data.",
+   "buildsOn": [
+    "708"
+   ],
+   "nearby": [
+    "2010"
+   ],
+   "topics": [
+    "where data comes from",
+    "cleaning",
+    "missing values",
+    "combining tables",
+    "formats",
+    "pipelines",
+    "big data tools",
+    "data quality"
+   ]
+  },
+  {
+   "code": "2202",
+   "title": "Showing data",
+   "real": "Data visualization",
+   "blurb": "Charts that tell the truth.",
+   "buildsOn": [
+    "009",
+    "708"
+   ],
+   "nearby": [],
+   "topics": [
+    "choosing a chart",
+    "color and scale",
+    "misleading graphs",
+    "maps",
+    "dashboards",
+    "interactive charts",
+    "storytelling",
+    "accessibility"
+   ]
+  },
+  {
+   "code": "2203",
+   "title": "Learning from examples",
+   "real": "Machine learning",
+   "blurb": "Computers that improve from data instead of rules.",
+   "buildsOn": [
+    "712",
+    "2201"
+   ],
+   "nearby": [],
+   "topics": [
+    "training and testing",
+    "regression",
+    "classification",
+    "decision trees",
+    "clustering",
+    "overfitting",
+    "evaluation",
+    "features"
+   ]
+  },
+  {
+   "code": "2204",
+   "title": "Networks that learn",
+   "real": "Deep learning",
+   "blurb": "Layers of artificial neurons trained on data.",
+   "buildsOn": [
+    "2203",
+    "508"
+   ],
+   "nearby": [],
+   "topics": [
+    "neurons and layers",
+    "backpropagation",
+    "training",
+    "convolutional networks",
+    "sequences",
+    "embeddings",
+    "transformers",
+    "limits"
+   ]
+  },
+  {
+   "code": "2205",
+   "title": "Machines that read and write",
+   "real": "Natural language processing",
+   "blurb": "How computers handle words.",
+   "buildsOn": [
+    "2204"
+   ],
+   "nearby": [
+    "2904"
+   ],
+   "topics": [
+    "tokens",
+    "word meaning",
+    "language models",
+    "translation",
+    "search",
+    "question answering",
+    "summarizing",
+    "speech"
+   ]
+  },
+  {
+   "code": "2206",
+   "title": "Machines that see",
+   "real": "Computer vision",
+   "blurb": "Teaching a computer to understand pictures.",
+   "buildsOn": [
+    "2204"
+   ],
+   "nearby": [],
+   "topics": [
+    "images as numbers",
+    "edges and features",
+    "recognition",
+    "detection",
+    "segmentation",
+    "video",
+    "faces and privacy",
+    "medical images"
+   ]
+  },
+  {
+   "code": "2207",
+   "title": "Learning by trying",
+   "real": "Reinforcement learning",
+   "blurb": "Agents that learn from rewards.",
+   "buildsOn": [
+    "2203"
+   ],
+   "nearby": [
+    "713"
+   ],
+   "topics": [
+    "agents and rewards",
+    "exploration",
+    "value",
+    "policies",
+    "games",
+    "robots",
+    "safety",
+    "human feedback"
+   ]
+  },
+  {
+   "code": "2208",
+   "title": "Making new things",
+   "real": "Generative AI",
+   "blurb": "Models that write, draw and compose.",
+   "buildsOn": [
+    "2204",
+    "2205"
+   ],
+   "nearby": [],
+   "topics": [
+    "how generation works",
+    "text models",
+    "image models",
+    "audio and music",
+    "code",
+    "prompts",
+    "hallucinations",
+    "copyright"
+   ]
+  },
+  {
+   "code": "2209",
+   "title": "Is it fair, safe and true?",
+   "real": "AI ethics, bias and safety",
+   "blurb": "Where AI goes wrong, and who is responsible.",
+   "buildsOn": [
+    "2203"
+   ],
+   "nearby": [
+    "2605"
+   ],
+   "topics": [
+    "bias in data",
+    "fairness measures",
+    "privacy",
+    "transparency",
+    "safety and alignment",
+    "jobs",
+    "deepfakes",
+    "regulation"
+   ]
+  },
+  {
+   "code": "2210",
+   "title": "AI in the world",
+   "real": "Applications of AI",
+   "blurb": "Where AI is used, and where it isn't.",
+   "buildsOn": [
+    "2203"
+   ],
+   "nearby": [],
+   "topics": [
+    "search and ads",
+    "medicine",
+    "science",
+    "transport",
+    "finance",
+    "creative work",
+    "robotics",
+    "the limits"
+   ]
+  }
+ ]
+}

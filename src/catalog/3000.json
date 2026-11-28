@@ -1,0 +1,275 @@
+{
+ "family": "3000",
+ "nodes": [
+  {
+   "code": "3001",
+   "title": "Reading to understand",
+   "real": "Reading strategies",
+   "blurb": "Getting meaning from a page.",
+   "buildsOn": [
+    "001"
+   ],
+   "nearby": [],
+   "topics": [
+    "decoding",
+    "vocabulary",
+    "predicting",
+    "main ideas",
+    "inference",
+    "questions",
+    "summarizing",
+    "reading speed and focus"
+   ]
+  },
+  {
+   "code": "3002",
+   "title": "Words that fit",
+   "real": "Vocabulary and word choice",
+   "blurb": "Picking the right word.",
+   "buildsOn": [
+    "3001"
+   ],
+   "nearby": [
+    "2903"
+   ],
+   "topics": [
+    "word roots",
+    "synonyms",
+    "precision",
+    "connotation",
+    "plain words",
+    "idioms",
+    "jargon",
+    "building vocabulary"
+   ]
+  },
+  {
+   "code": "3003",
+   "title": "Sentences that work",
+   "real": "Grammar and style",
+   "blurb": "Clear, correct and lively sentences.",
+   "buildsOn": [
+    "3002"
+   ],
+   "nearby": [
+    "2904"
+   ],
+   "topics": [
+    "parts of speech",
+    "subjects and verbs",
+    "agreement",
+    "punctuation",
+    "sentence length",
+    "active and passive",
+    "common errors",
+    "style"
+   ]
+  },
+  {
+   "code": "3004",
+   "title": "A paragraph that holds",
+   "real": "Paragraphs and structure",
+   "blurb": "Building a paragraph and joining it to the next.",
+   "buildsOn": [
+    "3003"
+   ],
+   "nearby": [],
+   "topics": [
+    "topic sentences",
+    "support",
+    "examples",
+    "order",
+    "transitions",
+    "unity",
+    "openings and endings",
+    "outlines"
+   ]
+  },
+  {
+   "code": "3005",
+   "title": "An essay with a point",
+   "real": "Essays and argument",
+   "blurb": "Stating a claim and backing it up.",
+   "buildsOn": [
+    "3004"
+   ],
+   "nearby": [
+    "2302"
+   ],
+   "topics": [
+    "finding a thesis",
+    "evidence",
+    "reasoning",
+    "counterarguments",
+    "structure",
+    "introductions",
+    "conclusions",
+    "voice"
+   ]
+  },
+  {
+   "code": "3006",
+   "title": "Explaining clearly",
+   "real": "Technical and professional writing",
+   "blurb": "Emails, reports and instructions people can follow.",
+   "buildsOn": [
+    "3004"
+   ],
+   "nearby": [],
+   "topics": [
+    "audience and purpose",
+    "plain language",
+    "emails",
+    "instructions",
+    "reports",
+    "summaries",
+    "visuals",
+    "accessibility"
+   ]
+  },
+  {
+   "code": "3007",
+   "title": "Telling your own story",
+   "real": "Narrative and personal writing",
+   "blurb": "Writing about what happened to you.",
+   "buildsOn": [
+    "3004"
+   ],
+   "nearby": [],
+   "topics": [
+    "choosing a moment",
+    "scenes",
+    "details",
+    "voice",
+    "reflection",
+    "honesty",
+    "structure",
+    "sharing it"
+   ]
+  },
+  {
+   "code": "3008",
+   "title": "Writing from sources",
+   "real": "Research writing and citation",
+   "blurb": "Finding, using and crediting other people's work.",
+   "buildsOn": [
+    "3005"
+   ],
+   "nearby": [
+    "2311"
+   ],
+   "topics": [
+    "choosing a question",
+    "finding sources",
+    "notes",
+    "quoting and paraphrasing",
+    "citation styles",
+    "plagiarism",
+    "synthesis",
+    "bibliographies"
+   ]
+  },
+  {
+   "code": "3009",
+   "title": "Making it better",
+   "real": "Editing and revision",
+   "blurb": "Rereading, cutting and polishing.",
+   "buildsOn": [
+    "3005"
+   ],
+   "nearby": [],
+   "topics": [
+    "big-picture revision",
+    "paragraph edits",
+    "cutting",
+    "sentence edits",
+    "proofreading",
+    "feedback",
+    "reading aloud",
+    "knowing when to stop"
+   ]
+  },
+  {
+   "code": "3010",
+   "title": "Speaking to a group",
+   "real": "Public speaking",
+   "blurb": "Planning and giving a talk.",
+   "buildsOn": [
+    "3005"
+   ],
+   "nearby": [],
+   "topics": [
+    "purpose and audience",
+    "structure",
+    "openings",
+    "slides",
+    "voice and body",
+    "nerves",
+    "questions",
+    "practice"
+   ]
+  },
+  {
+   "code": "3011",
+   "title": "Persuading",
+   "real": "Rhetoric",
+   "blurb": "The old art of moving people with words.",
+   "buildsOn": [
+    "3005"
+   ],
+   "nearby": [
+    "2302"
+   ],
+   "topics": [
+    "ethos, pathos, logos",
+    "classical rhetoric",
+    "framing",
+    "stories",
+    "style",
+    "speeches",
+    "modern rhetoric",
+    "ethics of persuasion"
+   ]
+  },
+  {
+   "code": "3012",
+   "title": "Listening and conversation",
+   "real": "Listening and discussion",
+   "blurb": "Hearing well and talking together.",
+   "buildsOn": [
+    "3001"
+   ],
+   "nearby": [],
+   "topics": [
+    "active listening",
+    "asking questions",
+    "taking turns",
+    "disagreement",
+    "interviews",
+    "meetings",
+    "difficult conversations",
+    "cross-cultural talk"
+   ]
+  },
+  {
+   "code": "3013",
+   "title": "Writing for the web",
+   "real": "Digital writing",
+   "blurb": "Writing that works on screens.",
+   "buildsOn": [
+    "3006"
+   ],
+   "nearby": [],
+   "topics": [
+    "scanning readers",
+    "headings",
+    "links",
+    "email",
+    "social posts",
+    "searchable titles",
+    "accessibility",
+    "tone online"
+   ]
+  }
+ ]
+}

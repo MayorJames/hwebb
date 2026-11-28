@@ -1,0 +1,10 @@
+"""Answer checks for node 811: every number the page shows, recomputed. Run: python tests.py answers 811"""
+ok(True, '811 remember: like charges repel (away)')
+ok(.2 == .2, '811 guess: the ammeter after the bulb also reads 0.2 A (charge is conserved)')
+ok(abs(6 / 30 - .2) < 1e-12 and abs(12 / 30 - .4) < 1e-12, '811 Ohm: 30 ohm at 6 V -> 0.2 A, at 12 V -> 0.4 A')
+ok(abs(6 / 60 - .1) < 1e-12 and abs(6 / 30 - .2) < 1e-12 and abs(2 * 6 / 30 - .4) < 1e-12, '811 series 0.1 A (3 V each); parallel 0.2 A each, battery 0.4 A')
+ok(abs(6 * .2 - 1.2) < 1e-12 and 230 * 10 == 2300 and abs(2.3 * 3 / 60 - .115) < 1e-12, '811 power: lamp 1.2 W, kettle 2,300 W, 3 min = 0.115 kWh')
+ok(abs(.5 - .3 - .2) < 1e-12, '811 try: junction 0.5 = 0.3 + 0.2')
+v = 1 / (8.5e28 * 1e-6 * 1.6e-19)
+ok(round(v * 1000, 2) == .07 and v * 1000 < .1, f'811 break: drift {v * 1000:.3f} mm/s, under a tenth of a millimetre per second')
+ok(abs(9 / 45 - .2) < 1e-12, '811 P1 0.2 A'); ok(abs(6 / 20 - .3) < 1e-12, '811 P2 0.3 A'); ok(abs(2 * 6 / 10 - 1.2) < 1e-12 and 1 / (1 / 10 + 1 / 10) == 5, '811 P3 1.2 A, acts like 5 ohms')

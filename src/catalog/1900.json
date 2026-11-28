@@ -1,0 +1,283 @@
+{
+ "family": "1900",
+ "nodes": [
+  {
+   "code": "1901",
+   "title": "Eating well",
+   "real": "Nutrition",
+   "blurb": "What food does for the body, and how to eat for health.",
+   "buildsOn": [
+    "006",
+    "008"
+   ],
+   "nearby": [
+    "1703"
+   ],
+   "topics": [
+    "nutrients",
+    "calories",
+    "protein, carbs and fat",
+    "vitamins and minerals",
+    "reading food labels",
+    "diets and patterns",
+    "hydration",
+    "eating through life"
+   ]
+  },
+  {
+   "code": "1902",
+   "title": "Moving well",
+   "real": "Fitness and exercise science",
+   "blurb": "How to get stronger, faster and last longer.",
+   "buildsOn": [
+    "006",
+    "008"
+   ],
+   "nearby": [
+    "1704"
+   ],
+   "topics": [
+    "why exercise",
+    "aerobic fitness",
+    "strength",
+    "flexibility",
+    "warm-up and recovery",
+    "training plans",
+    "heart rate",
+    "exercise through life"
+   ]
+  },
+  {
+   "code": "1903",
+   "title": "Sleeping well",
+   "real": "Sleep and rest",
+   "blurb": "What sleep does, and how to get enough.",
+   "buildsOn": [
+    "006",
+    "008"
+   ],
+   "nearby": [
+    "1705"
+   ],
+   "topics": [
+    "sleep stages",
+    "why we sleep",
+    "body clock",
+    "how much sleep",
+    "sleep habits",
+    "sleep problems",
+    "naps",
+    "dreams"
+   ]
+  },
+  {
+   "code": "1904",
+   "title": "Staying well",
+   "real": "Prevention and checkups",
+   "blurb": "Vaccines, screenings and the habits that prevent illness.",
+   "buildsOn": [
+    "006",
+    "008"
+   ],
+   "nearby": [
+    "1706",
+    "1713"
+   ],
+   "topics": [
+    "hygiene",
+    "vaccines",
+    "checkups",
+    "screening",
+    "dental health",
+    "sun safety",
+    "infection prevention",
+    "travel health"
+   ]
+  },
+  {
+   "code": "1905",
+   "title": "First aid",
+   "real": "First aid and emergencies",
+   "blurb": "What to do in the first few minutes.",
+   "buildsOn": [
+    "006",
+    "008"
+   ],
+   "nearby": [
+    "1702"
+   ],
+   "topics": [
+    "staying calm",
+    "bleeding",
+    "burns",
+    "choking",
+    "CPR",
+    "fractures",
+    "poisoning",
+    "calling for help"
+   ]
+  },
+  {
+   "code": "1906",
+   "title": "Feeling well",
+   "real": "Mental wellbeing",
+   "blurb": "Looking after your mind: stress, mood and support.",
+   "buildsOn": [
+    "006",
+    "008"
+   ],
+   "nearby": [
+    "2401"
+   ],
+   "topics": [
+    "what wellbeing is",
+    "stress",
+    "anxiety",
+    "low mood",
+    "coping skills",
+    "mindfulness",
+    "talking to someone",
+    "getting help"
+   ]
+  },
+  {
+   "code": "1907",
+   "title": "Substances and risk",
+   "real": "Alcohol, drugs and addiction",
+   "blurb": "How substances affect the body, and how dependence works.",
+   "buildsOn": [
+    "006",
+    "008"
+   ],
+   "nearby": [
+    "1709"
+   ],
+   "topics": [
+    "how drugs act",
+    "alcohol",
+    "nicotine",
+    "cannabis",
+    "opioids",
+    "the addiction cycle",
+    "harm reduction",
+    "getting help"
+   ]
+  },
+  {
+   "code": "1908",
+   "title": "Sexual and reproductive health",
+   "real": "Sexual and reproductive health",
+   "blurb": "Bodies, consent, protection and pregnancy.",
+   "buildsOn": [
+    "006",
+    "008"
+   ],
+   "nearby": [
+    "1708"
+   ],
+   "topics": [
+    "puberty",
+    "consent",
+    "contraception",
+    "sexually transmitted infections",
+    "pregnancy",
+    "fertility",
+    "relationships",
+    "where to get care"
+   ]
+  },
+  {
+   "code": "1909",
+   "title": "Growing older well",
+   "real": "Healthy aging",
+   "blurb": "Staying strong, sharp and independent.",
+   "buildsOn": [
+    "006",
+    "008"
+   ],
+   "nearby": [
+    "1708"
+   ],
+   "topics": [
+    "what changes with age",
+    "strength and balance",
+    "memory",
+    "nutrition",
+    "chronic disease",
+    "social connection",
+    "falls",
+    "planning ahead"
+   ]
+  },
+  {
+   "code": "1910",
+   "title": "Safe at work and play",
+   "real": "Injury prevention and ergonomics",
+   "blurb": "Avoiding the injuries that are easy to avoid.",
+   "buildsOn": [
+    "006",
+    "008"
+   ],
+   "nearby": [
+    "1114"
+   ],
+   "topics": [
+    "common injuries",
+    "lifting",
+    "sitting and screens",
+    "sport safety",
+    "helmets and seatbelts",
+    "home hazards",
+    "noise and hearing",
+    "fatigue"
+   ]
+  },
+  {
+   "code": "1911",
+   "title": "Pain and healing",
+   "real": "Pain, injury and recovery",
+   "blurb": "Why things hurt, and how the body heals.",
+   "buildsOn": [
+    "006",
+    "008"
+   ],
+   "nearby": [
+    "1712"
+   ],
+   "topics": [
+    "what pain is",
+    "acute and chronic pain",
+    "sprains and strains",
+    "wound healing",
+    "rest and rehab",
+    "pain relief",
+    "physical therapy",
+    "back pain"
+   ]
+  },
+  {
+   "code": "1912",
+   "title": "Reading health news",
+   "real": "Health literacy",
+   "blurb": "Telling good health advice from bad.",
+   "buildsOn": [
+    "006",
+    "008"
+   ],
+   "nearby": [
+    "705",
+    "1710"
+   ],
+   "topics": [
+    "headlines and studies",
+    "risk in numbers",
+    "correlation and cause",
+    "supplements and fads",
+    "finding a good source",
+    "talking to your doctor",
+    "screening claims",
+    "medical myths"
+   ]
+  }
+ ]
+}

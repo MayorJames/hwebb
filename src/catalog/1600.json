@@ -1,0 +1,301 @@
+{
+ "family": "1600",
+ "nodes": [
+  {
+   "code": "1601",
+   "title": "What counts as alive",
+   "real": "Introduction to biology",
+   "blurb": "The features that every living thing shares.",
+   "buildsOn": [
+    "008"
+   ],
+   "nearby": [
+    "818"
+   ],
+   "topics": [
+    "what life is",
+    "living and non-living",
+    "energy and growth",
+    "the scientific method in biology",
+    "levels of life",
+    "the main groups",
+    "why life is chemistry",
+    "tools of biology"
+   ]
+  },
+  {
+   "code": "1602",
+   "title": "Cells",
+   "real": "Cell biology",
+   "blurb": "The smallest living rooms, and what goes on in them.",
+   "buildsOn": [
+    "1601"
+   ],
+   "nearby": [
+    "1202"
+   ],
+   "topics": [
+    "cells as units of life",
+    "parts of a cell",
+    "membranes",
+    "plant and animal cells",
+    "how cells divide",
+    "cell energy",
+    "how cells talk",
+    "the microscope"
+   ]
+  },
+  {
+   "code": "1603",
+   "title": "Passing it on",
+   "real": "Genetics and heredity",
+   "blurb": "How traits are inherited, from peas to people.",
+   "buildsOn": [
+    "1602",
+    "702"
+   ],
+   "nearby": [],
+   "topics": [
+    "Mendel's peas",
+    "genes and alleles",
+    "dominant and recessive",
+    "Punnett squares",
+    "genes on chromosomes",
+    "mutations",
+    "inheritance in people",
+    "genetic counseling"
+   ]
+  },
+  {
+   "code": "1604",
+   "title": "The code in every cell",
+   "real": "Molecular biology",
+   "blurb": "DNA, RNA and the making of proteins.",
+   "buildsOn": [
+    "1603"
+   ],
+   "nearby": [
+    "1211"
+   ],
+   "topics": [
+    "the structure of DNA",
+    "copying DNA",
+    "RNA",
+    "the genetic code",
+    "making proteins",
+    "controlling genes",
+    "mutations at the molecular level",
+    "how we read DNA"
+   ]
+  },
+  {
+   "code": "1605",
+   "title": "Change over time",
+   "real": "Evolution",
+   "blurb": "How populations change, and why living things fit their world.",
+   "buildsOn": [
+    "1603"
+   ],
+   "nearby": [],
+   "topics": [
+    "variation and heredity",
+    "natural selection",
+    "adaptation",
+    "fossils and common ancestry",
+    "speciation",
+    "sexual selection",
+    "evolution observed",
+    "misconceptions"
+   ]
+  },
+  {
+   "code": "1606",
+   "title": "The tree of life",
+   "real": "Classification and biodiversity",
+   "blurb": "Naming, sorting and counting every kind of life.",
+   "buildsOn": [
+    "1605"
+   ],
+   "nearby": [],
+   "topics": [
+    "naming species",
+    "the tree of life",
+    "bacteria and archaea",
+    "protists and fungi",
+    "plants",
+    "animals",
+    "how many species",
+    "DNA and the tree"
+   ]
+  },
+  {
+   "code": "1607",
+   "title": "Plants",
+   "real": "Botany",
+   "blurb": "Roots, leaves, flowers and how plants live.",
+   "buildsOn": [
+    "1602",
+    "1605"
+   ],
+   "nearby": [],
+   "topics": [
+    "plant parts",
+    "photosynthesis",
+    "water and transport",
+    "flowers and seeds",
+    "plant hormones",
+    "plant defenses",
+    "plant families",
+    "plants and people"
+   ]
+  },
+  {
+   "code": "1608",
+   "title": "Animals",
+   "real": "Zoology",
+   "blurb": "The body plans and lives of animals.",
+   "buildsOn": [
+    "1602",
+    "1605"
+   ],
+   "nearby": [],
+   "topics": [
+    "sponges and jellies",
+    "worms and mollusks",
+    "insects and spiders",
+    "fish",
+    "amphibians and reptiles",
+    "birds",
+    "mammals",
+    "animal senses"
+   ]
+  },
+  {
+   "code": "1609",
+   "title": "Microbes and fungi",
+   "real": "Microbiology",
+   "blurb": "The tiny living things that run the world.",
+   "buildsOn": [
+    "1602",
+    "1606"
+   ],
+   "nearby": [],
+   "topics": [
+    "bacteria",
+    "archaea",
+    "viruses",
+    "protists",
+    "fungi and yeasts",
+    "microbes in soil and sea",
+    "microbes in the body",
+    "antibiotics and resistance"
+   ]
+  },
+  {
+   "code": "1610",
+   "title": "Living things at work",
+   "real": "Organizmal physiology",
+   "blurb": "Breathing, eating, moving and staying in balance.",
+   "buildsOn": [
+    "1602"
+   ],
+   "nearby": [
+    "1211"
+   ],
+   "topics": [
+    "getting energy",
+    "gas exchange",
+    "circulation",
+    "digestion",
+    "water and salt balance",
+    "temperature control",
+    "nerves and hormones",
+    "movement"
+   ]
+  },
+  {
+   "code": "1611",
+   "title": "How animals act",
+   "real": "Animal behavior",
+   "blurb": "Instinct, learning, play and social life.",
+   "buildsOn": [
+    "1608"
+   ],
+   "nearby": [],
+   "topics": [
+    "instinct and learning",
+    "communication",
+    "finding food",
+    "mating",
+    "parenting",
+    "living in groups",
+    "migration",
+    "animal minds"
+   ]
+  },
+  {
+   "code": "1612",
+   "title": "Growing from one cell",
+   "real": "Developmental biology",
+   "blurb": "How an egg becomes a whole organizm.",
+   "buildsOn": [
+    "1603",
+    "1604"
+   ],
+   "nearby": [],
+   "topics": [
+    "fertilization",
+    "cleavage and the embryo",
+    "cell fate",
+    "body plans",
+    "stem cells",
+    "regeneration",
+    "metamorphosis",
+    "aging"
+   ]
+  },
+  {
+   "code": "1613",
+   "title": "Reading whole genomes",
+   "real": "Genomics and bioinformatics",
+   "blurb": "What we learn when we read all of a genome.",
+   "buildsOn": [
+    "1604"
+   ],
+   "nearby": [
+    "712"
+   ],
+   "topics": [
+    "the genome project",
+    "sequencing",
+    "comparing genomes",
+    "genes and variants",
+    "gene expression",
+    "population genetics",
+    "ancient DNA",
+    "personal genomics"
+   ]
+  },
+  {
+   "code": "1614",
+   "title": "Rewriting life",
+   "real": "Biotechnology and genetic engineering",
+   "blurb": "Editing genes, growing cells and making medicines.",
+   "buildsOn": [
+    "1604",
+    "1613"
+   ],
+   "nearby": [],
+   "topics": [
+    "cloning DNA",
+    "GMOs",
+    "CRISPR",
+    "gene therapy",
+    "vaccines and antibodies",
+    "synthetic biology",
+    "biofuels",
+    "ethics"
+   ]
+  }
+ ]
+}

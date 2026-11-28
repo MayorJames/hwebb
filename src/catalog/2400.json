@@ -1,0 +1,299 @@
+{
+ "family": "2400",
+ "nodes": [
+  {
+   "code": "2401",
+   "title": "Why people do what they do",
+   "real": "Introduction to psychology",
+   "blurb": "How the mind and behavior are studied.",
+   "buildsOn": [
+    "005",
+    "707"
+   ],
+   "nearby": [
+    "2304"
+   ],
+   "topics": [
+    "what psychology is",
+    "its history",
+    "methods",
+    "ethics in research",
+    "biology and behavior",
+    "nature and nurture",
+    "the big questions",
+    "careers"
+   ]
+  },
+  {
+   "code": "2402",
+   "title": "Seeing, hearing and sensing",
+   "real": "Sensation and perception",
+   "blurb": "How the senses become an experience.",
+   "buildsOn": [
+    "2401"
+   ],
+   "nearby": [],
+   "topics": [
+    "the senses",
+    "sight",
+    "hearing",
+    "touch and taste",
+    "smell",
+    "attention",
+    "illusions",
+    "how perception is built"
+   ]
+  },
+  {
+   "code": "2403",
+   "title": "Learning from experience",
+   "real": "Learning and conditioning",
+   "blurb": "How habits and associations form.",
+   "buildsOn": [
+    "2401"
+   ],
+   "nearby": [],
+   "topics": [
+    "habituation",
+    "classical conditioning",
+    "operant conditioning",
+    "reward and punishment",
+    "learning by watching",
+    "habits",
+    "extinction",
+    "applications"
+   ]
+  },
+  {
+   "code": "2404",
+   "title": "Remembering and forgetting",
+   "real": "Memory",
+   "blurb": "How we store and recall, and why we get it wrong.",
+   "buildsOn": [
+    "2402",
+    "2403"
+   ],
+   "nearby": [],
+   "topics": [
+    "encoding",
+    "storage",
+    "retrieval",
+    "working memory",
+    "long-term memory",
+    "forgetting",
+    "false memories",
+    "improving memory"
+   ]
+  },
+  {
+   "code": "2405",
+   "title": "Thinking",
+   "real": "Cognition and reasoning",
+   "blurb": "Concepts, language, judgment and problem solving.",
+   "buildsOn": [
+    "2404"
+   ],
+   "nearby": [
+    "2303"
+   ],
+   "topics": [
+    "concepts and categories",
+    "language and thought",
+    "judgment",
+    "decisions",
+    "problem solving",
+    "attention",
+    "expertise",
+    "thinking fast and slow"
+   ]
+  },
+  {
+   "code": "2406",
+   "title": "Feelings",
+   "real": "Emotion",
+   "blurb": "What emotions are, and what they do.",
+   "buildsOn": [
+    "2401"
+   ],
+   "nearby": [],
+   "topics": [
+    "basic emotions",
+    "the body and emotion",
+    "theories of emotion",
+    "expressing feelings",
+    "regulating emotion",
+    "moods",
+    "empathy",
+    "emotion and thought"
+   ]
+  },
+  {
+   "code": "2407",
+   "title": "Growing up",
+   "real": "Developmental psychology",
+   "blurb": "How minds change from infancy to old age.",
+   "buildsOn": [
+    "2403"
+   ],
+   "nearby": [
+    "1708"
+   ],
+   "topics": [
+    "infancy",
+    "attachment",
+    "language growth",
+    "childhood thinking",
+    "adolescence",
+    "adulthood",
+    "aging",
+    "nature and nurture over time"
+   ]
+  },
+  {
+   "code": "2408",
+   "title": "Who we are",
+   "real": "Personality and individual differences",
+   "blurb": "How people differ, and how stable that is.",
+   "buildsOn": [
+    "2401"
+   ],
+   "nearby": [
+    "705"
+   ],
+   "topics": [
+    "traits",
+    "the Big Five",
+    "temperament",
+    "measuring personality",
+    "stability and change",
+    "situations versus traits",
+    "self-concept",
+    "culture"
+   ]
+  },
+  {
+   "code": "2409",
+   "title": "People together",
+   "real": "Social psychology",
+   "blurb": "How others shape what we think and do.",
+   "buildsOn": [
+    "2406"
+   ],
+   "nearby": [],
+   "topics": [
+    "the self among others",
+    "attitudes",
+    "conformity",
+    "obedience",
+    "persuasion",
+    "groups",
+    "prejudice",
+    "helping and harm"
+   ]
+  },
+  {
+   "code": "2410",
+   "title": "When minds struggle",
+   "real": "Abnormal psychology and mental health",
+   "blurb": "What mental illness is, and how it is understood.",
+   "buildsOn": [
+    "2406",
+    "2408"
+   ],
+   "nearby": [],
+   "topics": [
+    "what counts as a disorder",
+    "anxiety",
+    "depression",
+    "bipolar",
+    "schizophrenia",
+    "trauma",
+    "eating disorders",
+    "stigma"
+   ]
+  },
+  {
+   "code": "2411",
+   "title": "Helping minds",
+   "real": "Therapy and treatment",
+   "blurb": "How talk, medicine and support help.",
+   "buildsOn": [
+    "2410"
+   ],
+   "nearby": [],
+   "topics": [
+    "kinds of therapy",
+    "cognitive behavioral therapy",
+    "medicines",
+    "community care",
+    "self-help",
+    "crisis support",
+    "how therapy is tested",
+    "finding help"
+   ]
+  },
+  {
+   "code": "2412",
+   "title": "Motivation and habits",
+   "real": "Motivation and behavior change",
+   "blurb": "Why we start, stop and stick with things.",
+   "buildsOn": [
+    "2403",
+    "2406"
+   ],
+   "nearby": [],
+   "topics": [
+    "needs and drives",
+    "rewards",
+    "goals",
+    "self-control",
+    "habits",
+    "nudges",
+    "procrastination",
+    "lasting change"
+   ]
+  },
+  {
+   "code": "2413",
+   "title": "Intelligence and testing",
+   "real": "Intelligence and psychometrics",
+   "blurb": "What tests measure, and what they can't.",
+   "buildsOn": [
+    "2408"
+   ],
+   "nearby": [
+    "704"
+   ],
+   "topics": [
+    "what intelligence is",
+    "IQ tests",
+    "reliability and validity",
+    "the bell curve",
+    "heredity and environment",
+    "multiple intelligences",
+    "bias in testing",
+    "other abilities"
+   ]
+  },
+  {
+   "code": "2414",
+   "title": "Psychology at work and school",
+   "real": "Applied psychology",
+   "blurb": "Using psychology for teaching, work and health.",
+   "buildsOn": [
+    "2409"
+   ],
+   "nearby": [],
+   "topics": [
+    "educational psychology",
+    "workplace psychology",
+    "health psychology",
+    "sport psychology",
+    "forensic psychology",
+    "design and human factors",
+    "consumer behavior",
+    "community psychology"
+   ]
+  }
+ ]
+}

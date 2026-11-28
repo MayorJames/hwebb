@@ -1,0 +1,297 @@
+{
+ "family": "4000",
+ "nodes": [
+  {
+   "code": "4001",
+   "title": "Who am I?",
+   "real": "Identity",
+   "blurb": "How people come to know who they are.",
+   "buildsOn": [
+    "005"
+   ],
+   "nearby": [
+    "2408",
+    "3803"
+   ],
+   "topics": [
+    "self and others",
+    "roles and labels",
+    "identity and groups",
+    "stories about ourselves",
+    "changing identity",
+    "multiple identities",
+    "identity online",
+    "belonging"
+   ]
+  },
+  {
+   "code": "4002",
+   "title": "Belonging to a people",
+   "real": "Ethnicity and nationality",
+   "blurb": "Peoples, nations and what holds them together.",
+   "buildsOn": [
+    "4001"
+   ],
+   "nearby": [],
+   "topics": [
+    "ethnicity",
+    "nations",
+    "citizenship",
+    "common history",
+    "symbols",
+    "majorities and minorities",
+    "nationalism",
+    "identity politics"
+   ]
+  },
+  {
+   "code": "4003",
+   "title": "Race",
+   "real": "Race and racism",
+   "blurb": "How ideas of race were made, and what they do.",
+   "buildsOn": [
+    "4002"
+   ],
+   "nearby": [],
+   "topics": [
+    "the history of the idea",
+    "race and science",
+    "racism",
+    "slavery and its legacy",
+    "discrimination today",
+    "privilege",
+    "anti-racism",
+    "race in different countries"
+   ]
+  },
+  {
+   "code": "4004",
+   "title": "Gender",
+   "real": "Gender studies",
+   "blurb": "How gender is understood, lived and made into rules.",
+   "buildsOn": [
+    "4001"
+   ],
+   "nearby": [],
+   "topics": [
+    "sex and gender",
+    "gender roles",
+    "history of women's rights",
+    "masculinity",
+    "gender and work",
+    "gender and violence",
+    "nonbinary and trans lives",
+    "gender around the world"
+   ]
+  },
+  {
+   "code": "4005",
+   "title": "Sexuality",
+   "real": "Sexuality and orientation",
+   "blurb": "Attraction, identity and rights.",
+   "buildsOn": [
+    "4001",
+    "4004"
+   ],
+   "nearby": [],
+   "topics": [
+    "orientation",
+    "history of attitudes",
+    "identity",
+    "relationships",
+    "coming out",
+    "law and rights",
+    "religion and sexuality",
+    "health"
+   ]
+  },
+  {
+   "code": "4006",
+   "title": "Bodies and minds",
+   "real": "Disability studies",
+   "blurb": "Disability as difference, and as a social issue.",
+   "buildsOn": [
+    "4001"
+   ],
+   "nearby": [],
+   "topics": [
+    "models of disability",
+    "history",
+    "rights",
+    "accessibility",
+    "chronic illness",
+    "neurodiversity",
+    "independent living",
+    "disability culture"
+   ]
+  },
+  {
+   "code": "4007",
+   "title": "Young and old",
+   "real": "Age and generations",
+   "blurb": "Childhood, youth and old age in society.",
+   "buildsOn": [
+    "4001"
+   ],
+   "nearby": [],
+   "topics": [
+    "childhood",
+    "adolescence",
+    "adulthood",
+    "old age",
+    "generations",
+    "ageism",
+    "youth culture",
+    "aging populations"
+   ]
+  },
+  {
+   "code": "4008",
+   "title": "Indigenous peoples",
+   "real": "Indigenous studies",
+   "blurb": "The first peoples, colonization and renewal.",
+   "buildsOn": [
+    "4002"
+   ],
+   "nearby": [],
+   "topics": [
+    "who is indigenous",
+    "colonization",
+    "land and treaties",
+    "knowledge systems",
+    "language and culture",
+    "rights",
+    "activism",
+    "renewal"
+   ]
+  },
+  {
+   "code": "4009",
+   "title": "Moving between places",
+   "real": "Migration and diaspora",
+   "blurb": "Why people move, and how they belong in new places.",
+   "buildsOn": [
+    "4002"
+   ],
+   "nearby": [
+    "3808"
+   ],
+   "topics": [
+    "why people migrate",
+    "refugees",
+    "assimilation",
+    "diaspora",
+    "borders",
+    "remittances",
+    "second generations",
+    "migration policy"
+   ]
+  },
+  {
+   "code": "4010",
+   "title": "Traditions and festivals",
+   "real": "Folklore and traditions",
+   "blurb": "Customs, holidays and the rituals of daily life.",
+   "buildsOn": [
+    "4002"
+   ],
+   "nearby": [],
+   "topics": [
+    "festivals",
+    "holidays",
+    "rites of passage",
+    "weddings and funerals",
+    "food customs",
+    "dress",
+    "games",
+    "changing traditions"
+   ]
+  },
+  {
+   "code": "4011",
+   "title": "Class and money",
+   "real": "Class and culture",
+   "blurb": "How money shapes taste, habits and chances.",
+   "buildsOn": [
+    "4001"
+   ],
+   "nearby": [
+    "3805"
+   ],
+   "topics": [
+    "what class is",
+    "wealth and income",
+    "class and taste",
+    "education",
+    "work",
+    "mobility",
+    "class and politics",
+    "cultures of poverty and wealth"
+   ]
+  },
+  {
+   "code": "4012",
+   "title": "Pop culture",
+   "real": "Popular culture",
+   "blurb": "Music, fashion, TV and the things everyone talks about.",
+   "buildsOn": [
+    "4010"
+   ],
+   "nearby": [
+    "4101"
+   ],
+   "topics": [
+    "what pop culture is",
+    "music",
+    "fashion",
+    "television",
+    "celebrities",
+    "fan culture",
+    "memes",
+    "global pop"
+   ]
+  },
+  {
+   "code": "4013",
+   "title": "Heritage and memory",
+   "real": "Heritage and collective memory",
+   "blurb": "What a people remembers, and what it forgets.",
+   "buildsOn": [
+    "4010"
+   ],
+   "nearby": [
+    "4209"
+   ],
+   "topics": [
+    "museums",
+    "monuments",
+    "memory and nation",
+    "contested history",
+    "world heritage",
+    "preserving culture",
+    "food and craft heritage",
+    "return of objects"
+   ]
+  },
+  {
+   "code": "4014",
+   "title": "Dress, food and daily things",
+   "real": "Material culture",
+   "blurb": "How the things we use tell a story.",
+   "buildsOn": [
+    "4010"
+   ],
+   "nearby": [],
+   "topics": [
+    "clothes",
+    "food",
+    "housing",
+    "tools",
+    "craft",
+    "markets",
+    "objects as evidence",
+    "consumption"
+   ]
+  }
+ ]
+}

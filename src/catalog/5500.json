@@ -1,0 +1,281 @@
+{
+ "family": "5500",
+ "nodes": [
+  {
+   "code": "5501",
+   "title": "A place to live",
+   "real": "Housing and renting",
+   "blurb": "Finding, renting and settling in.",
+   "buildsOn": [
+    "111"
+   ],
+   "nearby": [],
+   "topics": [
+    "what to look for",
+    "renting",
+    "leases",
+    "deposits",
+    "roommates",
+    "moving in",
+    "landlords",
+    "your rights"
+   ]
+  },
+  {
+   "code": "5502",
+   "title": "Keeping a home",
+   "real": "Cleaning and home maintenance",
+   "blurb": "Keeping a place clean and working.",
+   "buildsOn": [
+    "5501"
+   ],
+   "nearby": [],
+   "topics": [
+    "cleaning basics",
+    "laundry",
+    "kitchen and bath",
+    "pests",
+    "seasonal tasks",
+    "checks and filters",
+    "routines",
+    "organizing"
+   ]
+  },
+  {
+   "code": "5503",
+   "title": "Simple repairs",
+   "real": "Home repair",
+   "blurb": "Fixing the common things that go wrong.",
+   "buildsOn": [
+    "5502"
+   ],
+   "nearby": [
+    "5210"
+   ],
+   "topics": [
+    "tools",
+    "leaks and clogs",
+    "walls and paint",
+    "doors and windows",
+    "electrical safety",
+    "appliances",
+    "when to call a pro",
+    "costs"
+   ]
+  },
+  {
+   "code": "5504",
+   "title": "Building and DIY",
+   "real": "Do-it-yourself projects",
+   "blurb": "Shelves, painting and small builds.",
+   "buildsOn": [
+    "5503"
+   ],
+   "nearby": [],
+   "topics": [
+    "planning",
+    "measuring",
+    "tools",
+    "materials",
+    "assembling",
+    "painting",
+    "flooring",
+    "safety"
+   ]
+  },
+  {
+   "code": "5505",
+   "title": "Water, power and heat",
+   "real": "Utilities at home",
+   "blurb": "What comes into the house, and what it costs.",
+   "buildsOn": [
+    "5502"
+   ],
+   "nearby": [
+    "1105"
+   ],
+   "topics": [
+    "water",
+    "electricity",
+    "gas",
+    "heating and cooling",
+    "internet",
+    "bills",
+    "saving energy",
+    "safety"
+   ]
+  },
+  {
+   "code": "5506",
+   "title": "Pets",
+   "real": "Pet care",
+   "blurb": "Feeding, training and keeping animals healthy.",
+   "buildsOn": [
+    "111"
+   ],
+   "nearby": [
+    "1608"
+   ],
+   "topics": [
+    "choosing a pet",
+    "food",
+    "training",
+    "health",
+    "vets",
+    "exercise",
+    "grooming",
+    "saying goodbye"
+   ]
+  },
+  {
+   "code": "5507",
+   "title": "Babies and small children",
+   "real": "Parenting young children",
+   "blurb": "The first years.",
+   "buildsOn": [
+    "111"
+   ],
+   "nearby": [
+    "2407"
+   ],
+   "topics": [
+    "newborns",
+    "feeding",
+    "sleep",
+    "health",
+    "play",
+    "talking",
+    "safety",
+    "discipline"
+   ]
+  },
+  {
+   "code": "5508",
+   "title": "Teens and growing up",
+   "real": "Parenting older children and teens",
+   "blurb": "Helping kids become independent.",
+   "buildsOn": [
+    "111"
+   ],
+   "nearby": [
+    "2407"
+   ],
+   "topics": [
+    "school years",
+    "friendships",
+    "rules",
+    "screens",
+    "independence",
+    "talking about hard things",
+    "mental health",
+    "leaving home"
+   ]
+  },
+  {
+   "code": "5509",
+   "title": "Friends and partners",
+   "real": "Friendship and relationships",
+   "blurb": "Building and keeping close relationships.",
+   "buildsOn": [
+    "111"
+   ],
+   "nearby": [
+    "2409"
+   ],
+   "topics": [
+    "friendship",
+    "trust",
+    "dating",
+    "commitment",
+    "communication",
+    "boundaries",
+    "breakups",
+    "support"
+   ]
+  },
+  {
+   "code": "5510",
+   "title": "Talking through conflict",
+   "real": "Conflict resolution",
+   "blurb": "Disagreeing without wrecking things.",
+   "buildsOn": [
+    "111"
+   ],
+   "nearby": [
+    "3012"
+   ],
+   "topics": [
+    "what causes conflict",
+    "listening",
+    "saying what you need",
+    "anger",
+    "compromise",
+    "apologizing",
+    "mediation",
+    "knowing when to walk away"
+   ]
+  },
+  {
+   "code": "5511",
+   "title": "Caring for older people",
+   "real": "Eldercare",
+   "blurb": "Helping parents and relatives as they age.",
+   "buildsOn": [
+    "111"
+   ],
+   "nearby": [
+    "1909"
+   ],
+   "topics": [
+    "what changes",
+    "home support",
+    "care homes",
+    "money and legal matters",
+    "health care",
+    "dementia",
+    "caregiver stress",
+    "end of life"
+   ]
+  },
+  {
+   "code": "5512",
+   "title": "Moving and organizing",
+   "real": "Moving and household organization",
+   "blurb": "Packing, moving and keeping order.",
+   "buildsOn": [
+    "5502"
+   ],
+   "nearby": [],
+   "topics": [
+    "planning a move",
+    "packing",
+    "costs",
+    "settling in",
+    "decluttering",
+    "storage",
+    "paperwork",
+    "routines"
+   ]
+  },
+  {
+   "code": "5513",
+   "title": "Being ready",
+   "real": "Home safety and emergency preparedness",
+   "blurb": "Preparing for fire, storms and power cuts.",
+   "buildsOn": [
+    "5502"
+   ],
+   "nearby": [],
+   "topics": [
+    "smoke and CO alarms",
+    "fire plans",
+    "first aid kits",
+    "storms",
+    "floods",
+    "power cuts",
+    "emergency supplies",
+    "staying informed"
+   ]
+  }
+ ]
+}

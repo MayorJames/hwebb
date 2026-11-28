@@ -1,0 +1,268 @@
+{
+ "family": "4400",
+ "nodes": [
+  {
+   "code": "4401",
+   "title": "After Rome",
+   "real": "The early Middle Ages",
+   "blurb": "Europe from the fall of Rome to about 1000.",
+   "buildsOn": [
+    "4309"
+   ],
+   "nearby": [],
+   "topics": [
+    "the fall of Rome",
+    "the Germanic kingdoms",
+    "the church",
+    "Charlemagne",
+    "the Vikings",
+    "feudalism",
+    "monks",
+    "daily life"
+   ]
+  },
+  {
+   "code": "4402",
+   "title": "Byzantium and the caliphates",
+   "real": "Byzantium and the Islamic world",
+   "blurb": "Two great powers and their learning.",
+   "buildsOn": [
+    "4401"
+   ],
+   "nearby": [
+    "2707"
+   ],
+   "topics": [
+    "Byzantium",
+    "the rise of Islam",
+    "the caliphates",
+    "Baghdad",
+    "science and translation",
+    "trade",
+    "the Crusades",
+    "Islamic Spain"
+   ]
+  },
+  {
+   "code": "4403",
+   "title": "Medieval Europe",
+   "real": "High and late medieval Europe",
+   "blurb": "Castles, cathedrals, towns and plague.",
+   "buildsOn": [
+    "4401"
+   ],
+   "nearby": [],
+   "topics": [
+    "manors and peasants",
+    "towns and guilds",
+    "cathedrals",
+    "universities",
+    "the church",
+    "kings and law",
+    "the Black Death",
+    "the end of the era"
+   ]
+  },
+  {
+   "code": "4404",
+   "title": "China, Korea and Japan",
+   "real": "East Asia, 600 to 1600",
+   "blurb": "Tang, Song, Ming, and neighbors.",
+   "buildsOn": [
+    "4306"
+   ],
+   "nearby": [],
+   "topics": [
+    "the Tang",
+    "the Song",
+    "Korea",
+    "Japan's court and samurai",
+    "the Mongols in China",
+    "the Ming",
+    "Zheng He",
+    "printing and gunpowder"
+   ]
+  },
+  {
+   "code": "4405",
+   "title": "India and Southeast Asia",
+   "real": "South and Southeast Asia",
+   "blurb": "Kingdoms, trade and religions.",
+   "buildsOn": [
+    "4305"
+   ],
+   "nearby": [],
+   "topics": [
+    "the Guptas",
+    "Chola and southern kingdoms",
+    "Delhi sultans",
+    "Angkor",
+    "Srivijaya",
+    "the spice trade",
+    "Islam and Hinduism",
+    "art and temples"
+   ]
+  },
+  {
+   "code": "4406",
+   "title": "Africa's kingdoms and trade",
+   "real": "West and East African kingdoms",
+   "blurb": "Ghana, Mali, Songhai and the Swahili coast.",
+   "buildsOn": [
+    "4311"
+   ],
+   "nearby": [],
+   "topics": [
+    "the trans-Saharan trade",
+    "Ghana",
+    "Mali and Mansa Musa",
+    "Songhai",
+    "Swahili city-states",
+    "Great Zimbabwe",
+    "Ethiopia",
+    "Islam and Christianity"
+   ]
+  },
+  {
+   "code": "4407",
+   "title": "The Mongols",
+   "real": "The Mongol empire",
+   "blurb": "The largest land empire in history.",
+   "buildsOn": [
+    "4404"
+   ],
+   "nearby": [],
+   "topics": [
+    "the steppe",
+    "Genghis Khan",
+    "conquest",
+    "governing",
+    "the Pax Mongolica",
+    "Kublai Khan",
+    "the Black Death",
+    "the end of the empire"
+   ]
+  },
+  {
+   "code": "4408",
+   "title": "Aztecs, Maya and Inca",
+   "real": "The Americas before Columbus",
+   "blurb": "Great states of the Americas.",
+   "buildsOn": [
+    "4310"
+   ],
+   "nearby": [],
+   "topics": [
+    "the Maya",
+    "the Aztecs",
+    "Tenochtitlan",
+    "the Inca",
+    "roads and records",
+    "farming",
+    "religion",
+    "North American peoples"
+   ]
+  },
+  {
+   "code": "4409",
+   "title": "Renaissance and Reformation",
+   "real": "The Renaissance and Reformation",
+   "blurb": "New art, printing and a split in the church.",
+   "buildsOn": [
+    "4403"
+   ],
+   "nearby": [],
+   "topics": [
+    "Italian city-states",
+    "humanism",
+    "art and science",
+    "printing",
+    "the Reformation",
+    "wars of religion",
+    "the Counter-Reformation",
+    "courts and patrons"
+   ]
+  },
+  {
+   "code": "4410",
+   "title": "Exploration and encounter",
+   "real": "The Age of Exploration",
+   "blurb": "Ships, empires and the meeting of worlds.",
+   "buildsOn": [
+    "4409"
+   ],
+   "nearby": [],
+   "topics": [
+    "navigation",
+    "Portugal and Spain",
+    "Columbus",
+    "conquest of the Americas",
+    "the Columbian exchange",
+    "Asia by sea",
+    "colonies",
+    "disease and slavery"
+   ]
+  },
+  {
+   "code": "4411",
+   "title": "Empires of the early modern world",
+   "real": "Ottoman, Safavid, Mughal and Ming empires",
+   "blurb": "Gunpowder empires and their courts.",
+   "buildsOn": [
+    "4402",
+    "4404"
+   ],
+   "nearby": [],
+   "topics": [
+    "the Ottomans",
+    "the Safavids",
+    "the Mughals",
+    "Ming and Qing",
+    "Russia",
+    "Tokugawa Japan",
+    "trade",
+    "culture and art"
+   ]
+  },
+  {
+   "code": "4412",
+   "title": "The Atlantic world",
+   "real": "The Atlantic world and slavery",
+   "blurb": "Trade, plantations and the people carried across the ocean.",
+   "buildsOn": [
+    "4410"
+   ],
+   "nearby": [],
+   "topics": [
+    "triangular trade",
+    "plantations",
+    "the slave trade",
+    "enslaved lives",
+    "resistance",
+    "abolition",
+    "the economy",
+    "legacies"
+   ]
+  },
+  {
+   "code": "4413",
+   "title": "Science and Enlightenment",
+   "real": "The Scientific Revolution and Enlightenment",
+   "blurb": "New ways of knowing about nature and society.",
+   "buildsOn": [
+    "4409"
+   ],
+   "nearby": [],
+   "topics": [
+    "Copernicus",
+    "Galileo",
+    "Newton",
+    "scientific societies",
+    "the Enlightenment",
+    "reason and rights",
+    "salons and print",
+    "critics"
+   ]
+  }
+ ]
+}

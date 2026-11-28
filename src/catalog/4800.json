@@ -1,0 +1,292 @@
+{
+ "family": "4800",
+ "nodes": [
+  {
+   "code": "4801",
+   "title": "Making marks",
+   "real": "Drawing basics",
+   "blurb": "Lines, shapes and learning to see.",
+   "buildsOn": [
+    "001"
+   ],
+   "nearby": [],
+   "topics": [
+    "lines",
+    "shapes",
+    "contour",
+    "shading",
+    "proportion",
+    "drawing from life",
+    "drawing from imagination",
+    "sketching"
+   ]
+  },
+  {
+   "code": "4802",
+   "title": "Light and form",
+   "real": "Value, light and form",
+   "blurb": "How light makes things look solid.",
+   "buildsOn": [
+    "4801",
+    "301"
+   ],
+   "nearby": [],
+   "topics": [
+    "light and shadow",
+    "value",
+    "form",
+    "texture",
+    "cast shadows",
+    "reflected light",
+    "chiaroscuro",
+    "drawing in tone"
+   ]
+  },
+  {
+   "code": "4803",
+   "title": "Color",
+   "real": "Color theory",
+   "blurb": "How colors mix, match and clash.",
+   "buildsOn": [
+    "4801"
+   ],
+   "nearby": [
+    "813"
+   ],
+   "topics": [
+    "the color wheel",
+    "hue, value, saturation",
+    "mixing",
+    "harmony",
+    "contrast",
+    "color and mood",
+    "color in light"
+   ]
+  },
+  {
+   "code": "4804",
+   "title": "Arranging a picture",
+   "real": "Composition",
+   "blurb": "Where to put things so a picture works.",
+   "buildsOn": [
+    "4801"
+   ],
+   "nearby": [],
+   "topics": [
+    "the frame",
+    "balance",
+    "focal point",
+    "the rule of thirds",
+    "leading lines",
+    "space",
+    "rhythm",
+    "breaking the rules"
+   ]
+  },
+  {
+   "code": "4805",
+   "title": "Perspective",
+   "real": "Perspective drawing",
+   "blurb": "Making flat paper look deep.",
+   "buildsOn": [
+    "4802",
+    "308"
+   ],
+   "nearby": [],
+   "topics": [
+    "the horizon",
+    "one-point perspective",
+    "two-point perspective",
+    "foreshortening",
+    "atmospheric perspective",
+    "drawing buildings",
+    "curves in perspective",
+    "breaking the rules"
+   ]
+  },
+  {
+   "code": "4806",
+   "title": "Paint",
+   "real": "Painting",
+   "blurb": "Watercolor, oil, acrylic and what each does.",
+   "buildsOn": [
+    "4803"
+   ],
+   "nearby": [],
+   "topics": [
+    "brushes and paints",
+    "watercolor",
+    "acrylic",
+    "oil",
+    "mixing paint",
+    "underpainting",
+    "layers",
+    "finishing"
+   ]
+  },
+  {
+   "code": "4807",
+   "title": "Shapes in space",
+   "real": "Sculpture",
+   "blurb": "Making forms you can walk around.",
+   "buildsOn": [
+    "4802"
+   ],
+   "nearby": [],
+   "topics": [
+    "forms and mass",
+    "clay",
+    "carving",
+    "casting",
+    "assemblage",
+    "installation",
+    "scale",
+    "display"
+   ]
+  },
+  {
+   "code": "4808",
+   "title": "Prints and layers",
+   "real": "Printmaking",
+   "blurb": "Stamping, etching and repeating an image.",
+   "buildsOn": [
+    "4804"
+   ],
+   "nearby": [],
+   "topics": [
+    "relief printing",
+    "linocut",
+    "screenprint",
+    "etching",
+    "lithography",
+    "editions",
+    "color layers",
+    "digital printing"
+   ]
+  },
+  {
+   "code": "4809",
+   "title": "Capturing light",
+   "real": "Photography",
+   "blurb": "Cameras, exposure and seeing like a photographer.",
+   "buildsOn": [
+    "4804"
+   ],
+   "nearby": [
+    "813"
+   ],
+   "topics": [
+    "how a camera works",
+    "exposure",
+    "aperture and shutter",
+    "light",
+    "composition",
+    "portraits",
+    "editing",
+    "photo history"
+   ]
+  },
+  {
+   "code": "4810",
+   "title": "Pictures that move",
+   "real": "Animation",
+   "blurb": "From flipbooks to digital worlds.",
+   "buildsOn": [
+    "4804"
+   ],
+   "nearby": [],
+   "topics": [
+    "how motion fools the eye",
+    "flipbooks",
+    "hand-drawn animation",
+    "stop-motion",
+    "timing and weight",
+    "3D animation",
+    "storytelling",
+    "software"
+   ]
+  },
+  {
+   "code": "4811",
+   "title": "Art on screens",
+   "real": "Digital art",
+   "blurb": "Drawing and painting with computers.",
+   "buildsOn": [
+    "4806"
+   ],
+   "nearby": [],
+   "topics": [
+    "tablets and tools",
+    "layers",
+    "brushes",
+    "vector and pixel",
+    "3D art",
+    "texture and color",
+    "AI and art",
+    "sharing work"
+   ]
+  },
+  {
+   "code": "4812",
+   "title": "Art through time",
+   "real": "Art history",
+   "blurb": "The story of images from cave walls to museums.",
+   "buildsOn": [
+    "4806"
+   ],
+   "nearby": [],
+   "topics": [
+    "prehistoric art",
+    "ancient Egypt, Greece and Rome",
+    "medieval art",
+    "the Renaissance",
+    "Baroque to Romanticism",
+    "Impressionism to modernism",
+    "contemporary art",
+    "global art"
+   ]
+  },
+  {
+   "code": "4813",
+   "title": "Looking at art",
+   "real": "Art appreciation and criticism",
+   "blurb": "How to look, describe and judge a work.",
+   "buildsOn": [
+    "4812"
+   ],
+   "nearby": [
+    "2610"
+   ],
+   "topics": [
+    "looking closely",
+    "describing",
+    "context",
+    "meaning",
+    "styles",
+    "judging",
+    "museums",
+    "talking about art"
+   ]
+  },
+  {
+   "code": "4814",
+   "title": "Art of the world",
+   "real": "World art traditions",
+   "blurb": "Art from Africa, Asia, the Americas and the Pacific.",
+   "buildsOn": [
+    "4812"
+   ],
+   "nearby": [],
+   "topics": [
+    "African art",
+    "Chinese painting",
+    "Japanese prints",
+    "Islamic art",
+    "Indian art",
+    "Indigenous art of the Americas",
+    "Pacific art",
+    "art and trade"
+   ]
+  }
+ ]
+}

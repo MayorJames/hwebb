@@ -1,0 +1,248 @@
+{
+ "family": "4300",
+ "nodes": [
+  {
+   "code": "4301",
+   "title": "Before writing",
+   "real": "Prehistory",
+   "blurb": "The long story of people before records.",
+   "buildsOn": [
+    "001",
+    "003"
+   ],
+   "nearby": [
+    "3810"
+   ],
+   "topics": [
+    "the Paleolithic",
+    "stone tools",
+    "fire",
+    "art",
+    "hunting and gathering",
+    "spread across the world",
+    "the Ice Age",
+    "the first towns"
+   ]
+  },
+  {
+   "code": "4302",
+   "title": "The first farmers",
+   "real": "The Neolithic revolution",
+   "blurb": "How farming changed everything.",
+   "buildsOn": [
+    "4301"
+   ],
+   "nearby": [],
+   "topics": [
+    "domestication",
+    "first crops",
+    "first villages",
+    "pottery",
+    "trade",
+    "inequality",
+    "disease",
+    "the spread of farming"
+   ]
+  },
+  {
+   "code": "4303",
+   "title": "Mesopotamia",
+   "real": "Sumer, Akkad and Babylon",
+   "blurb": "The land between the rivers, and the first cities.",
+   "buildsOn": [
+    "4302"
+   ],
+   "nearby": [],
+   "topics": [
+    "Sumerian cities",
+    "cuneiform",
+    "temples",
+    "kings",
+    "Babylon",
+    "laws",
+    "math and astronomy",
+    "trade"
+   ]
+  },
+  {
+   "code": "4304",
+   "title": "Egypt",
+   "real": "Ancient Egypt",
+   "blurb": "The Nile and the pharaohs.",
+   "buildsOn": [
+    "4302"
+   ],
+   "nearby": [],
+   "topics": [
+    "the Nile",
+    "Old, Middle and New Kingdoms",
+    "pharaohs",
+    "pyramids",
+    "religion",
+    "writing",
+    "daily life",
+    "foreign contact"
+   ]
+  },
+  {
+   "code": "4305",
+   "title": "The Indus and early India",
+   "real": "The Indus valley and early India",
+   "blurb": "Cities of the Indus, and what followed.",
+   "buildsOn": [
+    "4302"
+   ],
+   "nearby": [],
+   "topics": [
+    "Harappa and Mohenjo-daro",
+    "planning and trade",
+    "the end of the cities",
+    "the Vedic age",
+    "early kingdoms",
+    "Buddhism and Jainism",
+    "Maurya empire",
+    "trade routes"
+   ]
+  },
+  {
+   "code": "4306",
+   "title": "Early China",
+   "real": "Shang to Han",
+   "blurb": "China from the first dynasties to the Han empire.",
+   "buildsOn": [
+    "4302"
+   ],
+   "nearby": [],
+   "topics": [
+    "Shang",
+    "Zhou",
+    "Confucius and Laozi",
+    "the first emperor",
+    "Han",
+    "the Silk Road",
+    "inventions",
+    "daily life"
+   ]
+  },
+  {
+   "code": "4307",
+   "title": "The Greek world",
+   "real": "Ancient Greece",
+   "blurb": "City-states, philosophers and the first democracy.",
+   "buildsOn": [
+    "4303"
+   ],
+   "nearby": [],
+   "topics": [
+    "the Minoans",
+    "city-states",
+    "Athens and Sparta",
+    "democracy",
+    "the Persian wars",
+    "philosophy and theater",
+    "Alexander",
+    "the Hellenistic world"
+   ]
+  },
+  {
+   "code": "4308",
+   "title": "Persia and its neighbors",
+   "real": "The Persian and West Asian empires",
+   "blurb": "The first world empires.",
+   "buildsOn": [
+    "4303"
+   ],
+   "nearby": [],
+   "topics": [
+    "Assyria",
+    "Babylon revived",
+    "Cyrus and Persia",
+    "governing an empire",
+    "Zoroastrianism",
+    "roads",
+    "the Parthians",
+    "wars with Greece"
+   ]
+  },
+  {
+   "code": "4309",
+   "title": "Rome",
+   "real": "Rome: republic to empire",
+   "blurb": "From a small city to a Mediterranean empire.",
+   "buildsOn": [
+    "4307"
+   ],
+   "nearby": [],
+   "topics": [
+    "the founding",
+    "the republic",
+    "Punic wars",
+    "Caesar",
+    "Augustus",
+    "the empire",
+    "daily life",
+    "the fall in the West"
+   ]
+  },
+  {
+   "code": "4310",
+   "title": "The Americas before 1492",
+   "real": "Early Americas",
+   "blurb": "Olmec, Maya, Andean and North American peoples.",
+   "buildsOn": [
+    "4302"
+   ],
+   "nearby": [],
+   "topics": [
+    "first peoples",
+    "Olmec",
+    "Maya",
+    "Teotihuacan",
+    "Andean cultures",
+    "mound builders",
+    "trade",
+    "farming"
+   ]
+  },
+  {
+   "code": "4311",
+   "title": "Africa: Nubia to Axum",
+   "real": "Ancient Africa",
+   "blurb": "Kush, Axum and the Sahel.",
+   "buildsOn": [
+    "4304"
+   ],
+   "nearby": [],
+   "topics": [
+    "Nubia and Kush",
+    "Carthage",
+    "the Sahara trade",
+    "Axum",
+    "Bantu migrations",
+    "Great Zimbabwe",
+    "iron",
+    "trade"
+   ]
+  },
+  {
+   "code": "4312",
+   "title": "Steppes and exchange",
+   "real": "Nomads and trade networks",
+   "blurb": "Horse peoples, sea voyagers and the roads between.",
+   "buildsOn": [
+    "4303"
+   ],
+   "nearby": [],
+   "topics": [
+    "the steppe",
+    "horses",
+    "the Silk Road",
+    "sea trade",
+    "Phoenicians",
+    "the Indian Ocean",
+    "spread of ideas",
+    "contact and disease"
+   ]
+  }
+ ]
+}

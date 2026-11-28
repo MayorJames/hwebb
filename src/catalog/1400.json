@@ -1,0 +1,227 @@
+{
+ "family": "1400",
+ "nodes": [
+  {
+   "code": "1401",
+   "title": "How nature fits together",
+   "real": "Ecology and ecosystems",
+   "blurb": "Food webs, cycles and the balance of living things.",
+   "buildsOn": [
+    "006",
+    "009"
+   ],
+   "nearby": [
+    "1601",
+    "1605"
+   ],
+   "topics": [
+    "populations",
+    "food webs",
+    "energy flow",
+    "nutrient cycles",
+    "biomes",
+    "succession",
+    "species interactions",
+    "ecosystem services"
+   ]
+  },
+  {
+   "code": "1402",
+   "title": "Energy for everything",
+   "real": "Energy and the environment",
+   "blurb": "The costs and benefits of each energy source.",
+   "buildsOn": [
+    "006",
+    "009"
+   ],
+   "nearby": [
+    "803",
+    "1105"
+   ],
+   "topics": [
+    "energy use around the world",
+    "fossil fuel impacts",
+    "renewable sources",
+    "nuclear power",
+    "energy storage",
+    "efficiency",
+    "energy and development",
+    "transition paths"
+   ]
+  },
+  {
+   "code": "1403",
+   "title": "Dirty air, water and ground",
+   "real": "Pollution and environmental health",
+   "blurb": "What gets into our air, water and food, and what it does.",
+   "buildsOn": [
+    "1401"
+   ],
+   "nearby": [
+    "1206"
+   ],
+   "topics": [
+    "air pollution",
+    "water pollution",
+    "soil contamination",
+    "plastics",
+    "noise and light",
+    "toxins and health",
+    "measuring pollution",
+    "cleaning up"
+   ]
+  },
+  {
+   "code": "1404",
+   "title": "Warming world",
+   "real": "Climate change and its impacts",
+   "blurb": "What is changing, why, and what follows.",
+   "buildsOn": [
+    "1307"
+   ],
+   "nearby": [],
+   "topics": [
+    "the evidence",
+    "causes",
+    "sea level",
+    "extreme weather",
+    "ecosystems and species",
+    "food and water",
+    "people and migration",
+    "tipping points"
+   ]
+  },
+  {
+   "code": "1405",
+   "title": "Cutting emissions and adapting",
+   "real": "Climate solutions",
+   "blurb": "Mitigation, adaptation and the choices societies face.",
+   "buildsOn": [
+    "1404",
+    "1402"
+   ],
+   "nearby": [
+    "3305"
+   ],
+   "topics": [
+    "cutting emissions",
+    "carbon pricing",
+    "clean power",
+    "transport and buildings",
+    "farming and land use",
+    "carbon removal",
+    "adapting to change",
+    "climate justice"
+   ]
+  },
+  {
+   "code": "1406",
+   "title": "Life on the edge",
+   "real": "Biodiversity and conservation",
+   "blurb": "Why species vanish, and how to keep them.",
+   "buildsOn": [
+    "1401"
+   ],
+   "nearby": [
+    "1606"
+   ],
+   "topics": [
+    "what is biodiversity",
+    "extinction",
+    "habitat loss",
+    "invasive species",
+    "protected areas",
+    "restoration",
+    "wildlife trade",
+    "community conservation"
+   ]
+  },
+  {
+   "code": "1407",
+   "title": "Waste and what to do with it",
+   "real": "Waste and the circular economy",
+   "blurb": "From trash to resources.",
+   "buildsOn": [
+    "1403"
+   ],
+   "nearby": [],
+   "topics": [
+    "what we throw away",
+    "landfills",
+    "recycling",
+    "composting",
+    "incineration",
+    "the circular economy",
+    "e-waste",
+    "reducing at the source"
+   ]
+  },
+  {
+   "code": "1408",
+   "title": "Using the land and sea wisely",
+   "real": "Natural resource management",
+   "blurb": "Forests, fisheries, water and fair sharing.",
+   "buildsOn": [
+    "1401",
+    "1406"
+   ],
+   "nearby": [],
+   "topics": [
+    "forests",
+    "fisheries",
+    "water management",
+    "rangelands",
+    "common resources",
+    "permits and quotas",
+    "indigenous stewardship",
+    "monitoring"
+   ]
+  },
+  {
+   "code": "1409",
+   "title": "Cities and the environment",
+   "real": "Urban sustainability",
+   "blurb": "Making dense places clean, cool and fair.",
+   "buildsOn": [
+    "1402",
+    "1403"
+   ],
+   "nearby": [
+    "3906"
+   ],
+   "topics": [
+    "urban heat",
+    "transit",
+    "green buildings",
+    "urban water",
+    "urban nature",
+    "food in cities",
+    "waste in cities",
+    "resilient cities"
+   ]
+  },
+  {
+   "code": "1410",
+   "title": "Sustainable development",
+   "real": "Sustainability and development",
+   "blurb": "Meeting needs today without spending tomorrow.",
+   "buildsOn": [
+    "1404",
+    "1408"
+   ],
+   "nearby": [
+    "3310"
+   ],
+   "topics": [
+    "the idea",
+    "the SDGs",
+    "planetary boundaries",
+    "footprints and accounting",
+    "poverty and environment",
+    "population and consumption",
+    "green growth debates",
+    "governing the commons"
+   ]
+  }
+ ]
+}

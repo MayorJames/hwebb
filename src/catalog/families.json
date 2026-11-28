@@ -1,0 +1,592 @@
+[
+ {
+  "code": "000",
+  "name": "Symbols and reasoning",
+  "short": "Symbols and reasoning",
+  "theme": "The Harbor",
+  "hue": 205,
+  "kit": "harbor",
+  "tiny": "Symbols",
+  "realm": 0
+ },
+ {
+  "code": "100",
+  "name": "Number and arithmetic",
+  "short": "Number",
+  "theme": "The Market",
+  "hue": 160,
+  "kit": "market",
+  "tiny": "Number",
+  "realm": 0
+ },
+ {
+  "code": "200",
+  "name": "Algebra and functions",
+  "short": "Algebra",
+  "theme": "The Workshop",
+  "hue": 120,
+  "kit": "workshop",
+  "tiny": "Algebra",
+  "realm": 0
+ },
+ {
+  "code": "300",
+  "name": "Shape and space",
+  "short": "Shape and space",
+  "theme": "The Surveyor's Field",
+  "hue": 85,
+  "kit": "field",
+  "tiny": "Shape",
+  "realm": 0
+ },
+ {
+  "code": "400",
+  "name": "Calculus",
+  "short": "Calculus",
+  "theme": "The Waterworks",
+  "hue": 20,
+  "kit": null,
+  "tiny": "Calculus",
+  "realm": 0
+ },
+ {
+  "code": "500",
+  "name": "Advanced calculus",
+  "short": "Advanced calculus",
+  "theme": "The Weather Station",
+  "hue": 350,
+  "kit": "station",
+  "tiny": "More calculus",
+  "realm": 0
+ },
+ {
+  "code": "600",
+  "name": "Linear algebra and discrete math",
+  "short": "Linear algebra",
+  "theme": "The Rail Yard",
+  "hue": 290,
+  "kit": null,
+  "tiny": "Linear algebra",
+  "realm": 0
+ },
+ {
+  "code": "700",
+  "name": "Chance and data",
+  "short": "Chance and data",
+  "theme": "The County Fair",
+  "hue": 320,
+  "kit": "fair",
+  "tiny": "Chance",
+  "realm": 0
+ },
+ {
+  "code": "800",
+  "name": "Classical physics and engineering",
+  "short": "Physics and engineering",
+  "theme": "The Machine Shop",
+  "hue": 45,
+  "kit": "shop",
+  "tiny": "Physics",
+  "realm": 1
+ },
+ {
+  "code": "900",
+  "name": "Modern physics",
+  "short": "Modern physics",
+  "theme": "The Observatory",
+  "hue": 265,
+  "kit": null,
+  "tiny": "Modern physics",
+  "realm": 1
+ },
+ {
+  "code": "1000",
+  "name": "Higher mathematics",
+  "short": "Higher math",
+  "theme": "The Study",
+  "hue": 212,
+  "kit": null,
+  "tiny": "Higher math",
+  "realm": 0
+ },
+ {
+  "code": "1100",
+  "name": "Engineering and technology",
+  "short": "Engineering",
+  "theme": "The Works",
+  "hue": 22,
+  "kit": null,
+  "tiny": "Engineering",
+  "realm": 1
+ },
+ {
+  "code": "1200",
+  "name": "Chemistry",
+  "short": "Chemistry",
+  "theme": "The Laboratory",
+  "hue": 153,
+  "kit": null,
+  "tiny": "Chemistry",
+  "realm": 2
+ },
+ {
+  "code": "1300",
+  "name": "Earth science",
+  "short": "Earth science",
+  "theme": "The Quarry",
+  "hue": 168,
+  "kit": null,
+  "tiny": "Earth",
+  "realm": 2
+ },
+ {
+  "code": "1400",
+  "name": "Environment and sustainability",
+  "short": "Environment",
+  "theme": "The Wetland",
+  "hue": 182,
+  "kit": null,
+  "tiny": "Environment",
+  "realm": 2
+ },
+ {
+  "code": "1500",
+  "name": "Astronomy and space",
+  "short": "Astronomy",
+  "theme": "The Star Deck",
+  "hue": 197,
+  "kit": null,
+  "tiny": "Astronomy",
+  "realm": 2
+ },
+ {
+  "code": "1600",
+  "name": "Life science",
+  "short": "Life science",
+  "theme": "The Greenhouse",
+  "hue": 113,
+  "kit": null,
+  "tiny": "Biology",
+  "realm": 3
+ },
+ {
+  "code": "1700",
+  "name": "Human body and medicine",
+  "short": "Body and medicine",
+  "theme": "The Clinic",
+  "hue": 128,
+  "kit": null,
+  "tiny": "Medicine",
+  "realm": 3
+ },
+ {
+  "code": "1800",
+  "name": "Food, farming and nature",
+  "short": "Farming and food",
+  "theme": "The Farm",
+  "hue": 142,
+  "kit": null,
+  "tiny": "Farming",
+  "realm": 3
+ },
+ {
+  "code": "1900",
+  "name": "Health and wellbeing",
+  "short": "Health",
+  "theme": "The Track",
+  "hue": 157,
+  "kit": null,
+  "tiny": "Health",
+  "realm": 3
+ },
+ {
+  "code": "2000",
+  "name": "Programming and software",
+  "short": "Programming",
+  "theme": "The Terminal",
+  "hue": 224,
+  "kit": null,
+  "tiny": "Coding",
+  "realm": 4
+ },
+ {
+  "code": "2100",
+  "name": "Computer systems and networks",
+  "short": "Systems and networks",
+  "theme": "The Server Room",
+  "hue": 240,
+  "kit": null,
+  "tiny": "Networks",
+  "realm": 4
+ },
+ {
+  "code": "2200",
+  "name": "AI and data science",
+  "short": "AI and data",
+  "theme": "The Data Lab",
+  "hue": 256,
+  "kit": null,
+  "tiny": "AI and data",
+  "realm": 4
+ },
+ {
+  "code": "2300",
+  "name": "Thinking and knowing",
+  "short": "Thinking and knowing",
+  "theme": "The Thinking Room",
+  "hue": 248,
+  "kit": null,
+  "tiny": "Thinking",
+  "realm": 5
+ },
+ {
+  "code": "2400",
+  "name": "Psychology",
+  "short": "Psychology",
+  "theme": "The Observation Room",
+  "hue": 257,
+  "kit": null,
+  "tiny": "Psychology",
+  "realm": 5
+ },
+ {
+  "code": "2500",
+  "name": "Brain and behavior",
+  "short": "Brain",
+  "theme": "The Brain Lab",
+  "hue": 266,
+  "kit": null,
+  "tiny": "Brain",
+  "realm": 5
+ },
+ {
+  "code": "2600",
+  "name": "Philosophy",
+  "short": "Philosophy",
+  "theme": "The Porch",
+  "hue": 274,
+  "kit": null,
+  "tiny": "Philosophy",
+  "realm": 5
+ },
+ {
+  "code": "2700",
+  "name": "Religion and belief",
+  "short": "Religion",
+  "theme": "The Temple Steps",
+  "hue": 283,
+  "kit": null,
+  "tiny": "Religion",
+  "realm": 5
+ },
+ {
+  "code": "2800",
+  "name": "Education and learning",
+  "short": "Education",
+  "theme": "The Classroom",
+  "hue": 292,
+  "kit": null,
+  "tiny": "Education",
+  "realm": 5
+ },
+ {
+  "code": "2900",
+  "name": "Language science",
+  "short": "Linguistics",
+  "theme": "The Word Mill",
+  "hue": 278,
+  "kit": null,
+  "tiny": "Linguistics",
+  "realm": 6
+ },
+ {
+  "code": "3000",
+  "name": "Reading, writing and speaking",
+  "short": "Writing",
+  "theme": "The Writing Desk",
+  "hue": 293,
+  "kit": null,
+  "tiny": "Writing",
+  "realm": 6
+ },
+ {
+  "code": "3100",
+  "name": "Literature and storytelling",
+  "short": "Literature",
+  "theme": "The Library",
+  "hue": 307,
+  "kit": null,
+  "tiny": "Literature",
+  "realm": 6
+ },
+ {
+  "code": "3200",
+  "name": "World languages",
+  "short": "World languages",
+  "theme": "The Phrasebook",
+  "hue": 322,
+  "kit": null,
+  "tiny": "Languages",
+  "realm": 6
+ },
+ {
+  "code": "3300",
+  "name": "Economics",
+  "short": "Economics",
+  "theme": "The Exchange",
+  "hue": 338,
+  "kit": null,
+  "tiny": "Economics",
+  "realm": 7
+ },
+ {
+  "code": "3400",
+  "name": "Business and management",
+  "short": "Business",
+  "theme": "The Office",
+  "hue": 344,
+  "kit": null,
+  "tiny": "Business",
+  "realm": 7
+ },
+ {
+  "code": "3500",
+  "name": "Government and politics",
+  "short": "Politics",
+  "theme": "The Town Hall",
+  "hue": 349,
+  "kit": null,
+  "tiny": "Politics",
+  "realm": 7
+ },
+ {
+  "code": "3600",
+  "name": "Law and justice",
+  "short": "Law",
+  "theme": "The Courthouse",
+  "hue": 354,
+  "kit": null,
+  "tiny": "Law",
+  "realm": 7
+ },
+ {
+  "code": "3700",
+  "name": "War, peace and security",
+  "short": "War and peace",
+  "theme": "The War Room",
+  "hue": 0,
+  "kit": null,
+  "tiny": "War and peace",
+  "realm": 7
+ },
+ {
+  "code": "3800",
+  "name": "Sociology and anthropology",
+  "short": "Society",
+  "theme": "The Village Green",
+  "hue": 6,
+  "kit": null,
+  "tiny": "Sociology",
+  "realm": 7
+ },
+ {
+  "code": "3900",
+  "name": "Geography and places",
+  "short": "Geography",
+  "theme": "The Map Room",
+  "hue": 11,
+  "kit": null,
+  "tiny": "Geography",
+  "realm": 7
+ },
+ {
+  "code": "4000",
+  "name": "Culture and identity",
+  "short": "Culture",
+  "theme": "The Festival Street",
+  "hue": 16,
+  "kit": null,
+  "tiny": "Culture",
+  "realm": 7
+ },
+ {
+  "code": "4100",
+  "name": "Communication and media",
+  "short": "Media",
+  "theme": "The Newsroom",
+  "hue": 22,
+  "kit": null,
+  "tiny": "Media",
+  "realm": 7
+ },
+ {
+  "code": "4200",
+  "name": "Doing history",
+  "short": "Doing history",
+  "theme": "The Archive",
+  "hue": 28,
+  "kit": null,
+  "tiny": "Method",
+  "realm": 8
+ },
+ {
+  "code": "4300",
+  "name": "The ancient world",
+  "short": "Ancient world",
+  "theme": "The Dig Site",
+  "hue": 37,
+  "kit": null,
+  "tiny": "Ancient",
+  "realm": 8
+ },
+ {
+  "code": "4400",
+  "name": "Medieval and early modern world",
+  "short": "Medieval to 1800",
+  "theme": "The Castle Road",
+  "hue": 46,
+  "kit": null,
+  "tiny": "Medieval",
+  "realm": 8
+ },
+ {
+  "code": "4500",
+  "name": "The modern world",
+  "short": "Modern world",
+  "theme": "The Factory Town",
+  "hue": 54,
+  "kit": null,
+  "tiny": "Modern",
+  "realm": 8
+ },
+ {
+  "code": "4600",
+  "name": "Regions and peoples",
+  "short": "Regions",
+  "theme": "The Crossroads",
+  "hue": 63,
+  "kit": null,
+  "tiny": "Regions",
+  "realm": 8
+ },
+ {
+  "code": "4700",
+  "name": "Histories of ideas and things",
+  "short": "History of things",
+  "theme": "The Museum",
+  "hue": 72,
+  "kit": null,
+  "tiny": "Ideas",
+  "realm": 8
+ },
+ {
+  "code": "4800",
+  "name": "Visual arts",
+  "short": "Visual arts",
+  "theme": "The Studio",
+  "hue": 313,
+  "kit": null,
+  "tiny": "Art",
+  "realm": 9
+ },
+ {
+  "code": "4900",
+  "name": "Design and architecture",
+  "short": "Design",
+  "theme": "The Drafting Room",
+  "hue": 324,
+  "kit": null,
+  "tiny": "Design",
+  "realm": 9
+ },
+ {
+  "code": "5000",
+  "name": "Music",
+  "short": "Music",
+  "theme": "The Concert Hall",
+  "hue": 335,
+  "kit": null,
+  "tiny": "Music",
+  "realm": 9
+ },
+ {
+  "code": "5100",
+  "name": "Performing arts and film",
+  "short": "Stage and film",
+  "theme": "The Theatre",
+  "hue": 346,
+  "kit": null,
+  "tiny": "Stage",
+  "realm": 9
+ },
+ {
+  "code": "5200",
+  "name": "Crafts and making",
+  "short": "Crafts",
+  "theme": "The Craft Shed",
+  "hue": 357,
+  "kit": null,
+  "tiny": "Crafts",
+  "realm": 9
+ },
+ {
+  "code": "5300",
+  "name": "Food and cooking",
+  "short": "Cooking",
+  "theme": "The Kitchen",
+  "hue": 63,
+  "kit": null,
+  "tiny": "Cooking",
+  "realm": 10
+ },
+ {
+  "code": "5400",
+  "name": "Money and personal finance",
+  "short": "Personal money",
+  "theme": "The Bank Counter",
+  "hue": 72,
+  "kit": null,
+  "tiny": "Money",
+  "realm": 10
+ },
+ {
+  "code": "5500",
+  "name": "Home and family",
+  "short": "Home and family",
+  "theme": "The Home",
+  "hue": 81,
+  "kit": null,
+  "tiny": "Home",
+  "realm": 10
+ },
+ {
+  "code": "5600",
+  "name": "Work and career",
+  "short": "Work",
+  "theme": "The Workplace",
+  "hue": 89,
+  "kit": null,
+  "tiny": "Work",
+  "realm": 10
+ },
+ {
+  "code": "5700",
+  "name": "Sports, games and play",
+  "short": "Sports and games",
+  "theme": "The Playing Field",
+  "hue": 98,
+  "kit": null,
+  "tiny": "Play",
+  "realm": 10
+ },
+ {
+  "code": "5800",
+  "name": "Outdoors and travel",
+  "short": "Outdoors",
+  "theme": "The Trailhead",
+  "hue": 107,
+  "kit": null,
+  "tiny": "Outdoors",
+  "realm": 10
+ }
+]

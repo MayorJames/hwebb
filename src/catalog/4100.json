@@ -1,0 +1,299 @@
+{
+ "family": "4100",
+ "nodes": [
+  {
+   "code": "4101",
+   "title": "How messages travel",
+   "real": "Communication theory",
+   "blurb": "Who says what to whom, and what gets through.",
+   "buildsOn": [
+    "001"
+   ],
+   "nearby": [],
+   "topics": [
+    "the communication model",
+    "noise",
+    "meaning",
+    "channels",
+    "verbal and nonverbal",
+    "interpersonal",
+    "mass communication",
+    "digital change"
+   ]
+  },
+  {
+   "code": "4102",
+   "title": "News and reporting",
+   "real": "Journalism",
+   "blurb": "Finding out what happened and telling the public.",
+   "buildsOn": [
+    "4101"
+   ],
+   "nearby": [],
+   "topics": [
+    "what is news",
+    "sources",
+    "interviews",
+    "writing a story",
+    "objectivity",
+    "investigation",
+    "local news",
+    "ethics"
+   ]
+  },
+  {
+   "code": "4103",
+   "title": "Checking the facts",
+   "real": "Fact-checking and verification",
+   "blurb": "How to find out whether something is true.",
+   "buildsOn": [
+    "4102"
+   ],
+   "nearby": [
+    "2311"
+   ],
+   "topics": [
+    "claims",
+    "tracing sources",
+    "images and video",
+    "numbers",
+    "experts",
+    "corrections",
+    "tools",
+    "working under pressure"
+   ]
+  },
+  {
+   "code": "4104",
+   "title": "Telling stories with pictures and sound",
+   "real": "Photography and audio storytelling",
+   "blurb": "Images, sound and video as ways to tell it.",
+   "buildsOn": [
+    "4101"
+   ],
+   "nearby": [],
+   "topics": [
+    "photojournalism",
+    "documentary",
+    "podcasting",
+    "video",
+    "editing",
+    "ethics of images",
+    "archives",
+    "audience"
+   ]
+  },
+  {
+   "code": "4105",
+   "title": "Selling attention",
+   "real": "Advertising and persuasion",
+   "blurb": "How ads work and what they do to us.",
+   "buildsOn": [
+    "4101"
+   ],
+   "nearby": [
+    "2409"
+   ],
+   "topics": [
+    "history of advertising",
+    "brands",
+    "appeals",
+    "targeting",
+    "influencers",
+    "ads online",
+    "regulation",
+    "resisting persuasion"
+   ]
+  },
+  {
+   "code": "4106",
+   "title": "Radio, TV and film",
+   "real": "Broadcast media",
+   "blurb": "How mass media took over the 20th century.",
+   "buildsOn": [
+    "4101"
+   ],
+   "nearby": [],
+   "topics": [
+    "the telegraph and radio",
+    "television",
+    "cinema",
+    "news on air",
+    "sitcoms and soaps",
+    "public broadcasting",
+    "streaming",
+    "regulation"
+   ]
+  },
+  {
+   "code": "4107",
+   "title": "Social media",
+   "real": "Social media",
+   "blurb": "Platforms, feeds and what they do to us.",
+   "buildsOn": [
+    "4101"
+   ],
+   "nearby": [
+    "2105"
+   ],
+   "topics": [
+    "how platforms work",
+    "feeds and algorithms",
+    "influencers",
+    "communities",
+    "attention",
+    "harassment",
+    "politics online",
+    "design choices"
+   ]
+  },
+  {
+   "code": "4108",
+   "title": "Who owns the news",
+   "real": "Media economics and ownership",
+   "blurb": "Money, power and what gets reported.",
+   "buildsOn": [
+    "4102"
+   ],
+   "nearby": [
+    "3306"
+   ],
+   "topics": [
+    "business models",
+    "ownership",
+    "concentration",
+    "ad revenue",
+    "public funding",
+    "local news decline",
+    "press freedom",
+    "media and democracy"
+   ]
+  },
+  {
+   "code": "4109",
+   "title": "Spin and propaganda",
+   "real": "Propaganda and public relations",
+   "blurb": "Managing the message.",
+   "buildsOn": [
+    "4105"
+   ],
+   "nearby": [],
+   "topics": [
+    "what propaganda is",
+    "history of propaganda",
+    "public relations",
+    "framing",
+    "spin",
+    "censorship",
+    "state media",
+    "recognizing it"
+   ]
+  },
+  {
+   "code": "4110",
+   "title": "Libraries and information",
+   "real": "Library and information science",
+   "blurb": "Organizing and finding knowledge.",
+   "buildsOn": [
+    "4101"
+   ],
+   "nearby": [],
+   "topics": [
+    "what libraries do",
+    "cataloging",
+    "classification",
+    "archives",
+    "reference",
+    "open access",
+    "digital libraries",
+    "information ethics"
+   ]
+  },
+  {
+   "code": "4111",
+   "title": "Finding things",
+   "real": "Search and information retrieval",
+   "blurb": "How search engines find what you want.",
+   "buildsOn": [
+    "4110"
+   ],
+   "nearby": [
+    "2201"
+   ],
+   "topics": [
+    "indexing",
+    "ranking",
+    "keywords",
+    "relevance",
+    "searching well",
+    "search quality",
+    "recommendation",
+    "the search business"
+   ]
+  },
+  {
+   "code": "4112",
+   "title": "Privacy and surveillance",
+   "real": "Privacy and surveillance",
+   "blurb": "Who watches, and what they know.",
+   "buildsOn": [
+    "4107"
+   ],
+   "nearby": [
+    "3613"
+   ],
+   "topics": [
+    "what privacy is",
+    "data trails",
+    "cameras and tracking",
+    "governments",
+    "companies",
+    "encryption",
+    "consent",
+    "protecting yourself"
+   ]
+  },
+  {
+   "code": "4113",
+   "title": "Misinformation",
+   "real": "Misinformation and media literacy",
+   "blurb": "False claims, how they spread, and how to resist them.",
+   "buildsOn": [
+    "4103"
+   ],
+   "nearby": [
+    "2311"
+   ],
+   "topics": [
+    "lies and mistakes",
+    "why they spread",
+    "conspiracy theories",
+    "deepfakes",
+    "echo chambers",
+    "media literacy",
+    "platform responses",
+    "fixing it together"
+   ]
+  },
+  {
+   "code": "4114",
+   "title": "Games as media",
+   "real": "Video games and interactive media",
+   "blurb": "Stories and worlds you play inside.",
+   "buildsOn": [
+    "4106"
+   ],
+   "nearby": [],
+   "topics": [
+    "history of games",
+    "genres",
+    "stories in games",
+    "game design",
+    "communities",
+    "esports",
+    "effects of games",
+    "games and learning"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,297 @@
+{
+ "family": "5000",
+ "nodes": [
+  {
+   "code": "5001",
+   "title": "Beat and rhythm",
+   "real": "Rhythm",
+   "blurb": "Pulse, time and patterns in time.",
+   "buildsOn": [
+    "006",
+    "007"
+   ],
+   "nearby": [],
+   "topics": [
+    "the beat",
+    "tempo",
+    "meter",
+    "note lengths",
+    "rests",
+    "syncopation",
+    "polyrhythm",
+    "groove"
+   ]
+  },
+  {
+   "code": "5002",
+   "title": "High and low",
+   "real": "Pitch and melody",
+   "blurb": "How tones make tunes.",
+   "buildsOn": [
+    "003"
+   ],
+   "nearby": [
+    "806"
+   ],
+   "topics": [
+    "pitch and frequency",
+    "intervals",
+    "melody",
+    "contour",
+    "singing",
+    "the octave",
+    "tuning",
+    "melodies in the ear"
+   ]
+  },
+  {
+   "code": "5003",
+   "title": "Scales and keys",
+   "real": "Scales and keys",
+   "blurb": "The ladders that tunes are made from.",
+   "buildsOn": [
+    "5002"
+   ],
+   "nearby": [],
+   "topics": [
+    "major scale",
+    "minor scale",
+    "keys",
+    "the circle of fifths",
+    "modes",
+    "pentatonic scales",
+    "scales around the world",
+    "transposing"
+   ]
+  },
+  {
+   "code": "5004",
+   "title": "Stacking notes",
+   "real": "Chords and harmony",
+   "blurb": "How notes sound together.",
+   "buildsOn": [
+    "5003"
+   ],
+   "nearby": [],
+   "topics": [
+    "intervals",
+    "triads",
+    "seventh chords",
+    "chord progressions",
+    "cadences",
+    "voice leading",
+    "harmony in pop",
+    "harmony in classical music"
+   ]
+  },
+  {
+   "code": "5005",
+   "title": "Writing music down",
+   "real": "Notation",
+   "blurb": "Staves, clefs and reading a score.",
+   "buildsOn": [
+    "5001",
+    "5002"
+   ],
+   "nearby": [],
+   "topics": [
+    "the staff",
+    "clefs",
+    "note values",
+    "time signatures",
+    "key signatures",
+    "dynamics",
+    "reading a score",
+    "lead sheets and tabs"
+   ]
+  },
+  {
+   "code": "5006",
+   "title": "Voices and instruments",
+   "real": "Instruments and the voice",
+   "blurb": "How different instruments make sound.",
+   "buildsOn": [
+    "003",
+    "006"
+   ],
+   "nearby": [
+    "806",
+    "807"
+   ],
+   "topics": [
+    "strings",
+    "winds",
+    "brass",
+    "percussion",
+    "keyboards",
+    "the voice",
+    "electronic instruments",
+    "acoustics"
+   ]
+  },
+  {
+   "code": "5007",
+   "title": "Playing together",
+   "real": "Ensembles and performance",
+   "blurb": "Bands, choirs and orchestras.",
+   "buildsOn": [
+    "5004"
+   ],
+   "nearby": [],
+   "topics": [
+    "ensembles",
+    "listening",
+    "conducting",
+    "rehearsing",
+    "improvising",
+    "performing",
+    "stage fright",
+    "recording"
+   ]
+  },
+  {
+   "code": "5008",
+   "title": "Making a song",
+   "real": "Songwriting and composition",
+   "blurb": "Building a piece from ideas.",
+   "buildsOn": [
+    "5004"
+   ],
+   "nearby": [],
+   "topics": [
+    "ideas and hooks",
+    "melody",
+    "chords",
+    "lyrics",
+    "form",
+    "arranging",
+    "orchestrating",
+    "finishing"
+   ]
+  },
+  {
+   "code": "5009",
+   "title": "Hearing like a musician",
+   "real": "Ear training",
+   "blurb": "Hearing intervals, chords and patterns.",
+   "buildsOn": [
+    "5003"
+   ],
+   "nearby": [],
+   "topics": [
+    "intervals",
+    "scales",
+    "chords",
+    "rhythms",
+    "melodies",
+    "transcribing",
+    "harmony",
+    "singing at sight"
+   ]
+  },
+  {
+   "code": "5010",
+   "title": "Recording and shaping sound",
+   "real": "Music production",
+   "blurb": "Mics, mixing and the studio.",
+   "buildsOn": [
+    "5008"
+   ],
+   "nearby": [
+    "816"
+   ],
+   "topics": [
+    "microphones",
+    "recording",
+    "digital audio",
+    "editing",
+    "mixing",
+    "effects",
+    "mastering",
+    "synthesizers"
+   ]
+  },
+  {
+   "code": "5011",
+   "title": "Music through time",
+   "real": "Music history",
+   "blurb": "From ancient flutes to streaming.",
+   "buildsOn": [
+    "5008"
+   ],
+   "nearby": [],
+   "topics": [
+    "early music",
+    "medieval and Renaissance",
+    "Baroque",
+    "classical",
+    "Romantic",
+    "twentieth century",
+    "recording era",
+    "music today"
+   ]
+  },
+  {
+   "code": "5012",
+   "title": "Music of the world",
+   "real": "World music",
+   "blurb": "Traditions from every continent.",
+   "buildsOn": [
+    "5011"
+   ],
+   "nearby": [],
+   "topics": [
+    "African music",
+    "Indian classical",
+    "Chinese music",
+    "Middle Eastern music",
+    "Latin American music",
+    "Indigenous music",
+    "folk traditions",
+    "global fusion"
+   ]
+  },
+  {
+   "code": "5013",
+   "title": "Jazz, blues, rock and beyond",
+   "real": "Popular music genres",
+   "blurb": "American roots and where pop came from.",
+   "buildsOn": [
+    "5011"
+   ],
+   "nearby": [],
+   "topics": [
+    "blues",
+    "jazz",
+    "country",
+    "rock and roll",
+    "soul and funk",
+    "hip-hop",
+    "electronic music",
+    "pop today"
+   ]
+  },
+  {
+   "code": "5014",
+   "title": "Music and the brain",
+   "real": "Music cognition",
+   "blurb": "Why music moves us.",
+   "buildsOn": [
+    "5009"
+   ],
+   "nearby": [
+    "2503"
+   ],
+   "topics": [
+    "how we hear",
+    "rhythm and the brain",
+    "emotion",
+    "memory",
+    "learning music",
+    "music and language",
+    "music therapy",
+    "musical talent"
+   ]
+  }
+ ]
+}

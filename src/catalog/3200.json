@@ -1,0 +1,291 @@
+{
+ "family": "3200",
+ "nodes": [
+  {
+   "code": "3201",
+   "title": "How to learn a language",
+   "real": "Language learning methods",
+   "blurb": "What works for learning a second language.",
+   "buildsOn": [
+    "001"
+   ],
+   "nearby": [
+    "2910"
+   ],
+   "topics": [
+    "how adults learn",
+    "input and output",
+    "vocabulary",
+    "grammar",
+    "pronunciation",
+    "immersion",
+    "apps and classes",
+    "staying motivated"
+   ]
+  },
+  {
+   "code": "3202",
+   "title": "Spanish and the Romance languages",
+   "real": "Romance languages",
+   "blurb": "Latin's daughters: Spanish, French, Italian, Portuguese and more.",
+   "buildsOn": [
+    "3201"
+   ],
+   "nearby": [
+    "2908"
+   ],
+   "topics": [
+    "from Latin to Romance",
+    "Spanish",
+    "French",
+    "Italian",
+    "Portuguese",
+    "Romanian",
+    "shared grammar",
+    "learning one to read the others"
+   ]
+  },
+  {
+   "code": "3203",
+   "title": "English and the Germanic languages",
+   "real": "Germanic languages",
+   "blurb": "English, German, Dutch and the Nordic tongues.",
+   "buildsOn": [
+    "3201"
+   ],
+   "nearby": [
+    "2908"
+   ],
+   "topics": [
+    "the Germanic family",
+    "the history of English",
+    "German",
+    "Dutch",
+    "Scandinavian languages",
+    "spelling",
+    "borrowing",
+    "English worldwide"
+   ]
+  },
+  {
+   "code": "3204",
+   "title": "Slavic languages",
+   "real": "Slavic languages",
+   "blurb": "Russian, Polish, Czech and neighbors.",
+   "buildsOn": [
+    "3201"
+   ],
+   "nearby": [
+    "2908"
+   ],
+   "topics": [
+    "the Slavic family",
+    "Russian",
+    "Polish",
+    "Czech and Slovak",
+    "South Slavic languages",
+    "Cyrillic and Latin scripts",
+    "cases and aspect",
+    "learning tips"
+   ]
+  },
+  {
+   "code": "3205",
+   "title": "Chinese",
+   "real": "Mandarin and the Chinese languages",
+   "blurb": "The world's most spoken native language.",
+   "buildsOn": [
+    "3201"
+   ],
+   "nearby": [
+    "2907"
+   ],
+   "topics": [
+    "the Chinese family",
+    "tones",
+    "pinyin",
+    "characters",
+    "grammar",
+    "Cantonese and others",
+    "classical Chinese",
+    "learning tips"
+   ]
+  },
+  {
+   "code": "3206",
+   "title": "Japanese and Korean",
+   "real": "Japanese and Korean",
+   "blurb": "Two Asian languages with their own scripts.",
+   "buildsOn": [
+    "3201"
+   ],
+   "nearby": [
+    "2907"
+   ],
+   "topics": [
+    "writing in Japanese",
+    "kana and kanji",
+    "Japanese grammar",
+    "politeness levels",
+    "hangul",
+    "Korean grammar",
+    "borrowed words",
+    "learning tips"
+   ]
+  },
+  {
+   "code": "3207",
+   "title": "Arabic and Hebrew",
+   "real": "Semitic languages",
+   "blurb": "Languages of the Middle East, written right to left.",
+   "buildsOn": [
+    "3201"
+   ],
+   "nearby": [
+    "2907"
+   ],
+   "topics": [
+    "the Semitic family",
+    "Arabic script",
+    "dialects and the standard",
+    "roots and patterns",
+    "Hebrew's revival",
+    "grammar",
+    "calligraphy",
+    "learning tips"
+   ]
+  },
+  {
+   "code": "3208",
+   "title": "Hindi, Urdu and Sanskrit",
+   "real": "Indo-Aryan languages",
+   "blurb": "The languages of the Indian subcontinent.",
+   "buildsOn": [
+    "3201"
+   ],
+   "nearby": [
+    "2908"
+   ],
+   "topics": [
+    "the Indo-Aryan family",
+    "Sanskrit",
+    "Hindi and Urdu",
+    "Bengali",
+    "scripts",
+    "grammar",
+    "Bollywood and borrowing",
+    "learning tips"
+   ]
+  },
+  {
+   "code": "3209",
+   "title": "Languages of Africa",
+   "real": "African languages",
+   "blurb": "Swahili, Yoruba, Zulu, Amharic and more.",
+   "buildsOn": [
+    "3201"
+   ],
+   "nearby": [
+    "2908"
+   ],
+   "topics": [
+    "African language families",
+    "Swahili",
+    "Yoruba and Igbo",
+    "Zulu and Bantu languages",
+    "Amharic",
+    "Hausa",
+    "tones and clicks",
+    "language and nation"
+   ]
+  },
+  {
+   "code": "3210",
+   "title": "Indigenous languages of the Americas and Pacific",
+   "real": "Indigenous languages",
+   "blurb": "Native languages and their revival.",
+   "buildsOn": [
+    "3201"
+   ],
+   "nearby": [
+    "2908"
+   ],
+   "topics": [
+    "language families of the Americas",
+    "Quechua and Nahuatl",
+    "Navajo and Cherokee",
+    "Maori and Hawaiian",
+    "polysynthesis",
+    "writing systems",
+    "loss and revival",
+    "learning"
+   ]
+  },
+  {
+   "code": "3211",
+   "title": "Latin and Greek",
+   "real": "Classical languages",
+   "blurb": "The old languages behind so many modern words.",
+   "buildsOn": [
+    "3201"
+   ],
+   "nearby": [
+    "2908"
+   ],
+   "topics": [
+    "Latin grammar",
+    "Greek alphabet",
+    "roots in English",
+    "famous texts",
+    "cases",
+    "classical education",
+    "Greek and Latin in science",
+    "learning to read them"
+   ]
+  },
+  {
+   "code": "3212",
+   "title": "Invented languages",
+   "real": "Constructed languages",
+   "blurb": "Esperanto, Klingon and languages made on purpose.",
+   "buildsOn": [
+    "3201"
+   ],
+   "nearby": [
+    "2904"
+   ],
+   "topics": [
+    "why invent a language",
+    "Esperanto",
+    "Klingon and Elvish",
+    "Toki Pona",
+    "logical languages",
+    "sign systems",
+    "programming languages",
+    "the success stories"
+   ]
+  },
+  {
+   "code": "3213",
+   "title": "Languages in danger",
+   "real": "Language endangerment and revival",
+   "blurb": "Why languages vanish, and how some come back.",
+   "buildsOn": [
+    "3201"
+   ],
+   "nearby": [
+    "2909"
+   ],
+   "topics": [
+    "how many languages",
+    "why they die",
+    "what is lost",
+    "documenting a language",
+    "revitalization",
+    "Hebrew and Welsh",
+    "apps and schools",
+    "speaker communities"
+   ]
+  }
+ ]
+}

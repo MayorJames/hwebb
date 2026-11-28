@@ -1,0 +1,125 @@
+:root{--hue:20}
+/* VOICE everyday learning: calm, plain words, one idea per screen
+   IDEA an engineer's blueprint set, one sheet per scene, labelled like Thing Explainer
+   PICTURE the pinned sheet: each scene's mechanism drawn large and moving with the scroll
+   COLOUR blueprint blue (or cream paper), pale ink, sky for rate, coral for amount, hatching for the unknown part
+   TYPE Architects Daughter for drawing labels + Atkinson Hyperlegible for reading
+   LAYOUT paired: card holds top-left while its sheet animates on the right; phone: card on top, sheet below */
+:root{--bg:#10365f;--sheet:#123d6b;--ink:#e8f2ff;--quiet:#a9c4e4;--line:rgba(200,225,255,.55);--grid:rgba(190,220,255,.07);--grid2:rgba(190,220,255,.14);--rate:#8fd3ff;--amt:#ff9a6b;--card:rgba(13,46,82,.95);--ok:#9be3a8;--no:#ffb3a1;color-scheme:dark}
+:root[data-sheet=paper]{--bg:#f3eee1;--sheet:#f7f3e8;--ink:#14365f;--quiet:#4f6788;--line:rgba(20,54,95,.5);--grid:rgba(22,58,107,.06);--grid2:rgba(22,58,107,.12);--rate:#1f6fc0;--amt:#d4502a;--card:rgba(250,247,238,.97);--ok:#1f7a3a;--no:#b03a1e;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+.grid-bg{background-color:var(--sheet);background-image:linear-gradient(var(--grid2) 1px,transparent 1px),linear-gradient(90deg,var(--grid2) 1px,transparent 1px),linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:80px 80px,80px 80px,16px 16px,16px 16px}
+.band{padding:clamp(28px,4vw,56px) 64px clamp(24px,3vw,40px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{margin:0;font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.02em;text-wrap:balance;max-width:15em}
+h2{margin:0;font-size:clamp(28px,4vw,42px);line-height:1.05;letter-spacing:-.02em;text-wrap:balance;max-width:16em}
+h3{font-size:21px;line-height:1.2;margin:0 0 8px}
+p{margin:0 0 12px;max-width:36em}
+.meta{margin:0 0 8px;color:var(--quiet);font-size:15px}
+.tag{font-family:"Architects Daughter",cursive;color:var(--amt);font-size:17px;margin:0 0 4px}
+button{font:inherit;font-size:16px;color:var(--ink);background:transparent;border:1.5px solid var(--line);border-radius:10px;min-height:44px;padding:8px 14px;cursor:pointer}
+button:hover{border-color:var(--ink)}
+button:focus-visible,textarea:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--rate);outline-offset:2px}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:disabled{opacity:.45;cursor:not-allowed}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.choices{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 10px}
+.fb{margin:6px 0 0;font-weight:700}.fb.ok{color:var(--ok)}.fb.no{color:var(--no)}
+.chead{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:end}
+.chead .panel{align-self:start}
+/* settings */
+.gear{position:fixed;top:10px;right:14px;z-index:50}
+.gear>button{width:44px;height:44px;min-height:0;padding:0;border-radius:50%;background:var(--card);display:grid;place-items:center}
+.gear>button svg{width:20px;height:20px}
+.menu{position:absolute;right:0;top:52px;width:236px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.menu p{margin:6px 0 4px;font-size:14px;color:var(--quiet)}
+.seg{display:grid;grid-template-columns:1fr 1fr;border:1.5px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:8px}
+.seg button{border:0;border-radius:0;font-size:15px;min-height:40px;padding:6px}
+.seg button[aria-checked=true]{background:var(--ink);color:var(--bg)}
+/* progress rail */
+.rail{position:fixed;right:0;top:64px;bottom:16px;width:30px;z-index:40}
+.rail .track{position:absolute;left:13px;top:0;bottom:0;width:4px;border-radius:2px;background:var(--line);opacity:.5}
+.rail .fill{position:absolute;left:13px;top:0;width:4px;border-radius:2px;background:var(--amt);height:0}
+.rail .dot{position:absolute;left:13px;width:4px;height:4px;margin-top:-2px;border-radius:50%;background:var(--ink);opacity:.7;pointer-events:none}
+.rail .tick{position:absolute;left:0;width:30px;height:30px;margin-top:-15px;min-height:0;padding:0;border:0;border-radius:50%;background:transparent;display:grid;place-items:center}
+.rail .tick i{width:14px;height:14px;border-radius:50%;border:2px solid var(--ink);background:var(--bg)}
+.rail .tick.done i{background:var(--amt);border-color:var(--amt)}
+.rail .tick span{position:absolute;right:34px;white-space:nowrap;font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:3px 8px;opacity:0;pointer-events:none;transition:opacity .15s}
+.rail .tick:hover span,.rail .tick:focus-visible span{opacity:1}
+/* paired scrolly */
+.pair{position:relative}
+.snap{position:absolute;left:0;height:1px;width:1px;scroll-snap-align:start}
+.stage{position:sticky;top:0;height:100svh;display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:32px;padding:20px 72px 20px max(5vw,16px);overflow:hidden}
+.cards{position:relative}
+.card{position:absolute;left:0;right:0;top:11svh;max-width:33rem;background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:18px 20px;will-change:transform;max-height:calc(100svh - 14svh - 20px);overflow:auto}
+.card.bound{border-color:var(--amt)}
+.card .pin{position:absolute;right:-9px;top:44px;width:16px;height:16px;transform:rotate(45deg);background:var(--card);border-top:1.5px solid var(--amt);border-right:1.5px solid var(--amt);opacity:0}
+.card.locked .body{display:none}
+.card .lockmsg{display:none}
+.card.locked .lockmsg{display:block;color:var(--quiet)}
+.lockmsg button{display:block;margin-top:10px;color:var(--ink)}
+.gfx{position:relative;overflow:hidden;border-radius:6px}
+.sheet{position:absolute;inset:0;display:flex;flex-direction:column;gap:8px;will-change:transform}
+.svgbox{flex:1;position:relative;border:1.5px solid var(--line);border-radius:6px;overflow:hidden}
+.svgbox>svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.stamp{position:absolute;right:10px;top:6px;font:13px "Architects Daughter",cursive;color:var(--quiet);pointer-events:none}
+svg text{font-family:"Architects Daughter",cursive;paint-order:stroke;stroke:var(--sheet);stroke-width:4px;stroke-linejoin:round}
+.read{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px 14px;font-size:15px;border:1.5px solid var(--line);border-radius:6px;padding:8px 12px;background:var(--card);min-height:62px;align-content:center}
+.read b{display:block;font-size:18px;white-space:nowrap}
+.read span{color:var(--quiet)}
+.read .on b{color:var(--amt)}
+.gapbar{grid-column:1/-1;display:flex;align-items:center;gap:10px}
+.gapbar i{flex:1;height:10px;border:1px solid var(--line);border-radius:5px;position:relative;overflow:hidden}
+.gapbar i::after{content:"";position:absolute;inset:0;width:var(--w,0%);background:repeating-linear-gradient(135deg,var(--amt) 0 3px,transparent 3px 6px)}
+.formula{font-size:16px;border-left:3px solid var(--rate);padding:6px 0 6px 12px;margin:8px 0 12px}
+textarea{font:inherit;font-size:16px;width:100%;min-height:48px;color:var(--ink);background:transparent;border:1.5px solid var(--line);border-radius:10px;padding:8px 10px;resize:vertical}
+input[type=range]{width:100%;accent-color:var(--amt);height:44px}
+label.small{display:block;font-size:15px;color:var(--quiet);margin:4px 0}
+.practice{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:12px}
+.practice ol{margin:6px 0 0;padding-left:1.2em}
+.ans{border-top:1px dashed var(--line);margin-top:10px;padding-top:10px}
+details{border:1px solid var(--line);border-radius:12px;padding:14px 18px;background:var(--card);margin-top:16px}
+summary{cursor:pointer;font-weight:700;min-height:28px}
+dt{font-weight:700;margin-top:10px}dd{margin:2px 0 0}
+.check{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:12px;margin-top:16px}
+.check .panel p{margin-bottom:6px}
+.dash{width:100%;max-width:520px;height:auto;display:block}
+.foot{color:var(--quiet);font-size:15px}
+.nowrap{white-space:nowrap}
+@media(max-width:900px){
+.band{padding-right:40px}
+.chead,.practice{grid-template-columns:minmax(0,1fr)}
+.stage{grid-template-columns:minmax(0,1fr);grid-template-rows:40svh minmax(0,1fr);gap:8px;padding:10px 38px 10px 12px}
+.card{top:44px;max-height:calc(40svh - 48px);padding:12px 14px;font-size:16px}
+.card .pin{right:auto;left:40px;top:auto;bottom:-9px;transform:rotate(135deg)}
+.card h3{font-size:18px}
+.stage.tall{grid-template-rows:62svh minmax(0,1fr)}
+.stage.tall .card{max-height:calc(62svh - 48px)}
+.read{font-size:13px;min-height:50px;padding:6px 10px;gap:2px 8px}
+.read b{font-size:15px}
+.rail{top:62px}
+}
+/* ---- node pages (Learning Web) ---- */
+:root{--fam:hsl(var(--hue) 75% 70%);--red:#ff7a7a;--yel:#ffd166;--grn:#9be3a8;--wood:#c9a37a}
+:root[data-sheet=paper]{--fam:hsl(var(--hue) 70% 32%);--red:#c0392b;--yel:#b07d00;--grn:#1f7a3a;--wood:#8a5a2b}
+.meta .fam{color:var(--fam);font-weight:700}
+.famstripe{height:6px;background:linear-gradient(90deg,var(--fam),transparent)}
+.rail .fill{background:var(--fam)}
+.rail .tick.done i{background:var(--fam);border-color:var(--fam)}
+.card.try{border-style:dashed}
+.card .tag.try{color:var(--fam)}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:12px;margin-top:12px}
+.links .panel p{margin:0 0 6px}
+.links a,.src a{color:var(--rate)}
+.chiprow{display:flex;flex-wrap:wrap;gap:8px}
+.inside{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(15em,1fr));gap:6px 18px}
+.inside li{border-left:2px solid var(--fam);padding:3px 10px;font-size:15px}
+.inside b{font-family:"Architects Daughter",cursive;color:var(--quiet);font-weight:400;margin-right:4px}
+.nchip{display:inline-flex;gap:6px;align-items:center;border:1.5px solid var(--line);border-radius:999px;padding:4px 12px;font-size:15px;color:var(--ink);text-decoration:none;background:transparent}
+a.nchip:hover{border-color:var(--ink)}
+.nchip i{width:10px;height:10px;border-radius:50%;background:var(--fam)}
+.nchip.plan{opacity:.7;border-style:dashed}
+.src li{margin-bottom:6px}
+.howto{border-left:3px solid var(--fam);padding-left:12px}
+@media(max-width:520px){.read b{white-space:normal;font-size:14px;line-height:1.2}.read span{font-size:12px;line-height:1.2;display:block}}

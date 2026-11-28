@@ -1,0 +1,257 @@
+{
+ "family": "5300",
+ "nodes": [
+  {
+   "code": "5301",
+   "title": "Kitchen basics",
+   "real": "Kitchen skills and safety",
+   "blurb": "Your tools, your space and not getting hurt.",
+   "buildsOn": [
+    "008"
+   ],
+   "nearby": [],
+   "topics": [
+    "the kitchen",
+    "knives",
+    "pots and pans",
+    "measuring",
+    "safe handling",
+    "cleaning",
+    "reading a recipe",
+    "planning a meal"
+   ]
+  },
+  {
+   "code": "5302",
+   "title": "Heat and food",
+   "real": "Cooking science",
+   "blurb": "What heat does to food.",
+   "buildsOn": [
+    "5301"
+   ],
+   "nearby": [
+    "809"
+   ],
+   "topics": [
+    "heat transfer",
+    "browning",
+    "proteins",
+    "starch",
+    "fat",
+    "water",
+    "acids",
+    "why recipes work"
+   ]
+  },
+  {
+   "code": "5303",
+   "title": "Prep work",
+   "real": "Knife skills and preparation",
+   "blurb": "Cutting, peeling and getting ready.",
+   "buildsOn": [
+    "5301"
+   ],
+   "nearby": [],
+   "topics": [
+    "holding a knife",
+    "chopping",
+    "slicing",
+    "dicing",
+    "peeling",
+    "trimming",
+    "mise en place",
+    "sharpening"
+   ]
+  },
+  {
+   "code": "5304",
+   "title": "Boiling, frying and roasting",
+   "real": "Cooking methods",
+   "blurb": "The main ways to cook, and when to use each.",
+   "buildsOn": [
+    "5302"
+   ],
+   "nearby": [],
+   "topics": [
+    "boiling and simmering",
+    "steaming",
+    "sauteing",
+    "frying",
+    "roasting",
+    "grilling",
+    "braising",
+    "baking"
+   ]
+  },
+  {
+   "code": "5305",
+   "title": "Bread, cakes and pastry",
+   "real": "Baking",
+   "blurb": "Flour, yeast and the chemistry of the oven.",
+   "buildsOn": [
+    "5302"
+   ],
+   "nearby": [
+    "1206"
+   ],
+   "topics": [
+    "flour and gluten",
+    "yeast and bread",
+    "quick breads",
+    "cakes",
+    "cookies",
+    "pastry",
+    "sourdough",
+    "troubleshooting"
+   ]
+  },
+  {
+   "code": "5306",
+   "title": "Flavor",
+   "real": "Flavor and seasoning",
+   "blurb": "Salt, spice, herbs and balance.",
+   "buildsOn": [
+    "5302"
+   ],
+   "nearby": [
+    "2402"
+   ],
+   "topics": [
+    "taste and smell",
+    "salt",
+    "sweet, sour and bitter",
+    "umami",
+    "herbs and spices",
+    "sauces",
+    "layering flavor",
+    "adjusting"
+   ]
+  },
+  {
+   "code": "5307",
+   "title": "Eggs, dairy, meat and fish",
+   "real": "Animal ingredients",
+   "blurb": "Choosing and cooking foods from animals.",
+   "buildsOn": [
+    "5304"
+   ],
+   "nearby": [],
+   "topics": [
+    "eggs",
+    "milk and cheese",
+    "chicken",
+    "beef and pork",
+    "fish",
+    "shellfish",
+    "cuts and doneness",
+    "food safety"
+   ]
+  },
+  {
+   "code": "5308",
+   "title": "Vegetables, grains and beans",
+   "real": "Plant ingredients",
+   "blurb": "Cooking what grows.",
+   "buildsOn": [
+    "5304"
+   ],
+   "nearby": [],
+   "topics": [
+    "vegetables",
+    "fruit",
+    "rice and grains",
+    "pasta",
+    "beans and lentils",
+    "nuts and seeds",
+    "soups and stews",
+    "salads"
+   ]
+  },
+  {
+   "code": "5309",
+   "title": "Keeping food safe",
+   "real": "Food safety and storage",
+   "blurb": "Germs, temperatures and leftovers.",
+   "buildsOn": [
+    "5301"
+   ],
+   "nearby": [
+    "1609"
+   ],
+   "topics": [
+    "foodborne illness",
+    "temperatures",
+    "cross-contamination",
+    "storing",
+    "leftovers",
+    "freezing",
+    "date labels",
+    "allergies"
+   ]
+  },
+  {
+   "code": "5310",
+   "title": "Fermenting and brewing",
+   "real": "Fermentation, coffee and tea",
+   "blurb": "Yeast, bacteria and the drinks and foods they make.",
+   "buildsOn": [
+    "5302"
+   ],
+   "nearby": [
+    "1609"
+   ],
+   "topics": [
+    "fermentation",
+    "yogurt and cheese",
+    "pickles",
+    "bread",
+    "coffee",
+    "tea",
+    "beer and wine",
+    "kombucha"
+   ]
+  },
+  {
+   "code": "5311",
+   "title": "Cuisines of the world",
+   "real": "World cuisines",
+   "blurb": "What people cook and why.",
+   "buildsOn": [
+    "5304"
+   ],
+   "nearby": [],
+   "topics": [
+    "Mediterranean",
+    "Middle East",
+    "South Asia",
+    "East Asia",
+    "Southeast Asia",
+    "Africa",
+    "the Americas",
+    "fusion"
+   ]
+  },
+  {
+   "code": "5312",
+   "title": "Planning meals",
+   "real": "Meal planning and budgeting",
+   "blurb": "Shopping, planning and feeding yourself well.",
+   "buildsOn": [
+    "5304"
+   ],
+   "nearby": [
+    "1901"
+   ],
+   "topics": [
+    "planning",
+    "shopping",
+    "reading labels",
+    "budget",
+    "batch cooking",
+    "leftovers",
+    "cooking for others",
+    "food waste"
+   ]
+  }
+ ]
+}

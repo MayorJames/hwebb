@@ -1,0 +1,268 @@
+{
+ "family": "5400",
+ "nodes": [
+  {
+   "code": "5401",
+   "title": "Earning and spending",
+   "real": "Money basics",
+   "blurb": "What money is for, and where it goes.",
+   "buildsOn": [
+    "111"
+   ],
+   "nearby": [],
+   "topics": [
+    "earning",
+    "spending",
+    "needs and wants",
+    "prices and value",
+    "cash and cards",
+    "tracking money",
+    "pay and tax",
+    "money habits"
+   ]
+  },
+  {
+   "code": "5402",
+   "title": "Budgets",
+   "real": "Budgeting",
+   "blurb": "A plan for your money.",
+   "buildsOn": [
+    "5401"
+   ],
+   "nearby": [],
+   "topics": [
+    "income and expenses",
+    "fixed and variable",
+    "budgeting methods",
+    "tracking",
+    "goals",
+    "irregular income",
+    "cutting back",
+    "reviewing"
+   ]
+  },
+  {
+   "code": "5403",
+   "title": "Saving",
+   "real": "Saving and emergency funds",
+   "blurb": "Setting money aside.",
+   "buildsOn": [
+    "5402"
+   ],
+   "nearby": [],
+   "topics": [
+    "why save",
+    "emergency funds",
+    "goals",
+    "savings accounts",
+    "interest",
+    "automatic saving",
+    "inflation",
+    "saving with others"
+   ]
+  },
+  {
+   "code": "5404",
+   "title": "Credit and debt",
+   "real": "Credit and borrowing",
+   "blurb": "Loans, cards and the cost of borrowing.",
+   "buildsOn": [
+    "5401",
+    "111"
+   ],
+   "nearby": [],
+   "topics": [
+    "what credit is",
+    "interest",
+    "credit cards",
+    "credit scores",
+    "loans",
+    "student debt",
+    "getting out of debt",
+    "bankruptcy"
+   ]
+  },
+  {
+   "code": "5405",
+   "title": "Banks and accounts",
+   "real": "Banking",
+   "blurb": "Checking, savings and how banks work.",
+   "buildsOn": [
+    "5403"
+   ],
+   "nearby": [],
+   "topics": [
+    "kinds of accounts",
+    "fees",
+    "cards and apps",
+    "transfers",
+    "interest",
+    "deposit insurance",
+    "credit unions",
+    "online banking"
+   ]
+  },
+  {
+   "code": "5406",
+   "title": "Taxes",
+   "real": "Personal taxes",
+   "blurb": "What you pay and how to file.",
+   "buildsOn": [
+    "5401"
+   ],
+   "nearby": [],
+   "topics": [
+    "kinds of tax",
+    "income tax",
+    "payroll tax",
+    "sales tax",
+    "filing",
+    "deductions and credits",
+    "refunds",
+    "records"
+   ]
+  },
+  {
+   "code": "5407",
+   "title": "Insurance",
+   "real": "Insurance and risk",
+   "blurb": "Paying a little to avoid a big loss.",
+   "buildsOn": [
+    "5401",
+    "702"
+   ],
+   "nearby": [],
+   "topics": [
+    "how insurance works",
+    "health",
+    "car",
+    "home and renters",
+    "life",
+    "disability",
+    "deductibles",
+    "claims"
+   ]
+  },
+  {
+   "code": "5408",
+   "title": "Investing",
+   "real": "Investing",
+   "blurb": "Making your money grow, and the risks.",
+   "buildsOn": [
+    "5403",
+    "702"
+   ],
+   "nearby": [],
+   "topics": [
+    "stocks",
+    "bonds",
+    "funds",
+    "risk and return",
+    "diversification",
+    "fees",
+    "time",
+    "retirement accounts"
+   ]
+  },
+  {
+   "code": "5409",
+   "title": "Buying a home",
+   "real": "Housing and mortgages",
+   "blurb": "Renting, buying and what it costs.",
+   "buildsOn": [
+    "5404"
+   ],
+   "nearby": [],
+   "topics": [
+    "renting",
+    "buying",
+    "mortgages",
+    "down payments",
+    "interest",
+    "closing costs",
+    "maintenance",
+    "selling"
+   ]
+  },
+  {
+   "code": "5410",
+   "title": "Retirement",
+   "real": "Retirement planning",
+   "blurb": "Saving for the years you stop working.",
+   "buildsOn": [
+    "5408"
+   ],
+   "nearby": [],
+   "topics": [
+    "when to retire",
+    "how much you need",
+    "pensions",
+    "retirement accounts",
+    "Social Security",
+    "withdrawals",
+    "healthcare",
+    "estate basics"
+   ]
+  },
+  {
+   "code": "5411",
+   "title": "Scams and protecting your money",
+   "real": "Fraud and money security",
+   "blurb": "Spotting and avoiding scams.",
+   "buildsOn": [
+    "5405"
+   ],
+   "nearby": [],
+   "topics": [
+    "common scams",
+    "phishing",
+    "identity theft",
+    "fake investments",
+    "romance scams",
+    "passwords",
+    "credit freezes",
+    "what to do if scammed"
+   ]
+  },
+  {
+   "code": "5412",
+   "title": "Big purchases",
+   "real": "Cars, college and other big purchases",
+   "blurb": "Deciding on the large things.",
+   "buildsOn": [
+    "5404"
+   ],
+   "nearby": [],
+   "topics": [
+    "cars",
+    "buying or leasing",
+    "college costs",
+    "student loans",
+    "weddings and events",
+    "big appliances",
+    "negotiating",
+    "deciding well"
+   ]
+  },
+  {
+   "code": "5413",
+   "title": "Giving and leaving something",
+   "real": "Giving, wills and estate planning",
+   "blurb": "Gifts, charity and what happens to your things.",
+   "buildsOn": [
+    "5403"
+   ],
+   "nearby": [],
+   "topics": [
+    "giving",
+    "charity",
+    "wills",
+    "trusts",
+    "beneficiaries",
+    "powers of attorney",
+    "taxes",
+    "talking to family"
+   ]
+  }
+ ]
+}

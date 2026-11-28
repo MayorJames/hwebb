@@ -1,0 +1,296 @@
+{
+ "family": "3100",
+ "nodes": [
+  {
+   "code": "3101",
+   "title": "What a story is",
+   "real": "Narrative",
+   "blurb": "How events become a story.",
+   "buildsOn": [
+    "001"
+   ],
+   "nearby": [],
+   "topics": [
+    "events and plot",
+    "beginning, middle and end",
+    "conflict",
+    "stakes",
+    "tellers and listeners",
+    "oral storytelling",
+    "story across cultures",
+    "why stories matter"
+   ]
+  },
+  {
+   "code": "3102",
+   "title": "Characters and voice",
+   "real": "Character and point of view",
+   "blurb": "Who is telling, and who it's about.",
+   "buildsOn": [
+    "3101"
+   ],
+   "nearby": [],
+   "topics": [
+    "protagonists",
+    "motivation",
+    "flaws",
+    "showing character",
+    "first and third person",
+    "narrators",
+    "reliable and unreliable",
+    "voice"
+   ]
+  },
+  {
+   "code": "3103",
+   "title": "Plot, setting and theme",
+   "real": "Plot, setting and theme",
+   "blurb": "The shape of events, the place and the idea.",
+   "buildsOn": [
+    "3101"
+   ],
+   "nearby": [],
+   "topics": [
+    "story structure",
+    "rising action",
+    "pacing",
+    "setting",
+    "mood",
+    "symbols",
+    "theme",
+    "endings"
+   ]
+  },
+  {
+   "code": "3104",
+   "title": "Poems",
+   "real": "Poetry",
+   "blurb": "Language compressed: sound, image and rhythm.",
+   "buildsOn": [
+    "3101"
+   ],
+   "nearby": [],
+   "topics": [
+    "lines and stanzas",
+    "rhythm and meter",
+    "rhyme",
+    "imagery",
+    "metaphor",
+    "forms",
+    "free verse",
+    "reading aloud"
+   ]
+  },
+  {
+   "code": "3105",
+   "title": "Plays",
+   "real": "Drama",
+   "blurb": "Stories made for the stage.",
+   "buildsOn": [
+    "3101"
+   ],
+   "nearby": [],
+   "topics": [
+    "dialogue",
+    "acts and scenes",
+    "conflict",
+    "stage directions",
+    "tragedy",
+    "comedy",
+    "Shakespeare",
+    "plays today"
+   ]
+  },
+  {
+   "code": "3106",
+   "title": "Fairy tales and legends",
+   "real": "Folklore and oral tradition",
+   "blurb": "The stories passed down by voice.",
+   "buildsOn": [
+    "3101"
+   ],
+   "nearby": [
+    "2702"
+   ],
+   "topics": [
+    "folk tales",
+    "fairy tales",
+    "fables",
+    "legends",
+    "epics",
+    "tall tales",
+    "why tales travel",
+    "collecting folklore"
+   ]
+  },
+  {
+   "code": "3107",
+   "title": "Novels and short stories",
+   "real": "Fiction",
+   "blurb": "Long and short invented stories.",
+   "buildsOn": [
+    "3102",
+    "3103"
+   ],
+   "nearby": [],
+   "topics": [
+    "the short story",
+    "the novel",
+    "kinds of fiction",
+    "realizm",
+    "pacing a long story",
+    "series",
+    "unreliable narrators",
+    "fiction and truth"
+   ]
+  },
+  {
+   "code": "3108",
+   "title": "True stories",
+   "real": "Nonfiction and memoir",
+   "blurb": "Memoir, essay, biography and reporting as literature.",
+   "buildsOn": [
+    "3101"
+   ],
+   "nearby": [],
+   "topics": [
+    "memoir",
+    "biography",
+    "the essay",
+    "travel writing",
+    "nature writing",
+    "narrative journalism",
+    "letters and diaries",
+    "truth in nonfiction"
+   ]
+  },
+  {
+   "code": "3109",
+   "title": "Science fiction, mystery and fantasy",
+   "real": "Genre fiction",
+   "blurb": "Stories of other worlds, crimes and magic.",
+   "buildsOn": [
+    "3107"
+   ],
+   "nearby": [],
+   "topics": [
+    "science fiction",
+    "fantasy",
+    "mystery",
+    "horror",
+    "romance",
+    "adventure",
+    "historical fiction",
+    "genre rules and breaking them"
+   ]
+  },
+  {
+   "code": "3110",
+   "title": "Stories in pictures",
+   "real": "Comics and graphic novels",
+   "blurb": "Words and drawings working together.",
+   "buildsOn": [
+    "3101"
+   ],
+   "nearby": [
+    "4801"
+   ],
+   "topics": [
+    "panels and pages",
+    "word and image",
+    "manga",
+    "superheroes",
+    "graphic memoir",
+    "webcomics",
+    "reading comics",
+    "making comics"
+   ]
+  },
+  {
+   "code": "3111",
+   "title": "Books for young readers",
+   "real": "Children's and young adult literature",
+   "blurb": "Picture books to teen novels.",
+   "buildsOn": [
+    "3101"
+   ],
+   "nearby": [],
+   "topics": [
+    "picture books",
+    "early readers",
+    "chapter books",
+    "middle grade",
+    "young adult",
+    "classics for children",
+    "diversity in kids' books",
+    "reading aloud"
+   ]
+  },
+  {
+   "code": "3112",
+   "title": "Classics of the world",
+   "real": "World literature",
+   "blurb": "Great works from many places and times.",
+   "buildsOn": [
+    "3106",
+    "3107"
+   ],
+   "nearby": [],
+   "topics": [
+    "epics of the ancient world",
+    "classical Chinese and Japanese literature",
+    "the Arabian Nights",
+    "medieval Europe",
+    "African and Indian traditions",
+    "Latin American writing",
+    "modern world classics",
+    "reading in translation"
+   ]
+  },
+  {
+   "code": "3113",
+   "title": "Reading closely",
+   "real": "Literary criticism",
+   "blurb": "Ways to interpret and argue about books.",
+   "buildsOn": [
+    "3107"
+   ],
+   "nearby": [
+    "2610"
+   ],
+   "topics": [
+    "close reading",
+    "form and meaning",
+    "history and context",
+    "psychological readings",
+    "feminist and postcolonial readings",
+    "reader response",
+    "canons",
+    "writing about literature"
+   ]
+  },
+  {
+   "code": "3114",
+   "title": "Writing stories",
+   "real": "Creative writing craft",
+   "blurb": "How to make a story or poem of your own.",
+   "buildsOn": [
+    "3102",
+    "3103"
+   ],
+   "nearby": [
+    "3007"
+   ],
+   "topics": [
+    "finding ideas",
+    "character",
+    "scene",
+    "dialogue",
+    "description",
+    "structure",
+    "revising",
+    "sharing and feedback"
+   ]
+  }
+ ]
+}

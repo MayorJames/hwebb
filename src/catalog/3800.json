@@ -1,0 +1,298 @@
+{
+ "family": "3800",
+ "nodes": [
+  {
+   "code": "3801",
+   "title": "How groups work",
+   "real": "Introduction to sociology",
+   "blurb": "How society shapes people and people shape society.",
+   "buildsOn": [
+    "005",
+    "707"
+   ],
+   "nearby": [
+    "2409"
+   ],
+   "topics": [
+    "what sociology is",
+    "the sociological imagination",
+    "roles and norms",
+    "groups",
+    "institutions",
+    "social structure",
+    "theories",
+    "methods"
+   ]
+  },
+  {
+   "code": "3802",
+   "title": "Studying people in groups",
+   "real": "Social research methods",
+   "blurb": "Surveys, interviews and observation.",
+   "buildsOn": [
+    "3801",
+    "707"
+   ],
+   "nearby": [],
+   "topics": [
+    "asking questions",
+    "surveys",
+    "interviews",
+    "observation",
+    "experiments",
+    "sampling",
+    "ethics",
+    "mixed methods"
+   ]
+  },
+  {
+   "code": "3803",
+   "title": "Culture",
+   "real": "Cultural anthropology",
+   "blurb": "How people live in different ways, and why.",
+   "buildsOn": [
+    "3801"
+   ],
+   "nearby": [],
+   "topics": [
+    "what culture is",
+    "fieldwork",
+    "rituals",
+    "food and exchange",
+    "language",
+    "belief",
+    "change",
+    "ethnography"
+   ]
+  },
+  {
+   "code": "3804",
+   "title": "Family and kinship",
+   "real": "Kinship and family",
+   "blurb": "How societies organize who's related to whom.",
+   "buildsOn": [
+    "3803"
+   ],
+   "nearby": [],
+   "topics": [
+    "kinship systems",
+    "marriage",
+    "households",
+    "descent",
+    "family change",
+    "childhood",
+    "gender roles",
+    "care"
+   ]
+  },
+  {
+   "code": "3805",
+   "title": "Class, status and inequality",
+   "real": "Social stratification",
+   "blurb": "Who has what, and why.",
+   "buildsOn": [
+    "3801"
+   ],
+   "nearby": [],
+   "topics": [
+    "class",
+    "status",
+    "income and wealth",
+    "mobility",
+    "poverty",
+    "education and class",
+    "race and class",
+    "measuring inequality"
+   ]
+  },
+  {
+   "code": "3806",
+   "title": "Rules and rule-breaking",
+   "real": "Deviance and criminology",
+   "blurb": "Who breaks rules, and how societies respond.",
+   "buildsOn": [
+    "3801"
+   ],
+   "nearby": [],
+   "topics": [
+    "norms",
+    "deviance",
+    "theories of crime",
+    "measuring crime",
+    "policing",
+    "punishment",
+    "prisons",
+    "prevention"
+   ]
+  },
+  {
+   "code": "3807",
+   "title": "Cities and communities",
+   "real": "Urban and rural sociology",
+   "blurb": "How place shapes social life.",
+   "buildsOn": [
+    "3801"
+   ],
+   "nearby": [],
+   "topics": [
+    "the rise of cities",
+    "neighborhoods",
+    "segregation",
+    "suburbs",
+    "rural life",
+    "migration to cities",
+    "community",
+    "public space"
+   ]
+  },
+  {
+   "code": "3808",
+   "title": "Populations and movement",
+   "real": "Demography",
+   "blurb": "Births, deaths and migration.",
+   "buildsOn": [
+    "3801",
+    "708"
+   ],
+   "nearby": [],
+   "topics": [
+    "population counts",
+    "fertility",
+    "mortality",
+    "age structure",
+    "migration",
+    "population growth",
+    "aging societies",
+    "projections"
+   ]
+  },
+  {
+   "code": "3809",
+   "title": "Networks",
+   "real": "Social networks",
+   "blurb": "How connections shape what spreads.",
+   "buildsOn": [
+    "3801",
+    "607"
+   ],
+   "nearby": [],
+   "topics": [
+    "ties and nodes",
+    "weak ties",
+    "small worlds",
+    "influence",
+    "spread of ideas",
+    "online networks",
+    "community detection",
+    "social capital"
+   ]
+  },
+  {
+   "code": "3810",
+   "title": "Human origins",
+   "real": "Biological anthropology",
+   "blurb": "Where we came from, and how we differ.",
+   "buildsOn": [
+    "005",
+    "707"
+   ],
+   "nearby": [
+    "1605"
+   ],
+   "topics": [
+    "primates",
+    "fossil ancestors",
+    "Homo sapiens",
+    "human variation",
+    "behavior and evolution",
+    "ancient DNA",
+    "the genus Homo",
+    "what makes us human"
+   ]
+  },
+  {
+   "code": "3811",
+   "title": "Digging up the past",
+   "real": "Archaeology",
+   "blurb": "Learning about people from what they left.",
+   "buildsOn": [
+    "3810"
+   ],
+   "nearby": [],
+   "topics": [
+    "what archaeologists do",
+    "sites and survey",
+    "excavation",
+    "dating",
+    "artifacts",
+    "ancient diets",
+    "landscapes",
+    "ethics"
+   ]
+  },
+  {
+   "code": "3812",
+   "title": "Language and culture",
+   "real": "Linguistic anthropology",
+   "blurb": "How speech and society shape each other.",
+   "buildsOn": [
+    "3803"
+   ],
+   "nearby": [
+    "2909"
+   ],
+   "topics": [
+    "language and thought",
+    "ritual speech",
+    "naming",
+    "language and identity",
+    "writing and power",
+    "language contact",
+    "field linguistics",
+    "language and politics"
+   ]
+  },
+  {
+   "code": "3813",
+   "title": "Social change",
+   "real": "Social change and movements",
+   "blurb": "How societies transform.",
+   "buildsOn": [
+    "3801",
+    "3805"
+   ],
+   "nearby": [],
+   "topics": [
+    "modernization",
+    "revolutions",
+    "reform",
+    "technology and society",
+    "globalization",
+    "movements",
+    "resistance",
+    "long-term trends"
+   ]
+  },
+  {
+   "code": "3814",
+   "title": "Institutions",
+   "real": "Social institutions",
+   "blurb": "Family, school, church and state as social machinery.",
+   "buildsOn": [
+    "3801",
+    "3804"
+   ],
+   "nearby": [],
+   "topics": [
+    "what an institution is",
+    "family",
+    "education",
+    "religion",
+    "the economy",
+    "the state",
+    "health",
+    "how institutions change"
+   ]
+  }
+ ]
+}

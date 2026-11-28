@@ -1,0 +1,226 @@
+{
+ "family": "4500",
+ "nodes": [
+  {
+   "code": "4501",
+   "title": "Revolutions in work",
+   "real": "The Industrial Revolution",
+   "blurb": "Machines, factories and a new kind of life.",
+   "buildsOn": [
+    "4413"
+   ],
+   "nearby": [],
+   "topics": [
+    "steam and coal",
+    "textiles",
+    "factories",
+    "railways",
+    "cities",
+    "workers and unions",
+    "empire and industry",
+    "the second industrial revolution"
+   ]
+  },
+  {
+   "code": "4502",
+   "title": "Revolutions in government",
+   "real": "The Atlantic revolutions",
+   "blurb": "American, French, Haitian and Latin American revolutions.",
+   "buildsOn": [
+    "4413"
+   ],
+   "nearby": [],
+   "topics": [
+    "the American Revolution",
+    "the French Revolution",
+    "Napoleon",
+    "Haiti",
+    "Latin American independence",
+    "ideas of rights",
+    "after the revolutions",
+    "legacies"
+   ]
+  },
+  {
+   "code": "4503",
+   "title": "Nations and empires",
+   "real": "Nationalism and imperialism",
+   "blurb": "New nations and new empires.",
+   "buildsOn": [
+    "4501",
+    "4502"
+   ],
+   "nearby": [],
+   "topics": [
+    "nationalism",
+    "unification of Italy and Germany",
+    "the British Empire",
+    "the scramble for Africa",
+    "empire in Asia",
+    "resistance",
+    "economies of empire",
+    "ideas of race"
+   ]
+  },
+  {
+   "code": "4504",
+   "title": "Reform and rights",
+   "real": "Abolition and reform movements",
+   "blurb": "Fights against slavery, for votes and fairer work.",
+   "buildsOn": [
+    "4502"
+   ],
+   "nearby": [],
+   "topics": [
+    "abolition",
+    "women's suffrage",
+    "labor movements",
+    "education reform",
+    "temperance",
+    "public health",
+    "socialism",
+    "religion and reform"
+   ]
+  },
+  {
+   "code": "4505",
+   "title": "The First World War",
+   "real": "World War I",
+   "blurb": "The war that changed Europe and the world.",
+   "buildsOn": [
+    "4503"
+   ],
+   "nearby": [],
+   "topics": [
+    "causes",
+    "trench warfare",
+    "the home front",
+    "the world at war",
+    "Russia's revolution",
+    "the end of the war",
+    "the peace",
+    "the aftermath"
+   ]
+  },
+  {
+   "code": "4506",
+   "title": "Between the wars",
+   "real": "The interwar years",
+   "blurb": "Boom, bust and the rise of dictators.",
+   "buildsOn": [
+    "4505"
+   ],
+   "nearby": [],
+   "topics": [
+    "the 1920s",
+    "the Great Depression",
+    "fascism",
+    "communism in the USSR",
+    "Weimar Germany",
+    "Asia in the 1930s",
+    "the road to war",
+    "culture"
+   ]
+  },
+  {
+   "code": "4507",
+   "title": "The Second World War",
+   "real": "World War II",
+   "blurb": "The deadliest war in history.",
+   "buildsOn": [
+    "4506"
+   ],
+   "nearby": [],
+   "topics": [
+    "causes and outbreak",
+    "Europe at war",
+    "the Holocaust",
+    "war in the Pacific",
+    "the home front",
+    "technology and the bomb",
+    "the end of the war",
+    "the aftermath"
+   ]
+  },
+  {
+   "code": "4508",
+   "title": "The Cold War",
+   "real": "The Cold War",
+   "blurb": "Two superpowers, and a world divided.",
+   "buildsOn": [
+    "4507"
+   ],
+   "nearby": [],
+   "topics": [
+    "origins",
+    "the arms race",
+    "proxy wars",
+    "Korea and Vietnam",
+    "the space race",
+    "Cuba",
+    "détente",
+    "the end of the USSR"
+   ]
+  },
+  {
+   "code": "4509",
+   "title": "The end of empires",
+   "real": "Decolonization",
+   "blurb": "How colonies became nations.",
+   "buildsOn": [
+    "4507"
+   ],
+   "nearby": [],
+   "topics": [
+    "India and Pakistan",
+    "Africa's independence",
+    "Southeast Asia",
+    "the Middle East",
+    "Algeria and Vietnam",
+    "the Non-Aligned Movement",
+    "neo-colonialism",
+    "legacies"
+   ]
+  },
+  {
+   "code": "4510",
+   "title": "Rights, protest and change",
+   "real": "Social movements of the twentieth century",
+   "blurb": "Civil rights, feminism and more.",
+   "buildsOn": [
+    "4508"
+   ],
+   "nearby": [],
+   "topics": [
+    "civil rights",
+    "anti-apartheid",
+    "women's movements",
+    "student protest",
+    "environmental movement",
+    "gay rights",
+    "labor",
+    "global movements"
+   ]
+  },
+  {
+   "code": "4511",
+   "title": "The world since 1990",
+   "real": "The contemporary world",
+   "blurb": "Globalization, new powers and new risks.",
+   "buildsOn": [
+    "4508"
+   ],
+   "nearby": [],
+   "topics": [
+    "the end of the Cold War",
+    "globalization",
+    "the internet",
+    "China's rise",
+    "terrorism and wars",
+    "financial crisis",
+    "climate and pandemic",
+    "the present"
+   ]
+  }
+ ]
+}

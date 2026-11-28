@@ -1,0 +1,261 @@
+{
+ "family": "2500",
+ "nodes": [
+  {
+   "code": "2501",
+   "title": "Neurons",
+   "real": "Cells of the nervous system",
+   "blurb": "The cells that carry signals.",
+   "buildsOn": [
+    "008",
+    "006"
+   ],
+   "nearby": [
+    "1602",
+    "811"
+   ],
+   "topics": [
+    "neuron structure",
+    "electrical signals",
+    "synapses",
+    "neurotransmitters",
+    "glia",
+    "nerves",
+    "neural circuits",
+    "how we study them"
+   ]
+  },
+  {
+   "code": "2502",
+   "title": "A map of the brain",
+   "real": "Brain anatomy",
+   "blurb": "Lobes, structures and what they do.",
+   "buildsOn": [
+    "2501"
+   ],
+   "nearby": [
+    "1705"
+   ],
+   "topics": [
+    "brainstem",
+    "cerebellum",
+    "the cerebral cortex",
+    "lobes",
+    "limbic system",
+    "thalamus",
+    "white matter",
+    "two hemispheres"
+   ]
+  },
+  {
+   "code": "2503",
+   "title": "Senses in the brain",
+   "real": "Sensory systems",
+   "blurb": "How signals from the eyes, ears and skin become experience.",
+   "buildsOn": [
+    "2502"
+   ],
+   "nearby": [
+    "2402"
+   ],
+   "topics": [
+    "vision",
+    "hearing",
+    "touch",
+    "taste and smell",
+    "balance",
+    "pain",
+    "attention",
+    "sensory maps"
+   ]
+  },
+  {
+   "code": "2504",
+   "title": "Moving",
+   "real": "Motor control",
+   "blurb": "How the brain steers the body.",
+   "buildsOn": [
+    "2502"
+   ],
+   "nearby": [],
+   "topics": [
+    "motor cortex",
+    "spinal cord",
+    "the cerebellum",
+    "basal ganglia",
+    "reflexes",
+    "coordination",
+    "skill learning",
+    "movement disorders"
+   ]
+  },
+  {
+   "code": "2505",
+   "title": "Learning and memory in the brain",
+   "real": "Neural basis of learning",
+   "blurb": "How experience changes connections.",
+   "buildsOn": [
+    "2502"
+   ],
+   "nearby": [
+    "2404"
+   ],
+   "topics": [
+    "synaptic strength",
+    "the hippocampus",
+    "long-term potentiation",
+    "types of memory",
+    "sleep and memory",
+    "forgetting",
+    "amnesia",
+    "learning and plasticity"
+   ]
+  },
+  {
+   "code": "2506",
+   "title": "Feelings in the brain",
+   "real": "Emotion circuits",
+   "blurb": "Fear, reward and mood in the brain.",
+   "buildsOn": [
+    "2502"
+   ],
+   "nearby": [
+    "2406"
+   ],
+   "topics": [
+    "the amygdala",
+    "fear",
+    "reward and dopamine",
+    "mood chemicals",
+    "stress hormones",
+    "social bonds",
+    "regulation",
+    "emotion and decision"
+   ]
+  },
+  {
+   "code": "2507",
+   "title": "Sleep and dreams",
+   "real": "Sleep neuroscience",
+   "blurb": "What the brain does while you sleep.",
+   "buildsOn": [
+    "2502"
+   ],
+   "nearby": [],
+   "topics": [
+    "brain waves",
+    "sleep stages",
+    "circadian rhythm",
+    "why we sleep",
+    "dreaming",
+    "sleep and memory",
+    "sleep disorders",
+    "anesthesia and coma"
+   ]
+  },
+  {
+   "code": "2508",
+   "title": "Language and thought in the brain",
+   "real": "Cognitive neuroscience",
+   "blurb": "Where language, attention and decisions happen.",
+   "buildsOn": [
+    "2505"
+   ],
+   "nearby": [
+    "2904"
+   ],
+   "topics": [
+    "language areas",
+    "attention networks",
+    "working memory",
+    "decision-making",
+    "consciousness",
+    "split brains",
+    "social brain",
+    "the default network"
+   ]
+  },
+  {
+   "code": "2509",
+   "title": "Brains that change",
+   "real": "Plasticity, development and aging",
+   "blurb": "How the brain grows, adapts and wears.",
+   "buildsOn": [
+    "2505"
+   ],
+   "nearby": [],
+   "topics": [
+    "the developing brain",
+    "critical periods",
+    "learning and plasticity",
+    "adolescence",
+    "recovering from injury",
+    "aging",
+    "neurodegeneration",
+    "keeping a healthy brain"
+   ]
+  },
+  {
+   "code": "2510",
+   "title": "When the brain is hurt or ill",
+   "real": "Neurological disorders",
+   "blurb": "Stroke, epilepsy, dementia and other conditions.",
+   "buildsOn": [
+    "2502"
+   ],
+   "nearby": [],
+   "topics": [
+    "stroke",
+    "epilepsy",
+    "Parkinson's",
+    "Alzheimer's and dementia",
+    "multiple sclerosis",
+    "head injury",
+    "migraine",
+    "neuroscience of mental illness"
+   ]
+  },
+  {
+   "code": "2511",
+   "title": "Looking at the brain",
+   "real": "Neuroimaging and methods",
+   "blurb": "EEG, MRI and the tools of brain science.",
+   "buildsOn": [
+    "2502"
+   ],
+   "nearby": [],
+   "topics": [
+    "EEG",
+    "fMRI",
+    "PET",
+    "stimulation",
+    "recording from neurons",
+    "animal models",
+    "lesion studies",
+    "reading the evidence"
+   ]
+  },
+  {
+   "code": "2512",
+   "title": "Brains and machines",
+   "real": "Computational neuroscience",
+   "blurb": "Models of neurons and brain-inspired computing.",
+   "buildsOn": [
+    "2501"
+   ],
+   "nearby": [
+    "2204"
+   ],
+   "topics": [
+    "neuron models",
+    "networks",
+    "coding",
+    "learning rules",
+    "vision models",
+    "brain-inspired AI",
+    "brain-computer interfaces",
+    "what models can't yet do"
+   ]
+  }
+ ]
+}

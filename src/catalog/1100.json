@@ -1,0 +1,306 @@
+{
+ "family": "1100",
+ "nodes": [
+  {
+   "code": "1101",
+   "title": "Making things that work",
+   "real": "Engineering design",
+   "blurb": "From a need to a tested design: the loop every engineer follows.",
+   "buildsOn": [
+    "011",
+    "008"
+   ],
+   "nearby": [],
+   "topics": [
+    "defining the problem",
+    "constraints and trade-offs",
+    "sketching and brainstorming",
+    "prototypes",
+    "testing",
+    "iteration",
+    "failure analysis",
+    "ethics and safety"
+   ]
+  },
+  {
+   "code": "1102",
+   "title": "Stuff that holds up",
+   "real": "Materials science",
+   "blurb": "Why metals bend, glass breaks and plastics stretch.",
+   "buildsOn": [
+    "818",
+    "802"
+   ],
+   "nearby": [],
+   "topics": [
+    "metals",
+    "ceramics and glass",
+    "polymers",
+    "composites",
+    "stress and strain",
+    "fatigue and fracture",
+    "corrosion",
+    "choosing a material"
+   ]
+  },
+  {
+   "code": "1103",
+   "title": "Holding things up",
+   "real": "Structural and civil engineering",
+   "blurb": "Beams, arches and bridges that carry loads.",
+   "buildsOn": [
+    "802",
+    "814",
+    "1102"
+   ],
+   "nearby": [],
+   "topics": [
+    "loads and supports",
+    "beams and trusses",
+    "arches and domes",
+    "bridges",
+    "foundations",
+    "concrete and steel",
+    "wind and earthquakes",
+    "tall buildings"
+   ]
+  },
+  {
+   "code": "1104",
+   "title": "Moving and storing water",
+   "real": "Hydraulic and water engineering",
+   "blurb": "Pipes, pumps, dams and the water that reaches your tap.",
+   "buildsOn": [
+    "808",
+    "1103"
+   ],
+   "nearby": [],
+   "topics": [
+    "pipes and pumps",
+    "wells and aquifers",
+    "dams",
+    "canals and locks",
+    "water treatment",
+    "sewers",
+    "flood control",
+    "hydropower"
+   ]
+  },
+  {
+   "code": "1105",
+   "title": "Making and moving power",
+   "real": "Energy systems",
+   "blurb": "Where electricity comes from, and how it gets to you.",
+   "buildsOn": [
+    "803",
+    "809",
+    "811"
+   ],
+   "nearby": [],
+   "topics": [
+    "fossil fuels",
+    "nuclear power",
+    "hydro and wind",
+    "solar",
+    "batteries and storage",
+    "the grid",
+    "efficiency",
+    "energy and the climate"
+   ]
+  },
+  {
+   "code": "1106",
+   "title": "Wires, chips and signals",
+   "real": "Electrical and electronic engineering",
+   "blurb": "Transistors, circuit boards and the devices built from them.",
+   "buildsOn": [
+    "811",
+    "819"
+   ],
+   "nearby": [],
+   "topics": [
+    "analog circuits",
+    "diodes and transistors",
+    "digital logic",
+    "microcontrollers",
+    "sensors",
+    "power electronics",
+    "radio",
+    "how chips are made"
+   ]
+  },
+  {
+   "code": "1107",
+   "title": "Engines and machines",
+   "real": "Mechanical engineering",
+   "blurb": "Gears, engines and the machines that move our world.",
+   "buildsOn": [
+    "805",
+    "809",
+    "820"
+   ],
+   "nearby": [],
+   "topics": [
+    "gears and linkages",
+    "bearings and friction",
+    "engines",
+    "heat pumps and refrigeration",
+    "turbines",
+    "vehicles",
+    "vibration",
+    "machine design"
+   ]
+  },
+  {
+   "code": "1108",
+   "title": "Making things in bulk",
+   "real": "Manufacturing and industry",
+   "blurb": "How a design becomes a million identical parts.",
+   "buildsOn": [
+    "1101",
+    "1102"
+   ],
+   "nearby": [],
+   "topics": [
+    "casting and forming",
+    "cutting and machining",
+    "welding and joining",
+    "3D printing",
+    "assembly lines",
+    "quality control",
+    "supply chains",
+    "automation"
+   ]
+  },
+  {
+   "code": "1109",
+   "title": "Getting around",
+   "real": "Transport engineering",
+   "blurb": "Roads, rails, ships and planes, and how traffic flows.",
+   "buildsOn": [
+    "1103",
+    "1107"
+   ],
+   "nearby": [],
+   "topics": [
+    "roads and traffic",
+    "railways",
+    "ships and ports",
+    "aircraft and airports",
+    "traffic flow",
+    "public transit",
+    "electric vehicles",
+    "logistics"
+   ]
+  },
+  {
+   "code": "1110",
+   "title": "Flying and rocketing",
+   "real": "Aerospace engineering",
+   "blurb": "Lift, thrust and orbits: how things leave the ground.",
+   "buildsOn": [
+    "808",
+    "817",
+    "1107"
+   ],
+   "nearby": [],
+   "topics": [
+    "lift and drag",
+    "wings and stability",
+    "jet engines",
+    "helicopters",
+    "rockets",
+    "orbits and transfers",
+    "spacecraft design",
+    "re-entry"
+   ]
+  },
+  {
+   "code": "1111",
+   "title": "Machines that sense and act",
+   "real": "Robotics and mechatronics",
+   "blurb": "Sensors, motors and software working together.",
+   "buildsOn": [
+    "815",
+    "820",
+    "1106"
+   ],
+   "nearby": [],
+   "topics": [
+    "sensors",
+    "motors and actuators",
+    "control loops",
+    "kinematics",
+    "motion planning",
+    "machine vision",
+    "grasping",
+    "autonomy"
+   ]
+  },
+  {
+   "code": "1112",
+   "title": "Reaching across distance",
+   "real": "Telecommunications",
+   "blurb": "Sending signals by wire, light and radio.",
+   "buildsOn": [
+    "816",
+    "1106"
+   ],
+   "nearby": [],
+   "topics": [
+    "signals and bandwidth",
+    "modulation",
+    "radio",
+    "optical fiber",
+    "cellular networks",
+    "satellites",
+    "error correction",
+    "the history of telegraph to smartphone"
+   ]
+  },
+  {
+   "code": "1113",
+   "title": "Engineering for the body",
+   "real": "Biomedical engineering",
+   "blurb": "Implants, scanners and devices that work with living tissue.",
+   "buildsOn": [
+    "1101",
+    "1102"
+   ],
+   "nearby": [
+    "1701"
+   ],
+   "topics": [
+    "prosthetics",
+    "medical imaging",
+    "implants and stents",
+    "biosensors",
+    "tissue engineering",
+    "drug delivery",
+    "device regulation",
+    "rehabilitation robotics"
+   ]
+  },
+  {
+   "code": "1114",
+   "title": "Keeping things safe",
+   "real": "Reliability and safety engineering",
+   "blurb": "Why things fail, and how to make them fail safely.",
+   "buildsOn": [
+    "1101",
+    "702"
+   ],
+   "nearby": [],
+   "topics": [
+    "risk and probability",
+    "failure modes",
+    "redundancy",
+    "maintenance",
+    "standards and codes",
+    "human factors",
+    "case studies of disasters",
+    "resilience"
+   ]
+  }
+ ]
+}

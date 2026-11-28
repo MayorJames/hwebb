@@ -1,0 +1,274 @@
+{
+ "family": "2900",
+ "nodes": [
+  {
+   "code": "2901",
+   "title": "How we make sounds",
+   "real": "Phonetics",
+   "blurb": "The sounds of speech, and how they're made and heard.",
+   "buildsOn": [
+    "001"
+   ],
+   "nearby": [],
+   "topics": [
+    "the vocal tract",
+    "consonants",
+    "vowels",
+    "the IPA",
+    "stress and pitch",
+    "speech acoustics",
+    "hearing speech",
+    "accents"
+   ]
+  },
+  {
+   "code": "2902",
+   "title": "Sound patterns",
+   "real": "Phonology",
+   "blurb": "How languages organize their sounds.",
+   "buildsOn": [
+    "2901"
+   ],
+   "nearby": [],
+   "topics": [
+    "phonemes",
+    "allophones",
+    "syllables",
+    "sound rules",
+    "stress and tone",
+    "minimal pairs",
+    "assimilation",
+    "sound change"
+   ]
+  },
+  {
+   "code": "2903",
+   "title": "Building words",
+   "real": "Morphology",
+   "blurb": "Roots, endings and the making of new words.",
+   "buildsOn": [
+    "2902"
+   ],
+   "nearby": [],
+   "topics": [
+    "morphemes",
+    "roots and affixes",
+    "inflection",
+    "compounds",
+    "word formation",
+    "irregular forms",
+    "borrowing",
+    "languages with long words"
+   ]
+  },
+  {
+   "code": "2904",
+   "title": "Building sentences",
+   "real": "Syntax",
+   "blurb": "The rules that order words into sentences.",
+   "buildsOn": [
+    "2903"
+   ],
+   "nearby": [],
+   "topics": [
+    "word classes",
+    "phrases",
+    "word order",
+    "clauses",
+    "trees",
+    "questions and negation",
+    "agreement",
+    "sentence variety"
+   ]
+  },
+  {
+   "code": "2905",
+   "title": "What words and sentences mean",
+   "real": "Semantics",
+   "blurb": "How meaning is built from parts.",
+   "buildsOn": [
+    "2903",
+    "005"
+   ],
+   "nearby": [],
+   "topics": [
+    "word meaning",
+    "synonyms and opposites",
+    "ambiguity",
+    "compositional meaning",
+    "logic and language",
+    "metaphor",
+    "reference",
+    "presupposition"
+   ]
+  },
+  {
+   "code": "2906",
+   "title": "Meaning in use",
+   "real": "Pragmatics",
+   "blurb": "What people mean beyond what they say.",
+   "buildsOn": [
+    "2905"
+   ],
+   "nearby": [],
+   "topics": [
+    "speech acts",
+    "implicature",
+    "politeness",
+    "context",
+    "turn taking",
+    "irony",
+    "deixis",
+    "discourse"
+   ]
+  },
+  {
+   "code": "2907",
+   "title": "Writing systems",
+   "real": "Writing and scripts",
+   "blurb": "Alphabets, syllabaries and characters.",
+   "buildsOn": [
+    "001",
+    "2901"
+   ],
+   "nearby": [],
+   "topics": [
+    "the invention of writing",
+    "pictographs",
+    "alphabets",
+    "syllabaries",
+    "Chinese characters",
+    "Arabic and Hebrew scripts",
+    "Indic scripts",
+    "deciphering lost scripts"
+   ]
+  },
+  {
+   "code": "2908",
+   "title": "Language families and change",
+   "real": "Historical linguistics",
+   "blurb": "How languages are related and how they change.",
+   "buildsOn": [
+    "2903"
+   ],
+   "nearby": [],
+   "topics": [
+    "sound change",
+    "cognates",
+    "language families",
+    "Indo-European",
+    "reconstruction",
+    "language contact",
+    "borrowing",
+    "extinct languages"
+   ]
+  },
+  {
+   "code": "2909",
+   "title": "Language in society",
+   "real": "Sociolinguistics and dialects",
+   "blurb": "Accents, dialects and who talks how.",
+   "buildsOn": [
+    "2904"
+   ],
+   "nearby": [],
+   "topics": [
+    "dialects",
+    "accents",
+    "register",
+    "code-switching",
+    "language and class",
+    "language and gender",
+    "standard languages",
+    "pidgins and creoles"
+   ]
+  },
+  {
+   "code": "2910",
+   "title": "How children learn language",
+   "real": "Language acquisition",
+   "blurb": "From babbling to full sentences.",
+   "buildsOn": [
+    "2904"
+   ],
+   "nearby": [
+    "2407"
+   ],
+   "topics": [
+    "babbling",
+    "first words",
+    "first sentences",
+    "the role of input",
+    "critical periods",
+    "bilingual children",
+    "late learners",
+    "theories"
+   ]
+  },
+  {
+   "code": "2911",
+   "title": "Language and the brain",
+   "real": "Neurolinguistics",
+   "blurb": "Where language lives, and what happens when it breaks.",
+   "buildsOn": [
+    "2904"
+   ],
+   "nearby": [
+    "2508"
+   ],
+   "topics": [
+    "brain regions",
+    "aphasia",
+    "reading and the brain",
+    "bilingual brains",
+    "speech production",
+    "comprehension",
+    "sign languages in the brain",
+    "language disorders"
+   ]
+  },
+  {
+   "code": "2912",
+   "title": "Languages on computers",
+   "real": "Computational linguistics",
+   "blurb": "Teaching machines to process language.",
+   "buildsOn": [
+    "2904"
+   ],
+   "nearby": [
+    "2205"
+   ],
+   "topics": [
+    "corpora",
+    "tagging",
+    "parsing",
+    "translation",
+    "speech recognition",
+    "text generation",
+    "meaning in vectors",
+    "evaluation"
+   ]
+  },
+  {
+   "code": "2913",
+   "title": "Sign languages and other modes",
+   "real": "Sign languages",
+   "blurb": "Languages in hands, faces and space.",
+   "buildsOn": [
+    "2902",
+    "2904"
+   ],
+   "nearby": [],
+   "topics": [
+    "what sign language is",
+    "handshapes and movement",
+    "grammar in space",
+    "deaf communities",
+    "learning to sign",
+    "writing signs",
+    "home signs",
+    "gesture"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,211 @@
+{
+ "family": "4200",
+ "nodes": [
+  {
+   "code": "4201",
+   "title": "What happened, and how do we know",
+   "real": "Historical thinking",
+   "blurb": "History as evidence and argument, not just a list of dates.",
+   "buildsOn": [
+    "001"
+   ],
+   "nearby": [
+    "2301"
+   ],
+   "topics": [
+    "what history is",
+    "evidence",
+    "cause and change",
+    "point of view",
+    "continuity",
+    "using the past",
+    "asking historical questions",
+    "why history gets rewritten"
+   ]
+  },
+  {
+   "code": "4202",
+   "title": "Sources",
+   "real": "Primary and secondary sources",
+   "blurb": "Finding and weighing what the past left behind.",
+   "buildsOn": [
+    "4201"
+   ],
+   "nearby": [],
+   "topics": [
+    "primary sources",
+    "secondary sources",
+    "reliability",
+    "context",
+    "bias",
+    "reading a document",
+    "reading an image",
+    "citing"
+   ]
+  },
+  {
+   "code": "4203",
+   "title": "Telling time",
+   "real": "Chronology and calendars",
+   "blurb": "Dating events and the calendars of the world.",
+   "buildsOn": [
+    "4201",
+    "008"
+   ],
+   "nearby": [],
+   "topics": [
+    "timelines",
+    "calendars",
+    "eras",
+    "dating methods",
+    "periods",
+    "the problem of dates",
+    "time zones",
+    "long and short history"
+   ]
+  },
+  {
+   "code": "4204",
+   "title": "Digging",
+   "real": "Archaeological methods",
+   "blurb": "How we learn from soil and objects.",
+   "buildsOn": [
+    "4202"
+   ],
+   "nearby": [
+    "3811"
+   ],
+   "topics": [
+    "survey",
+    "excavation",
+    "stratigraphy",
+    "dating",
+    "artifacts",
+    "remains",
+    "reconstruction",
+    "ethics"
+   ]
+  },
+  {
+   "code": "4205",
+   "title": "Old documents",
+   "real": "Archives and manuscripts",
+   "blurb": "Handwriting, paper and how records survive.",
+   "buildsOn": [
+    "4202"
+   ],
+   "nearby": [],
+   "topics": [
+    "archives",
+    "manuscripts",
+    "handwriting",
+    "paper and ink",
+    "records",
+    "forgeries",
+    "digitization",
+    "reading a manuscript"
+   ]
+  },
+  {
+   "code": "4206",
+   "title": "Voices of the past",
+   "real": "Oral history",
+   "blurb": "Learning from people who were there.",
+   "buildsOn": [
+    "4202"
+   ],
+   "nearby": [],
+   "topics": [
+    "interviews",
+    "memory",
+    "storytelling traditions",
+    "bias",
+    "recording",
+    "ethics",
+    "archives",
+    "community history"
+   ]
+  },
+  {
+   "code": "4207",
+   "title": "Objects and images as evidence",
+   "real": "Material and visual history",
+   "blurb": "What things and pictures can show.",
+   "buildsOn": [
+    "4202"
+   ],
+   "nearby": [],
+   "topics": [
+    "objects",
+    "buildings",
+    "maps",
+    "photographs",
+    "paintings",
+    "film",
+    "museums",
+    "reading images"
+   ]
+  },
+  {
+   "code": "4208",
+   "title": "Many tellings",
+   "real": "Historiography",
+   "blurb": "How the writing of history has changed.",
+   "buildsOn": [
+    "4202"
+   ],
+   "nearby": [],
+   "topics": [
+    "ancient historians",
+    "chronicles",
+    "national histories",
+    "social history",
+    "women's history",
+    "global history",
+    "postcolonial history",
+    "debates"
+   ]
+  },
+  {
+   "code": "4209",
+   "title": "Memory and bias",
+   "real": "History, memory and politics",
+   "blurb": "Who tells the story, and why it matters.",
+   "buildsOn": [
+    "4208"
+   ],
+   "nearby": [],
+   "topics": [
+    "collective memory",
+    "textbooks",
+    "monuments",
+    "propaganda",
+    "denial",
+    "reconciliation",
+    "museums",
+    "public history"
+   ]
+  },
+  {
+   "code": "4210",
+   "title": "Numbers in history",
+   "real": "Quantitative and digital history",
+   "blurb": "Counting the past.",
+   "buildsOn": [
+    "4202",
+    "708"
+   ],
+   "nearby": [],
+   "topics": [
+    "census records",
+    "economic data",
+    "maps and GIS",
+    "text mining",
+    "networks",
+    "digital archives",
+    "models",
+    "limits"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,329 @@
+{
+ "family": "1200",
+ "nodes": [
+  {
+   "code": "1201",
+   "title": "Stuff and its states",
+   "real": "States of matter",
+   "blurb": "Solids, liquids and gases as crowds of particles.",
+   "buildsOn": [
+    "008",
+    "006"
+   ],
+   "nearby": [
+    "818",
+    "809"
+   ],
+   "topics": [
+    "solids, liquids and gases",
+    "particles in motion",
+    "melting and boiling",
+    "pure substances and mixtures",
+    "density",
+    "solutions",
+    "separating mixtures",
+    "phase changes"
+   ]
+  },
+  {
+   "code": "1202",
+   "title": "Atoms and the table",
+   "real": "Atomic structure and the periodic table",
+   "blurb": "Protons, electrons and the chart that organizes every element.",
+   "buildsOn": [
+    "1201"
+   ],
+   "nearby": [
+    "903"
+   ],
+   "topics": [
+    "protons, neutrons, electrons",
+    "isotopes",
+    "electron shells",
+    "the periodic table",
+    "periodic trends",
+    "metals and nonmetals",
+    "noble gases",
+    "the history of the table"
+   ]
+  },
+  {
+   "code": "1203",
+   "title": "How atoms stick",
+   "real": "Chemical bonding",
+   "blurb": "Ionic, covalent and metallic bonds, and the shapes they make.",
+   "buildsOn": [
+    "1202"
+   ],
+   "nearby": [
+    "810"
+   ],
+   "topics": [
+    "ionic bonds",
+    "covalent bonds",
+    "metallic bonds",
+    "electronegativity",
+    "Lewis structures",
+    "molecular shapes",
+    "polarity",
+    "forces between molecules"
+   ]
+  },
+  {
+   "code": "1204",
+   "title": "Counting atoms",
+   "real": "Moles and stoichiometry",
+   "blurb": "How chemists count particles by weighing them.",
+   "buildsOn": [
+    "1203",
+    "102"
+   ],
+   "nearby": [],
+   "topics": [
+    "atomic and molar mass",
+    "the mole",
+    "balancing equations",
+    "limiting reagents",
+    "percent yield",
+    "solution concentration",
+    "gas laws",
+    "empirical formulas"
+   ]
+  },
+  {
+   "code": "1205",
+   "title": "Atoms rearranging",
+   "real": "Chemical reactions",
+   "blurb": "Reactions as atoms changing partners, with energy to match.",
+   "buildsOn": [
+    "1203",
+    "1204"
+   ],
+   "nearby": [],
+   "topics": [
+    "kinds of reaction",
+    "combustion",
+    "precipitation",
+    "oxidation and reduction",
+    "writing equations",
+    "energy in and out",
+    "catalysts",
+    "reaction mechanisms"
+   ]
+  },
+  {
+   "code": "1206",
+   "title": "Sour, bitter and in between",
+   "real": "Acids, bases and pH",
+   "blurb": "What makes a lemon sour and soap slippery.",
+   "buildsOn": [
+    "1205"
+   ],
+   "nearby": [],
+   "topics": [
+    "what an acid is",
+    "what a base is",
+    "the pH scale",
+    "strong and weak",
+    "neutralization",
+    "buffers",
+    "titration",
+    "acids in the body and the oceans"
+   ]
+  },
+  {
+   "code": "1207",
+   "title": "How fast, and how far",
+   "real": "Kinetics and equilibrium",
+   "blurb": "The speed of a reaction and where it stops.",
+   "buildsOn": [
+    "1205",
+    "205"
+   ],
+   "nearby": [],
+   "topics": [
+    "reaction rates",
+    "collision theory",
+    "rate laws",
+    "activation energy",
+    "equilibrium",
+    "Le Chatelier's principle",
+    "the equilibrium constant",
+    "solubility"
+   ]
+  },
+  {
+   "code": "1208",
+   "title": "Heat in reactions",
+   "real": "Thermochemistry and thermodynamics",
+   "blurb": "Why some reactions release heat and some only go one way.",
+   "buildsOn": [
+    "1205"
+   ],
+   "nearby": [
+    "809",
+    "912"
+   ],
+   "topics": [
+    "enthalpy",
+    "calorimetry",
+    "Hess's law",
+    "entropy",
+    "Gibbs energy",
+    "spontaneity",
+    "bond energies",
+    "heat engines of chemistry"
+   ]
+  },
+  {
+   "code": "1209",
+   "title": "Electrons on the move",
+   "real": "Electrochemistry",
+   "blurb": "Batteries, corrosion and plating.",
+   "buildsOn": [
+    "1205"
+   ],
+   "nearby": [
+    "811"
+   ],
+   "topics": [
+    "oxidation numbers",
+    "galvanic cells",
+    "cell voltage",
+    "batteries",
+    "electrolysis",
+    "corrosion",
+    "fuel cells",
+    "the Nernst equation"
+   ]
+  },
+  {
+   "code": "1210",
+   "title": "Carbon chains",
+   "real": "Organic chemistry",
+   "blurb": "The chemistry of carbon: fuels, plastics and medicines.",
+   "buildsOn": [
+    "1203",
+    "1205"
+   ],
+   "nearby": [],
+   "topics": [
+    "hydrocarbons",
+    "functional groups",
+    "isomers",
+    "substitution and addition",
+    "aromatic rings",
+    "alcohols and acids",
+    "polymers",
+    "stereochemistry"
+   ]
+  },
+  {
+   "code": "1211",
+   "title": "Chemistry of living things",
+   "real": "Biochemistry",
+   "blurb": "Proteins, DNA and the reactions that run a cell.",
+   "buildsOn": [
+    "1210"
+   ],
+   "nearby": [
+    "1601"
+   ],
+   "topics": [
+    "carbohydrates",
+    "lipids",
+    "amino acids and proteins",
+    "enzymes",
+    "nucleic acids",
+    "metabolism",
+    "ATP",
+    "photosynthesis and respiration"
+   ]
+  },
+  {
+   "code": "1212",
+   "title": "What is in it?",
+   "real": "Analytical chemistry",
+   "blurb": "Tests and instruments that tell what a sample contains.",
+   "buildsOn": [
+    "1204"
+   ],
+   "nearby": [
+    "903"
+   ],
+   "topics": [
+    "sampling and error",
+    "titration",
+    "chromatography",
+    "spectroscopy",
+    "mass spectrometry",
+    "NMR",
+    "electrochemical sensors",
+    "forensic chemistry"
+   ]
+  },
+  {
+   "code": "1213",
+   "title": "Why chemistry follows from physics",
+   "real": "Quantum and computational chemistry",
+   "blurb": "Orbitals, molecular models and chemistry on a computer.",
+   "buildsOn": [
+    "1203",
+    "905"
+   ],
+   "nearby": [],
+   "topics": [
+    "atomic orbitals",
+    "molecular orbitals",
+    "the Schrödinger equation for molecules",
+    "bonding theories",
+    "spectroscopy",
+    "density functional theory",
+    "simulating molecules",
+    "drug design"
+   ]
+  },
+  {
+   "code": "1214",
+   "title": "Chemistry that made the modern world",
+   "real": "Industrial and materials chemistry",
+   "blurb": "Fertilizer, plastics, soap and steel.",
+   "buildsOn": [
+    "1210",
+    "1205"
+   ],
+   "nearby": [],
+   "topics": [
+    "the Haber-Bosch process",
+    "fuels and refining",
+    "plastics",
+    "soaps and detergents",
+    "metals and alloys",
+    "glass and ceramics",
+    "pharmaceuticals",
+    "green chemistry"
+   ]
+  },
+  {
+   "code": "1215",
+   "title": "Elements beyond carbon",
+   "real": "Inorganic chemistry",
+   "blurb": "Metals, salts, crystals and the elements in between.",
+   "buildsOn": [
+    "1202",
+    "1203"
+   ],
+   "nearby": [],
+   "topics": [
+    "the s and p blocks",
+    "transition metals",
+    "coordination compounds",
+    "crystal structures",
+    "salts and minerals",
+    "the halogens",
+    "catalysts",
+    "semiconductors"
+   ]
+  }
+ ]
+}

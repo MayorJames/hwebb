@@ -1,0 +1,275 @@
+{
+ "family": "3600",
+ "nodes": [
+  {
+   "code": "3601",
+   "title": "Why rules",
+   "real": "What law is",
+   "blurb": "How laws differ from other rules, and why we have them.",
+   "buildsOn": [
+    "005",
+    "010"
+   ],
+   "nearby": [
+    "3505",
+    "2607"
+   ],
+   "topics": [
+    "what law is",
+    "rules and customs",
+    "purpose of law",
+    "natural law and positive law",
+    "legal systems",
+    "judges and lawyers",
+    "justice and fairness",
+    "law and morality"
+   ]
+  },
+  {
+   "code": "3602",
+   "title": "Where laws come from",
+   "real": "Sources of law",
+   "blurb": "Statutes, courts, custom and treaties.",
+   "buildsOn": [
+    "3601"
+   ],
+   "nearby": [],
+   "topics": [
+    "constitutions",
+    "statutes",
+    "case law",
+    "precedent",
+    "regulations",
+    "custom",
+    "treaties",
+    "common law and civil law"
+   ]
+  },
+  {
+   "code": "3603",
+   "title": "Contracts",
+   "real": "Contract law",
+   "blurb": "Promises the law will enforce.",
+   "buildsOn": [
+    "3602"
+   ],
+   "nearby": [],
+   "topics": [
+    "making an agreement",
+    "offer and acceptance",
+    "consideration",
+    "terms",
+    "breach",
+    "remedies",
+    "consumer contracts",
+    "digital contracts"
+   ]
+  },
+  {
+   "code": "3604",
+   "title": "Harm and fixing it",
+   "real": "Tort law",
+   "blurb": "Compensation when someone is hurt or wronged.",
+   "buildsOn": [
+    "3602"
+   ],
+   "nearby": [],
+   "topics": [
+    "negligence",
+    "duty of care",
+    "causation",
+    "damages",
+    "strict liability",
+    "defamation",
+    "nuisance",
+    "product liability"
+   ]
+  },
+  {
+   "code": "3605",
+   "title": "Crime and punishment",
+   "real": "Criminal law",
+   "blurb": "What makes an act a crime, and what follows.",
+   "buildsOn": [
+    "3602"
+   ],
+   "nearby": [],
+   "topics": [
+    "what crime is",
+    "intent and action",
+    "kinds of crime",
+    "defenses",
+    "punishment",
+    "plea bargains",
+    "juvenile justice",
+    "wrongful convictions"
+   ]
+  },
+  {
+   "code": "3606",
+   "title": "How a case runs",
+   "real": "Courts and procedure",
+   "blurb": "From complaint to judgment to appeal.",
+   "buildsOn": [
+    "3602"
+   ],
+   "nearby": [],
+   "topics": [
+    "courts and judges",
+    "starting a case",
+    "evidence and discovery",
+    "trial",
+    "juries",
+    "judgment",
+    "appeals",
+    "alternatives to court"
+   ]
+  },
+  {
+   "code": "3607",
+   "title": "Rights",
+   "real": "Constitutional law and human rights",
+   "blurb": "What the law protects you from.",
+   "buildsOn": [
+    "3602"
+   ],
+   "nearby": [
+    "3505"
+   ],
+   "topics": [
+    "what rights are",
+    "free speech",
+    "privacy",
+    "equality",
+    "due process",
+    "religious freedom",
+    "limits on rights",
+    "rights around the world"
+   ]
+  },
+  {
+   "code": "3608",
+   "title": "Property",
+   "real": "Property law",
+   "blurb": "Owning land, things and ideas.",
+   "buildsOn": [
+    "3602"
+   ],
+   "nearby": [],
+   "topics": [
+    "what ownership is",
+    "land",
+    "renting and leasing",
+    "transfers",
+    "mortgages",
+    "trespass",
+    "common property",
+    "limits on owners"
+   ]
+  },
+  {
+   "code": "3609",
+   "title": "Family and inheritance",
+   "real": "Family and estate law",
+   "blurb": "Marriage, children, wills and inheritance.",
+   "buildsOn": [
+    "3602"
+   ],
+   "nearby": [],
+   "topics": [
+    "marriage and partnership",
+    "divorce",
+    "children and custody",
+    "adoption",
+    "wills",
+    "trusts",
+    "inheritance",
+    "guardianship"
+   ]
+  },
+  {
+   "code": "3610",
+   "title": "Work and business law",
+   "real": "Employment and corporate law",
+   "blurb": "Hiring, firing, companies and fair dealing.",
+   "buildsOn": [
+    "3603"
+   ],
+   "nearby": [],
+   "topics": [
+    "employment contracts",
+    "wages and hours",
+    "discrimination",
+    "unions",
+    "company forms",
+    "shareholders",
+    "bankruptcy",
+    "competition law"
+   ]
+  },
+  {
+   "code": "3611",
+   "title": "Law across borders",
+   "real": "International law",
+   "blurb": "Treaties, courts and the rules between countries.",
+   "buildsOn": [
+    "3602"
+   ],
+   "nearby": [
+    "3701"
+   ],
+   "topics": [
+    "sources",
+    "treaties",
+    "sovereignty",
+    "human rights law",
+    "the laws of war",
+    "trade law",
+    "the sea and space",
+    "enforcement"
+   ]
+  },
+  {
+   "code": "3612",
+   "title": "Evidence and proof",
+   "real": "Evidence",
+   "blurb": "What a court will accept, and how much is enough.",
+   "buildsOn": [
+    "3606"
+   ],
+   "nearby": [
+    "2306"
+   ],
+   "topics": [
+    "kinds of evidence",
+    "witnesses",
+    "documents",
+    "experts",
+    "hearsay",
+    "burden of proof",
+    "standards of proof",
+    "forensic science"
+   ]
+  },
+  {
+   "code": "3613",
+   "title": "Law and technology",
+   "real": "Privacy, intellectual property and tech law",
+   "blurb": "Copyright, data and the law of new things.",
+   "buildsOn": [
+    "3608"
+   ],
+   "nearby": [],
+   "topics": [
+    "copyright",
+    "patents",
+    "trademarks",
+    "privacy law",
+    "data protection",
+    "online speech",
+    "liability for platforms",
+    "AI and law"
+   ]
+  }
+ ]
+}

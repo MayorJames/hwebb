@@ -1,0 +1,275 @@
+{
+ "family": "3700",
+ "nodes": [
+  {
+   "code": "3701",
+   "title": "Why nations fight",
+   "real": "Causes of war",
+   "blurb": "Theories of why conflict starts.",
+   "buildsOn": [
+    "005"
+   ],
+   "nearby": [
+    "3502"
+   ],
+   "topics": [
+    "what war is",
+    "causes",
+    "resources and land",
+    "ideas and identity",
+    "leaders and misjudgment",
+    "alliances",
+    "economic causes",
+    "wars that were avoided"
+   ]
+  },
+  {
+   "code": "3702",
+   "title": "How wars are fought",
+   "real": "Strategy and tactics",
+   "blurb": "Armies, plans and the logic of battle.",
+   "buildsOn": [
+    "3701"
+   ],
+   "nearby": [],
+   "topics": [
+    "strategy and tactics",
+    "land, sea, air",
+    "logistics",
+    "intelligence",
+    "defense and offense",
+    "guerrilla war",
+    "war termination",
+    "case studies"
+   ]
+  },
+  {
+   "code": "3703",
+   "title": "Weapons and technology",
+   "real": "Military technology",
+   "blurb": "How tools changed war.",
+   "buildsOn": [
+    "3702"
+   ],
+   "nearby": [
+    "1101"
+   ],
+   "topics": [
+    "early weapons",
+    "gunpowder",
+    "ships",
+    "machines",
+    "aircraft",
+    "radar and computers",
+    "precision weapons",
+    "cyber and drones"
+   ]
+  },
+  {
+   "code": "3704",
+   "title": "Diplomacy",
+   "real": "Diplomacy and negotiation",
+   "blurb": "Solving disputes without fighting.",
+   "buildsOn": [
+    "3701"
+   ],
+   "nearby": [],
+   "topics": [
+    "what diplomats do",
+    "treaties",
+    "negotiation",
+    "alliances",
+    "summits",
+    "sanctions",
+    "secret diplomacy",
+    "case studies"
+   ]
+  },
+  {
+   "code": "3705",
+   "title": "How nations relate",
+   "real": "International relations",
+   "blurb": "Theories and the shape of world politics.",
+   "buildsOn": [
+    "3701",
+    "3704"
+   ],
+   "nearby": [],
+   "topics": [
+    "realizm",
+    "liberalism",
+    "constructivism",
+    "power and balance",
+    "institutions",
+    "regional orders",
+    "empires",
+    "the post-Cold War world"
+   ]
+  },
+  {
+   "code": "3706",
+   "title": "The United Nations and global bodies",
+   "real": "International organizations",
+   "blurb": "How countries cooperate.",
+   "buildsOn": [
+    "3705"
+   ],
+   "nearby": [],
+   "topics": [
+    "the UN",
+    "the Security Council",
+    "peacekeeping",
+    "the WTO and IMF",
+    "regional unions",
+    "NGOs",
+    "global health bodies",
+    "limits of cooperation"
+   ]
+  },
+  {
+   "code": "3707",
+   "title": "Deterrence and security",
+   "real": "Alliances and deterrence",
+   "blurb": "Staying safe by threatening to respond.",
+   "buildsOn": [
+    "3705"
+   ],
+   "nearby": [],
+   "topics": [
+    "what security is",
+    "deterrence",
+    "alliances",
+    "arms races",
+    "the security dilemma",
+    "defense budgets",
+    "collective security",
+    "new threats"
+   ]
+  },
+  {
+   "code": "3708",
+   "title": "Nuclear weapons",
+   "real": "Nuclear weapons and arms control",
+   "blurb": "How the bomb works, and how it's been managed.",
+   "buildsOn": [
+    "3707"
+   ],
+   "nearby": [
+    "909"
+   ],
+   "topics": [
+    "fission and fusion",
+    "the first bombs",
+    "the Cold War arms race",
+    "deterrence",
+    "treaties",
+    "proliferation",
+    "nuclear accidents",
+    "disarmament"
+   ]
+  },
+  {
+   "code": "3709",
+   "title": "Civil wars and insurgency",
+   "real": "Internal conflict",
+   "blurb": "Wars inside states.",
+   "buildsOn": [
+    "3701"
+   ],
+   "nearby": [],
+   "topics": [
+    "causes",
+    "ethnic and religious conflict",
+    "insurgency",
+    "state collapse",
+    "foreign involvement",
+    "refugees",
+    "ending a civil war",
+    "rebuilding"
+   ]
+  },
+  {
+   "code": "3710",
+   "title": "Making peace",
+   "real": "Peacebuilding and conflict resolution",
+   "blurb": "Ending conflict and keeping it ended.",
+   "buildsOn": [
+    "3704"
+   ],
+   "nearby": [],
+   "topics": [
+    "ceasefires",
+    "negotiation",
+    "mediation",
+    "peace agreements",
+    "truth and reconciliation",
+    "peacekeeping",
+    "development and peace",
+    "everyday peacemaking"
+   ]
+  },
+  {
+   "code": "3711",
+   "title": "Spies and secrets",
+   "real": "Intelligence",
+   "blurb": "Gathering information about others, and keeping secrets.",
+   "buildsOn": [
+    "3707",
+    "012"
+   ],
+   "nearby": [],
+   "topics": [
+    "what intelligence is",
+    "spies and agencies",
+    "signals and codes",
+    "analysis",
+    "covert action",
+    "oversight",
+    "famous cases",
+    "privacy and surveillance"
+   ]
+  },
+  {
+   "code": "3712",
+   "title": "The laws of war",
+   "real": "Humanitarian law and war crimes",
+   "blurb": "Rules even enemies must follow.",
+   "buildsOn": [
+    "3702"
+   ],
+   "nearby": [
+    "3611"
+   ],
+   "topics": [
+    "the Geneva Conventions",
+    "civilians",
+    "prisoners",
+    "weapons limits",
+    "war crimes",
+    "tribunals",
+    "genocide",
+    "enforcement"
+   ]
+  },
+  {
+   "code": "3713",
+   "title": "Terrorism and counterterrorism",
+   "real": "Terrorism and responses",
+   "blurb": "What terrorism is, and how states respond.",
+   "buildsOn": [
+    "3701"
+   ],
+   "nearby": [],
+   "topics": [
+    "defining terrorism",
+    "history",
+    "groups and motives",
+    "methods",
+    "responses",
+    "security versus liberty",
+    "prevention",
+    "coverage and fear"
+   ]
+  }
+ ]
+}

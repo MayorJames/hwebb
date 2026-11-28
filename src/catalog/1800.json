@@ -1,0 +1,318 @@
+{
+ "family": "1800",
+ "nodes": [
+  {
+   "code": "1801",
+   "title": "Growing plants",
+   "real": "Horticulture and plant science",
+   "blurb": "Seeds, light, water and what plants need.",
+   "buildsOn": [
+    "006",
+    "008"
+   ],
+   "nearby": [
+    "1607"
+   ],
+   "topics": [
+    "seeds and germination",
+    "light",
+    "water",
+    "soil and pots",
+    "pruning",
+    "flowers and fruit",
+    "houseplants",
+    "propagation"
+   ]
+  },
+  {
+   "code": "1802",
+   "title": "Fields and crops",
+   "real": "Agronomy",
+   "blurb": "How grains, beans and roots are grown at scale.",
+   "buildsOn": [
+    "1801"
+   ],
+   "nearby": [
+    "1312"
+   ],
+   "topics": [
+    "cereal crops",
+    "legumes",
+    "root crops",
+    "planting and harvest",
+    "crop rotation",
+    "yield",
+    "cover crops",
+    "no-till and organic"
+   ]
+  },
+  {
+   "code": "1803",
+   "title": "Raising animals",
+   "real": "Animal husbandry",
+   "blurb": "Cattle, pigs, chickens and the care they need.",
+   "buildsOn": [
+    "006",
+    "008"
+   ],
+   "nearby": [
+    "1608"
+   ],
+   "topics": [
+    "cattle",
+    "sheep and goats",
+    "pigs",
+    "poultry",
+    "feed and nutrition",
+    "breeding",
+    "animal welfare",
+    "dairy and eggs"
+   ]
+  },
+  {
+   "code": "1804",
+   "title": "Pests, weeds and plant disease",
+   "real": "Crop protection",
+   "blurb": "Protecting crops without ruining the land.",
+   "buildsOn": [
+    "1802"
+   ],
+   "nearby": [
+    "1609"
+   ],
+   "topics": [
+    "weeds",
+    "insects",
+    "plant diseases",
+    "pesticides",
+    "integrated pest management",
+    "biological control",
+    "resistance",
+    "organic methods"
+   ]
+  },
+  {
+   "code": "1805",
+   "title": "Feeding the soil",
+   "real": "Soil fertility and fertilizers",
+   "blurb": "Nutrients, compost and keeping fields productive.",
+   "buildsOn": [
+    "1802"
+   ],
+   "nearby": [
+    "1214"
+   ],
+   "topics": [
+    "plant nutrients",
+    "nitrogen and the Haber process",
+    "manure and compost",
+    "green manure",
+    "soil tests",
+    "erosion",
+    "salt and acid soils",
+    "regenerative farming"
+   ]
+  },
+  {
+   "code": "1806",
+   "title": "Water for farms",
+   "real": "Irrigation and farm water",
+   "blurb": "Getting water to crops, and not wasting it.",
+   "buildsOn": [
+    "1802"
+   ],
+   "nearby": [
+    "1308"
+   ],
+   "topics": [
+    "rainfall and drought",
+    "irrigation methods",
+    "drip and sprinkler",
+    "wells and canals",
+    "water rights",
+    "salinity",
+    "farm ponds",
+    "saving water"
+   ]
+  },
+  {
+   "code": "1807",
+   "title": "Trees and forests",
+   "real": "Forestry",
+   "blurb": "Growing, harvesting and protecting woods.",
+   "buildsOn": [
+    "006",
+    "008"
+   ],
+   "nearby": [
+    "1607",
+    "1401"
+   ],
+   "topics": [
+    "tree biology",
+    "forest types",
+    "planting and thinning",
+    "logging",
+    "fire",
+    "wood products",
+    "forest health",
+    "community forests"
+   ]
+  },
+  {
+   "code": "1808",
+   "title": "Fish and the sea",
+   "real": "Fisheries and aquaculture",
+   "blurb": "Catching and raising fish and shellfish.",
+   "buildsOn": [
+    "006",
+    "008"
+   ],
+   "nearby": [
+    "1608",
+    "1305"
+   ],
+   "topics": [
+    "fish biology",
+    "fishing methods",
+    "overfishing",
+    "quotas",
+    "fish farms",
+    "shellfish",
+    "seaweed",
+    "ocean food webs"
+   ]
+  },
+  {
+   "code": "1809",
+   "title": "Farm machines and technology",
+   "real": "Agricultural technology",
+   "blurb": "Tractors, sensors and the tools behind modern farms.",
+   "buildsOn": [
+    "1802"
+   ],
+   "nearby": [
+    "1107"
+   ],
+   "topics": [
+    "the plow and the tractor",
+    "harvesters",
+    "GPS and precision farming",
+    "drones and sensors",
+    "greenhouses",
+    "vertical farms",
+    "robotics",
+    "data in farming"
+   ]
+  },
+  {
+   "code": "1810",
+   "title": "Making food keep",
+   "real": "Food science and preservation",
+   "blurb": "Why food spoils and how we stop it.",
+   "buildsOn": [
+    "1802"
+   ],
+   "nearby": [
+    "1210"
+   ],
+   "topics": [
+    "why food spoils",
+    "drying and salting",
+    "canning",
+    "freezing",
+    "fermenting",
+    "pasteurizing",
+    "packaging",
+    "additives"
+   ]
+  },
+  {
+   "code": "1811",
+   "title": "Seeds and breeding",
+   "real": "Plant and animal breeding",
+   "blurb": "Choosing the best parents, and genes in farming.",
+   "buildsOn": [
+    "1801"
+   ],
+   "nearby": [
+    "1603"
+   ],
+   "topics": [
+    "domestication",
+    "selective breeding",
+    "hybrids",
+    "seed saving",
+    "the green revolution",
+    "GMO crops",
+    "livestock genetics",
+    "crop diversity"
+   ]
+  },
+  {
+   "code": "1812",
+   "title": "Feeding the world",
+   "real": "Food systems and security",
+   "blurb": "From farm to plate, and who goes hungry.",
+   "buildsOn": [
+    "1802",
+    "1808"
+   ],
+   "nearby": [
+    "3310"
+   ],
+   "topics": [
+    "the food chain",
+    "hunger and famine",
+    "food prices",
+    "waste",
+    "global trade in food",
+    "diets and land",
+    "smallholders",
+    "the future of food"
+   ]
+  },
+  {
+   "code": "1813",
+   "title": "Caring for animals",
+   "real": "Veterinary science",
+   "blurb": "Health, medicine and welfare for animals.",
+   "buildsOn": [
+    "1803"
+   ],
+   "nearby": [
+    "1701"
+   ],
+   "topics": [
+    "animal anatomy",
+    "vaccines",
+    "common diseases",
+    "first aid",
+    "surgery",
+    "pets and livestock",
+    "zoonoses",
+    "animal welfare"
+   ]
+  },
+  {
+   "code": "1814",
+   "title": "Gardens",
+   "real": "Gardening",
+   "blurb": "Beds, borders, vegetables and flowers at home.",
+   "buildsOn": [
+    "1801"
+   ],
+   "nearby": [],
+   "topics": [
+    "planning a garden",
+    "beds and containers",
+    "vegetables",
+    "herbs",
+    "flowers",
+    "compost",
+    "attracting wildlife",
+    "seasonal care"
+   ]
+  }
+ ]
+}

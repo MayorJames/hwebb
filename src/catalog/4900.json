@@ -1,0 +1,282 @@
+{
+ "family": "4900",
+ "nodes": [
+  {
+   "code": "4901",
+   "title": "Designing for people",
+   "real": "Design thinking",
+   "blurb": "Starting from what people need.",
+   "buildsOn": [
+    "011",
+    "001"
+   ],
+   "nearby": [
+    "1101"
+   ],
+   "topics": [
+    "needs",
+    "research",
+    "ideas",
+    "prototypes",
+    "testing",
+    "iteration",
+    "teamwork",
+    "ethics"
+   ]
+  },
+  {
+   "code": "4902",
+   "title": "Letters and layouts",
+   "real": "Typography and graphic design",
+   "blurb": "Type, grids and visual communication.",
+   "buildsOn": [
+    "011",
+    "001"
+   ],
+   "nearby": [
+    "4804"
+   ],
+   "topics": [
+    "letterforms",
+    "fonts",
+    "spacing",
+    "grids",
+    "hierarchy",
+    "color",
+    "logos",
+    "posters and layouts"
+   ]
+  },
+  {
+   "code": "4903",
+   "title": "Things you use",
+   "real": "Industrial and product design",
+   "blurb": "Designing objects people hold and use.",
+   "buildsOn": [
+    "4901"
+   ],
+   "nearby": [],
+   "topics": [
+    "function and form",
+    "ergonomics",
+    "materials",
+    "sketching",
+    "models",
+    "manufacturing",
+    "packaging",
+    "classic designs"
+   ]
+  },
+  {
+   "code": "4904",
+   "title": "Screens and interfaces",
+   "real": "UX and interface design",
+   "blurb": "Making software that people can use.",
+   "buildsOn": [
+    "4901"
+   ],
+   "nearby": [
+    "2001"
+   ],
+   "topics": [
+    "users",
+    "flows",
+    "wireframes",
+    "layout",
+    "interaction",
+    "usability testing",
+    "accessibility",
+    "design systems"
+   ]
+  },
+  {
+   "code": "4905",
+   "title": "Buildings",
+   "real": "Architecture basics",
+   "blurb": "How buildings stand, shelter and feel.",
+   "buildsOn": [
+    "4901"
+   ],
+   "nearby": [
+    "1103"
+   ],
+   "topics": [
+    "shelter",
+    "structure",
+    "materials",
+    "light",
+    "plans and sections",
+    "rooms and flow",
+    "climate",
+    "building codes"
+   ]
+  },
+  {
+   "code": "4906",
+   "title": "Architecture through time",
+   "real": "Architectural history",
+   "blurb": "Temples, castles, skyscrapers and everything between.",
+   "buildsOn": [
+    "4905"
+   ],
+   "nearby": [],
+   "topics": [
+    "ancient buildings",
+    "Greek and Roman",
+    "Gothic",
+    "Renaissance",
+    "industrial",
+    "modernism",
+    "vernacular building",
+    "today"
+   ]
+  },
+  {
+   "code": "4907",
+   "title": "Places for people",
+   "real": "Urban planning",
+   "blurb": "Streets, parks and how cities are shaped.",
+   "buildsOn": [
+    "4905"
+   ],
+   "nearby": [
+    "3906"
+   ],
+   "topics": [
+    "land use",
+    "streets",
+    "transit",
+    "housing",
+    "public space",
+    "zoning",
+    "participation",
+    "planning history"
+   ]
+  },
+  {
+   "code": "4908",
+   "title": "Inside spaces",
+   "real": "Interior design",
+   "blurb": "Rooms, light and furniture.",
+   "buildsOn": [
+    "4905"
+   ],
+   "nearby": [],
+   "topics": [
+    "space planning",
+    "light",
+    "color",
+    "furniture",
+    "materials",
+    "sound and comfort",
+    "styles",
+    "small spaces"
+   ]
+  },
+  {
+   "code": "4909",
+   "title": "Outdoor spaces",
+   "real": "Landscape architecture",
+   "blurb": "Gardens, parks and the land around us.",
+   "buildsOn": [
+    "4907"
+   ],
+   "nearby": [],
+   "topics": [
+    "site",
+    "plants",
+    "water",
+    "paths",
+    "gardens",
+    "parks",
+    "ecology",
+    "garden history"
+   ]
+  },
+  {
+   "code": "4910",
+   "title": "Clothes",
+   "real": "Fashion and textiles design",
+   "blurb": "How clothes are designed, made and worn.",
+   "buildsOn": [
+    "4901"
+   ],
+   "nearby": [],
+   "topics": [
+    "fabrics",
+    "patterns",
+    "construction",
+    "color and style",
+    "fashion cycles",
+    "fashion history",
+    "fast fashion",
+    "sustainable fashion"
+   ]
+  },
+  {
+   "code": "4911",
+   "title": "Drafting and modeling",
+   "real": "Technical drawing and CAD",
+   "blurb": "Drawings that others can build from.",
+   "buildsOn": [
+    "306",
+    "4901"
+   ],
+   "nearby": [],
+   "topics": [
+    "plans and elevations",
+    "scale",
+    "dimensions",
+    "sections",
+    "isometric drawing",
+    "CAD",
+    "3D models",
+    "sharing drawings"
+   ]
+  },
+  {
+   "code": "4912",
+   "title": "Design for everyone",
+   "real": "Accessibility and universal design",
+   "blurb": "Designing so everyone can take part.",
+   "buildsOn": [
+    "4901"
+   ],
+   "nearby": [
+    "4006"
+   ],
+   "topics": [
+    "kinds of disability",
+    "barriers",
+    "universal design",
+    "buildings",
+    "digital accessibility",
+    "communication",
+    "standards",
+    "design with, not for"
+   ]
+  },
+  {
+   "code": "4913",
+   "title": "Green building",
+   "real": "Sustainable architecture",
+   "blurb": "Buildings that use less and last longer.",
+   "buildsOn": [
+    "4905"
+   ],
+   "nearby": [
+    "1402"
+   ],
+   "topics": [
+    "energy in buildings",
+    "insulation",
+    "passive design",
+    "materials",
+    "water",
+    "renovation",
+    "certification",
+    "living buildings"
+   ]
+  }
+ ]
+}

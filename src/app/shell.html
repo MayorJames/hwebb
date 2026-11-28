@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learning Web</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/*@APP_CSS@*/</style>
+</head>
+<body>
+<div class="gridbg"></div>
+<svg id="map" role="img" aria-label="The learning web: ten families of ideas on the arms of an orb web, first ideas at the center, harder ones further out. Each arm opens into its nodes."><g id="vp"><g id="web"></g><g id="hubs"></g><g id="edges"></g><g id="nodes"></g><circle id="spark" r="6" fill="#ffd166" opacity="0"/></g><g id="tip" opacity="0"><rect id="tipb" rx="6" height="26"/><text id="tipt" y="18"></text></g></svg>
+
+<aside class="panel" id="panel" aria-label="Contents and console">
+  <div class="tb"><h1>Learning Web</h1><div class="sheet">100 nodes<br><span id="builtCount"></span> built</div></div>
+  <div class="con">
+    <input id="q" type="search" placeholder="Search, or type help" autocomplete="off" aria-label="Search or command">
+    <div class="out" id="out" aria-live="polite">Try <button data-cmd="path 003 905">path 003 905</button> or <button data-cmd="open 403">open 403</button></div>
+    <button class="btn ghost mtoggle" id="mt" type="button" aria-expanded="false" style="width:100%;margin:4px 0 4px">Contents</button>
+  </div>
+  <div class="scroll"><div class="toc" id="toc"></div></div>
+  <div class="card" id="card"></div>
+</aside>
+<nav class="crumb" id="crumb" aria-label="Where you are" hidden><button type="button" id="clr">‹ Whole web</button><div id="crumbt"></div></nav>
+<div class="zoom"><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button><button type="button" id="zfit" aria-label="Show the whole web" title="Whole web" style="font-size:14px">all</button></div>
+<div class="legend" id="legend"></div>
+
+<div class="over" id="over" role="dialog" aria-modal="true" aria-labelledby="otitle" hidden>
+  <div class="ohead"><b id="ocode"></b><span id="otitle"></span><button class="btn ghost" id="oback" type="button">Back to the web</button></div>
+  <div class="obody" id="obody"></div>
+</div>
+
+
+<!--@SOURCES@-->
+<!--@CATALOG@-->
+<script>
+/*@APP_JS@*/</script>
+</body>
+</html>

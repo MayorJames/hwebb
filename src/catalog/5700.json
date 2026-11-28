@@ -1,0 +1,298 @@
+{
+ "family": "5700",
+ "nodes": [
+  {
+   "code": "5701",
+   "title": "Why we play",
+   "real": "Play and games",
+   "blurb": "What play is, and why every culture has it.",
+   "buildsOn": [
+    "006"
+   ],
+   "nearby": [
+    "2403"
+   ],
+   "topics": [
+    "what play is",
+    "play in animals",
+    "children's play",
+    "rules and games",
+    "games of chance and skill",
+    "competition",
+    "cooperation",
+    "play across life"
+   ]
+  },
+  {
+   "code": "5702",
+   "title": "Running, jumping and throwing",
+   "real": "Athletics and track and field",
+   "blurb": "The basic moves of sport.",
+   "buildsOn": [
+    "006"
+   ],
+   "nearby": [
+    "1902"
+   ],
+   "topics": [
+    "running",
+    "sprinting",
+    "jumping",
+    "throwing",
+    "training",
+    "technique",
+    "competition",
+    "track history"
+   ]
+  },
+  {
+   "code": "5703",
+   "title": "Ball sports",
+   "real": "Team ball sports",
+   "blurb": "Football, basketball, baseball and more.",
+   "buildsOn": [
+    "5702"
+   ],
+   "nearby": [],
+   "topics": [
+    "soccer",
+    "basketball",
+    "baseball",
+    "American football",
+    "volleyball",
+    "rugby",
+    "cricket",
+    "team tactics"
+   ]
+  },
+  {
+   "code": "5704",
+   "title": "Racket and bat sports",
+   "real": "Racket sports and golf",
+   "blurb": "Tennis, badminton, table tennis, golf and more.",
+   "buildsOn": [
+    "5702"
+   ],
+   "nearby": [],
+   "topics": [
+    "tennis",
+    "badminton",
+    "table tennis",
+    "squash",
+    "golf",
+    "hitting technique",
+    "scoring",
+    "strategy"
+   ]
+  },
+  {
+   "code": "5705",
+   "title": "Water sports",
+   "real": "Swimming and water sports",
+   "blurb": "In, on and under the water.",
+   "buildsOn": [
+    "5702"
+   ],
+   "nearby": [],
+   "topics": [
+    "swimming strokes",
+    "water safety",
+    "diving",
+    "rowing",
+    "sailing",
+    "surfing",
+    "paddling",
+    "open water"
+   ]
+  },
+  {
+   "code": "5706",
+   "title": "Strength and combat sports",
+   "real": "Strength sports and martial arts",
+   "blurb": "Lifting, wrestling and fighting arts.",
+   "buildsOn": [
+    "5702"
+   ],
+   "nearby": [],
+   "topics": [
+    "weightlifting",
+    "wrestling",
+    "boxing",
+    "judo",
+    "karate",
+    "taekwondo",
+    "kung fu",
+    "safety and discipline"
+   ]
+  },
+  {
+   "code": "5707",
+   "title": "Winter and mountain sports",
+   "real": "Winter and mountain sports",
+   "blurb": "Skiing, skating and climbing.",
+   "buildsOn": [
+    "5702"
+   ],
+   "nearby": [],
+   "topics": [
+    "skiing",
+    "snowboarding",
+    "skating",
+    "hockey",
+    "climbing",
+    "mountaineering",
+    "avalanche safety",
+    "gear"
+   ]
+  },
+  {
+   "code": "5708",
+   "title": "The science of sport",
+   "real": "Sports science",
+   "blurb": "Physics, biology and data behind performance.",
+   "buildsOn": [
+    "006"
+   ],
+   "nearby": [
+    "802",
+    "1902"
+   ],
+   "topics": [
+    "motion and forces",
+    "energy and fuel",
+    "the body",
+    "training",
+    "recovery",
+    "equipment",
+    "analytics",
+    "psychology"
+   ]
+  },
+  {
+   "code": "5709",
+   "title": "Board and card games",
+   "real": "Tabletop games",
+   "blurb": "Dice, cards and boards.",
+   "buildsOn": [
+    "702"
+   ],
+   "nearby": [
+    "713"
+   ],
+   "topics": [
+    "classic board games",
+    "card games",
+    "dice games",
+    "strategy",
+    "luck and skill",
+    "party games",
+    "role-playing games",
+    "design"
+   ]
+  },
+  {
+   "code": "5710",
+   "title": "Chess and strategy games",
+   "real": "Chess and Go",
+   "blurb": "Games of pure strategy.",
+   "buildsOn": [
+    "5709"
+   ],
+   "nearby": [],
+   "topics": [
+    "the rules of chess",
+    "openings",
+    "tactics",
+    "endgames",
+    "strategy",
+    "Go",
+    "chess and computers",
+    "playing well"
+   ]
+  },
+  {
+   "code": "5711",
+   "title": "Puzzles",
+   "real": "Puzzles and brain teasers",
+   "blurb": "Crosswords, riddles and logic puzzles.",
+   "buildsOn": [
+    "011"
+   ],
+   "nearby": [],
+   "topics": [
+    "riddles",
+    "crosswords",
+    "sudoku",
+    "logic puzzles",
+    "mechanical puzzles",
+    "puzzle hunts",
+    "solving strategies",
+    "making puzzles"
+   ]
+  },
+  {
+   "code": "5712",
+   "title": "Video games",
+   "real": "Video games",
+   "blurb": "Playing and making digital games.",
+   "buildsOn": [
+    "006"
+   ],
+   "nearby": [
+    "2001"
+   ],
+   "topics": [
+    "history of video games",
+    "genres",
+    "skill and play",
+    "game design",
+    "making a game",
+    "esports",
+    "games and learning",
+    "games and wellbeing"
+   ]
+  },
+  {
+   "code": "5713",
+   "title": "Hobbies and collecting",
+   "real": "Hobbies and collecting",
+   "blurb": "Stamps, birds, models and other pastimes.",
+   "buildsOn": [
+    "5701"
+   ],
+   "nearby": [],
+   "topics": [
+    "choosing a hobby",
+    "collecting",
+    "model building",
+    "bird-watching",
+    "photography",
+    "gaming communities",
+    "clubs",
+    "hobbies and wellbeing"
+   ]
+  },
+  {
+   "code": "5714",
+   "title": "Sport and society",
+   "real": "Sport, culture and society",
+   "blurb": "Why sport matters beyond the game.",
+   "buildsOn": [
+    "006"
+   ],
+   "nearby": [
+    "3801"
+   ],
+   "topics": [
+    "sport and history",
+    "the Olympics",
+    "fans",
+    "money in sport",
+    "gender and sport",
+    "sport and politics",
+    "doping",
+    "sport and identity"
+   ]
+  }
+ ]
+}

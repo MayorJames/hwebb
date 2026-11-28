@@ -1,0 +1,1 @@
+2026-11-28T22:40Z | page-researcher | RESEARCHED | Tour plan in The Phrasebook (no kit yet, theme-designer needed): core idea = understood input; guess = a year of hearing it; 10 cards; sources are Wikipedia pages opened, primary papers not reachable

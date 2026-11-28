@@ -1,0 +1,277 @@
+{
+ "family": "3500",
+ "nodes": [
+  {
+   "code": "3501",
+   "title": "Who decides for us",
+   "real": "Political science basics",
+   "blurb": "How groups decide, and why we have governments.",
+   "buildsOn": [
+    "005"
+   ],
+   "nearby": [],
+   "topics": [
+    "what politics is",
+    "power",
+    "authority",
+    "legitimacy",
+    "order and freedom",
+    "why states exist",
+    "political questions",
+    "how political science works"
+   ]
+  },
+  {
+   "code": "3502",
+   "title": "States and nations",
+   "real": "The state and nationalism",
+   "blurb": "Countries, borders and the idea of a nation.",
+   "buildsOn": [
+    "3501"
+   ],
+   "nearby": [],
+   "topics": [
+    "what a state is",
+    "nations",
+    "sovereignty",
+    "borders",
+    "federal and unitary",
+    "colonies",
+    "nationalism",
+    "failed states"
+   ]
+  },
+  {
+   "code": "3503",
+   "title": "Democracy and elections",
+   "real": "Democracy and elections",
+   "blurb": "How people choose leaders, and how votes count.",
+   "buildsOn": [
+    "3502",
+    "701"
+   ],
+   "nearby": [],
+   "topics": [
+    "what democracy is",
+    "direct and representative",
+    "voting systems",
+    "elections",
+    "voting rights",
+    "campaigns",
+    "fairness",
+    "democratic backsliding"
+   ]
+  },
+  {
+   "code": "3504",
+   "title": "Other ways to rule",
+   "real": "Authoritarian and mixed regimes",
+   "blurb": "Monarchies, one-party states and military rule.",
+   "buildsOn": [
+    "3502"
+   ],
+   "nearby": [],
+   "topics": [
+    "monarchy",
+    "one-party rule",
+    "dictatorship",
+    "military rule",
+    "theocracy",
+    "propaganda",
+    "repression",
+    "transitions"
+   ]
+  },
+  {
+   "code": "3505",
+   "title": "Constitutions and institutions",
+   "real": "Constitutions and institutions",
+   "blurb": "The rules that shape how power works.",
+   "buildsOn": [
+    "3502"
+   ],
+   "nearby": [],
+   "topics": [
+    "written constitutions",
+    "separation of powers",
+    "legislatures",
+    "executives",
+    "courts",
+    "checks and balances",
+    "federalism",
+    "amendments"
+   ]
+  },
+  {
+   "code": "3506",
+   "title": "Parties and voters",
+   "real": "Political behavior and parties",
+   "blurb": "Why people vote and join parties.",
+   "buildsOn": [
+    "3503"
+   ],
+   "nearby": [],
+   "topics": [
+    "parties",
+    "interest groups",
+    "voter behavior",
+    "polarization",
+    "campaign money",
+    "turnout",
+    "media and politics",
+    "political participation"
+   ]
+  },
+  {
+   "code": "3507",
+   "title": "Ideas about government",
+   "real": "Political ideologies",
+   "blurb": "Liberalism, conservatism, socialism and others.",
+   "buildsOn": [
+    "3505"
+   ],
+   "nearby": [
+    "2607"
+   ],
+   "topics": [
+    "liberalism",
+    "conservatism",
+    "socialism",
+    "nationalism",
+    "anarchism",
+    "feminism",
+    "environmentalism",
+    "left and right"
+   ]
+  },
+  {
+   "code": "3508",
+   "title": "Making policy",
+   "real": "Public policy",
+   "blurb": "How problems become laws and programs.",
+   "buildsOn": [
+    "3505"
+   ],
+   "nearby": [
+    "3312"
+   ],
+   "topics": [
+    "problems and agendas",
+    "lawmaking",
+    "bureaucracy",
+    "implementation",
+    "evaluation",
+    "budgets",
+    "lobbying",
+    "policy case studies"
+   ]
+  },
+  {
+   "code": "3509",
+   "title": "Local to national",
+   "real": "Federalism and local government",
+   "blurb": "How cities, states and countries share power.",
+   "buildsOn": [
+    "3505"
+   ],
+   "nearby": [],
+   "topics": [
+    "levels of government",
+    "cities and counties",
+    "schools and services",
+    "taxes",
+    "national versus local",
+    "regional politics",
+    "participation",
+    "elections"
+   ]
+  },
+  {
+   "code": "3510",
+   "title": "Polls and public opinion",
+   "real": "Polling and public opinion",
+   "blurb": "Measuring what people think.",
+   "buildsOn": [
+    "3506"
+   ],
+   "nearby": [
+    "705"
+   ],
+   "topics": [
+    "how polls work",
+    "samples and error",
+    "question wording",
+    "opinion and media",
+    "forecasts",
+    "polling failures",
+    "reading a poll",
+    "opinion change"
+   ]
+  },
+  {
+   "code": "3511",
+   "title": "Power, protest and movements",
+   "real": "Social and political movements",
+   "blurb": "How ordinary people change laws.",
+   "buildsOn": [
+    "3506"
+   ],
+   "nearby": [
+    "3813"
+   ],
+   "topics": [
+    "protest",
+    "strikes",
+    "civil disobedience",
+    "movement tactics",
+    "backlash",
+    "digital activism",
+    "success and failure",
+    "case studies"
+   ]
+  },
+  {
+   "code": "3512",
+   "title": "Governments compared",
+   "real": "Comparative politics",
+   "blurb": "Why countries are governed so differently.",
+   "buildsOn": [
+    "3504",
+    "3505"
+   ],
+   "nearby": [],
+   "topics": [
+    "how to compare",
+    "presidential and parliamentary",
+    "party systems",
+    "welfare states",
+    "development and democracy",
+    "regions",
+    "revolutions",
+    "case studies"
+   ]
+  },
+  {
+   "code": "3513",
+   "title": "Politics and money",
+   "real": "Political economy",
+   "blurb": "How power and wealth shape each other.",
+   "buildsOn": [
+    "3508"
+   ],
+   "nearby": [
+    "3308"
+   ],
+   "topics": [
+    "who gets what",
+    "lobbying and money",
+    "regulation",
+    "economic voting",
+    "inequality and power",
+    "globalization and politics",
+    "corruption",
+    "public goods"
+   ]
+  }
+ ]
+}

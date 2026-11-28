@@ -1,0 +1,257 @@
+{
+ "family": "4700",
+ "nodes": [
+  {
+   "code": "4701",
+   "title": "Numbers and counting",
+   "real": "History of mathematics",
+   "blurb": "From tally marks to modern math.",
+   "buildsOn": [
+    "002",
+    "003"
+   ],
+   "nearby": [],
+   "topics": [
+    "tallies and counting",
+    "Babylonian math",
+    "Egyptian math",
+    "Greek geometry",
+    "Indian numerals",
+    "Islamic algebra",
+    "the calculus",
+    "modern mathematics"
+   ]
+  },
+  {
+   "code": "4702",
+   "title": "How science grew",
+   "real": "History of science",
+   "blurb": "How people came to understand the natural world.",
+   "buildsOn": [
+    "4201"
+   ],
+   "nearby": [],
+   "topics": [
+    "early observation",
+    "Greek science",
+    "Islamic science",
+    "the Scientific Revolution",
+    "chemistry and biology",
+    "Darwin",
+    "physics' revolutions",
+    "science today"
+   ]
+  },
+  {
+   "code": "4703",
+   "title": "Tools and technology",
+   "real": "History of technology",
+   "blurb": "The things that changed how people live.",
+   "buildsOn": [
+    "4201"
+   ],
+   "nearby": [],
+   "topics": [
+    "stone tools",
+    "metals",
+    "the wheel",
+    "farming tools",
+    "machines",
+    "printing",
+    "steam and electricity",
+    "computers"
+   ]
+  },
+  {
+   "code": "4704",
+   "title": "How medicine grew",
+   "real": "History of medicine",
+   "blurb": "From healers to hospitals.",
+   "buildsOn": [
+    "4201"
+   ],
+   "nearby": [
+    "1707"
+   ],
+   "topics": [
+    "early healing",
+    "Greek and Roman medicine",
+    "medieval medicine",
+    "anatomy",
+    "germs and vaccines",
+    "surgery",
+    "modern medicine",
+    "plagues"
+   ]
+  },
+  {
+   "code": "4705",
+   "title": "Money and trade",
+   "real": "Economic history",
+   "blurb": "Barter, coins, banks and markets through time.",
+   "buildsOn": [
+    "4201",
+    "111"
+   ],
+   "nearby": [],
+   "topics": [
+    "barter and gifts",
+    "coins",
+    "trade routes",
+    "banks",
+    "companies",
+    "the Industrial Revolution",
+    "money in crisis",
+    "the modern economy"
+   ]
+  },
+  {
+   "code": "4706",
+   "title": "Writing and books",
+   "real": "History of writing and printing",
+   "blurb": "From clay tablets to e-books.",
+   "buildsOn": [
+    "001"
+   ],
+   "nearby": [
+    "2907"
+   ],
+   "topics": [
+    "first writing",
+    "scrolls",
+    "codices",
+    "copying by hand",
+    "the printing press",
+    "newspapers",
+    "typewriters",
+    "digital text"
+   ]
+  },
+  {
+   "code": "4707",
+   "title": "How cities began",
+   "real": "History of cities",
+   "blurb": "How and why people started living close together.",
+   "buildsOn": [
+    "4201"
+   ],
+   "nearby": [],
+   "topics": [
+    "the first cities",
+    "ancient cities",
+    "medieval towns",
+    "trade cities",
+    "industrial cities",
+    "planning",
+    "the modern city",
+    "cities of the future"
+   ]
+  },
+  {
+   "code": "4708",
+   "title": "Food",
+   "real": "History of food",
+   "blurb": "What people ate, and how it changed the world.",
+   "buildsOn": [
+    "4201"
+   ],
+   "nearby": [],
+   "topics": [
+    "foragers and farmers",
+    "spices",
+    "the Columbian exchange",
+    "sugar",
+    "cooking and class",
+    "preservation",
+    "industrial food",
+    "food today"
+   ]
+  },
+  {
+   "code": "4709",
+   "title": "Energy and power",
+   "real": "History of energy",
+   "blurb": "Muscle, wood, coal, oil and electricity.",
+   "buildsOn": [
+    "4201"
+   ],
+   "nearby": [
+    "803"
+   ],
+   "topics": [
+    "muscle and fire",
+    "water and wind",
+    "coal and steam",
+    "oil",
+    "electricity",
+    "nuclear power",
+    "renewables",
+    "energy and empires"
+   ]
+  },
+  {
+   "code": "4710",
+   "title": "Communication",
+   "real": "History of communication",
+   "blurb": "From drums to the Internet.",
+   "buildsOn": [
+    "4201"
+   ],
+   "nearby": [],
+   "topics": [
+    "speech and signals",
+    "writing",
+    "the post",
+    "the telegraph",
+    "the telephone",
+    "radio and TV",
+    "computers",
+    "the Internet"
+   ]
+  },
+  {
+   "code": "4711",
+   "title": "Nature and people",
+   "real": "Environmental history",
+   "blurb": "How people changed the earth, and it changed them.",
+   "buildsOn": [
+    "4201"
+   ],
+   "nearby": [
+    "1401"
+   ],
+   "topics": [
+    "early impacts",
+    "farming and forests",
+    "disease",
+    "cities and pollution",
+    "industrial change",
+    "conservation",
+    "the Anthropocene",
+    "climate"
+   ]
+  },
+  {
+   "code": "4712",
+   "title": "Rights and freedom",
+   "real": "History of ideas of freedom and rights",
+   "blurb": "From ancient liberty to human rights.",
+   "buildsOn": [
+    "4201"
+   ],
+   "nearby": [
+    "2607"
+   ],
+   "topics": [
+    "liberty in ancient times",
+    "religious freedom",
+    "natural rights",
+    "abolition",
+    "women's rights",
+    "workers' rights",
+    "human rights law",
+    "rights today"
+   ]
+  }
+ ]
+}

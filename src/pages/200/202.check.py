@@ -1,0 +1,11 @@
+"""Answer checks for node 202: every number the page shows, recomputed. Run: python tests.py answers 202"""
+ok(3 * 2 + 4 == 10, '202 remember: 3b + 4 at b = 2 is 10')
+ok([b for b in range(20) if 2 * b + 3 == 11] == [4] and 11 - 3 == 8, '202 hook: 2 boxes + 3 kg = 11 kg -> box 4 kg')
+ok(2 * 4 < 11, '202 same: taking 3 kg off one side tips it (8 vs 11)')
+ok([x for x in range(20) if 3 * x + 4 == x + 10] == [3] and (10 - 4) / 3 == 2 and round(14 / 3, 1) == 4.7, '202 guess: box 3 kg (2 and 4.7 are the slips)')
+ok(3 * 3 + 4 == 13 == 3 + 10, '202 steps: check 13 = 13')
+ok(round(37 * 1.8 + 32, 1) == 98.6 and round((98.6 - 32) / 1.8, 1) == 37.0, '202 formula: 37 C <-> 98.6 F')
+ok(abs(.9 + (.9 + .6) - 2.4) < 1e-12 and abs((2.4 - .6) / 2 - .9) < 1e-12, '202 try: plank 0.9 m and 1.5 m')
+ok(2 - 5 == -3 and all(2 * x + 2 == 2 * (x + 1) for x in range(-5, 6)) and not any(x + 1 == x + 2 for x in range(-5, 6)), '202 break: -3; identity; no solution')
+ok(9 - 5 == 4, '202 names: x + 5 = 9 -> 4')
+ok([x for x in range(20) if 5 * x - 7 == 2 * x + 8] == [5], '202 P1 x = 5'); ok([x for x in range(20) if 2 * (x + 3) == 14] == [4], '202 P2 x = 4'); ok(24 / 6 == 4, '202 P3 w = 4')

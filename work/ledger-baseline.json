@@ -1,0 +1,17 @@
+{
+ "806": {
+  "audits": 1,
+  "audit_last": "AUDIT-FIX",
+  "note": "audited 2026-11-28 before the pipeline; findings open (hook vs Hooke numbers, wording, sources)"
+ },
+ "108": {
+  "audits": 1,
+  "audit_last": "AUDIT-FIX",
+  "note": "audited 2026-11-28 before the pipeline; findings open (153 vs 154, sieve count, phone scene, sources)"
+ },
+ "504": {
+  "audits": 1,
+  "audit_last": "AUDIT-FIX",
+  "note": "audited 2026-11-28 before the pipeline; findings open (unsourced claims, weak checks, sources)"
+ }
+}

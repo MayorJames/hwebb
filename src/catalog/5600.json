@@ -1,0 +1,262 @@
+{
+ "family": "5600",
+ "nodes": [
+  {
+   "code": "5601",
+   "title": "Finding your path",
+   "real": "Career exploration",
+   "blurb": "Learning what kinds of work exist and fit you.",
+   "buildsOn": [
+    "005",
+    "111"
+   ],
+   "nearby": [
+    "2408"
+   ],
+   "topics": [
+    "interests and strengths",
+    "kinds of work",
+    "education paths",
+    "trades",
+    "talking to people",
+    "trying things",
+    "the job market",
+    "changing plans"
+   ]
+  },
+  {
+   "code": "5602",
+   "title": "Looking for work",
+   "real": "Job search",
+   "blurb": "Finding openings and getting noticed.",
+   "buildsOn": [
+    "5601"
+   ],
+   "nearby": [],
+   "topics": [
+    "where jobs are",
+    "networking",
+    "online search",
+    "researching employers",
+    "applications",
+    "references",
+    "internships",
+    "staying motivated"
+   ]
+  },
+  {
+   "code": "5603",
+   "title": "Resumes and interviews",
+   "real": "Applications and interviews",
+   "blurb": "Showing what you can do.",
+   "buildsOn": [
+    "5602"
+   ],
+   "nearby": [
+    "3006"
+   ],
+   "topics": [
+    "resumes",
+    "cover letters",
+    "online profiles",
+    "preparing",
+    "interview questions",
+    "asking questions",
+    "follow-up",
+    "offers"
+   ]
+  },
+  {
+   "code": "5604",
+   "title": "Your first job",
+   "real": "Workplace basics",
+   "blurb": "How workplaces run and what's expected.",
+   "buildsOn": [
+    "5603"
+   ],
+   "nearby": [],
+   "topics": [
+    "the first week",
+    "your boss",
+    "schedules",
+    "pay and taxes",
+    "dress and manners",
+    "asking for help",
+    "mistakes",
+    "fitting in"
+   ]
+  },
+  {
+   "code": "5605",
+   "title": "Working with others",
+   "real": "Teamwork and workplace communication",
+   "blurb": "Meetings, email and getting along.",
+   "buildsOn": [
+    "5604"
+   ],
+   "nearby": [
+    "2409"
+   ],
+   "topics": [
+    "working in teams",
+    "roles",
+    "email and chat",
+    "meetings",
+    "feedback",
+    "conflict",
+    "remote work",
+    "trust"
+   ]
+  },
+  {
+   "code": "5606",
+   "title": "Time and focus",
+   "real": "Productivity and time management",
+   "blurb": "Getting the right things done.",
+   "buildsOn": [
+    "5604"
+   ],
+   "nearby": [],
+   "topics": [
+    "priorities",
+    "planning",
+    "focus",
+    "interruptions",
+    "habits",
+    "tools",
+    "saying no",
+    "rest"
+   ]
+  },
+  {
+   "code": "5607",
+   "title": "Learning on the job",
+   "real": "Skills and growth",
+   "blurb": "Getting better at what you do.",
+   "buildsOn": [
+    "5604"
+   ],
+   "nearby": [
+    "2809"
+   ],
+   "topics": [
+    "skill building",
+    "mentors",
+    "feedback",
+    "courses",
+    "stretch tasks",
+    "certifications",
+    "networks",
+    "reflecting"
+   ]
+  },
+  {
+   "code": "5608",
+   "title": "Leading and managing",
+   "real": "Management skills",
+   "blurb": "Your first time in charge.",
+   "buildsOn": [
+    "5605"
+   ],
+   "nearby": [
+    "3407"
+   ],
+   "topics": [
+    "the role",
+    "delegating",
+    "feedback",
+    "one-on-ones",
+    "hiring",
+    "difficult talks",
+    "performance",
+    "growing a team"
+   ]
+  },
+  {
+   "code": "5609",
+   "title": "Working for yourself",
+   "real": "Freelancing and self-employment",
+   "blurb": "Being your own boss.",
+   "buildsOn": [
+    "5604"
+   ],
+   "nearby": [
+    "3406"
+   ],
+   "topics": [
+    "kinds of self-employment",
+    "finding clients",
+    "pricing",
+    "contracts",
+    "taxes",
+    "invoicing",
+    "working alone",
+    "growing"
+   ]
+  },
+  {
+   "code": "5610",
+   "title": "Your rights at work",
+   "real": "Worker rights and fairness",
+   "blurb": "Pay, safety and being treated fairly.",
+   "buildsOn": [
+    "5604"
+   ],
+   "nearby": [
+    "3610"
+   ],
+   "topics": [
+    "wages and hours",
+    "safety",
+    "discrimination",
+    "harassment",
+    "contracts",
+    "unions",
+    "leaving a job",
+    "speaking up"
+   ]
+  },
+  {
+   "code": "5611",
+   "title": "Changing careers",
+   "real": "Career change and transitions",
+   "blurb": "Starting over, or moving up.",
+   "buildsOn": [
+    "5603"
+   ],
+   "nearby": [],
+   "topics": [
+    "why change",
+    "transferable skills",
+    "retraining",
+    "networking",
+    "making the switch",
+    "money and risk",
+    "layoffs",
+    "returning to work"
+   ]
+  },
+  {
+   "code": "5612",
+   "title": "Work and life",
+   "real": "Burnout and work-life balance",
+   "blurb": "Doing well without wearing out.",
+   "buildsOn": [
+    "5606"
+   ],
+   "nearby": [
+    "1906"
+   ],
+   "topics": [
+    "burnout",
+    "boundaries",
+    "rest",
+    "hours",
+    "flexibility",
+    "caregiving",
+    "meaning in work",
+    "leaving well"
+   ]
+  }
+ ]
+}

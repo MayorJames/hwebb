@@ -1,0 +1,11 @@
+"""Answer checks for node 105: every number the page shows, recomputed. Run: python tests.py answers 105"""
+ok(0 + 5 - 3 == 2, '105 remember: 5 forward, 3 back -> 2')
+ok([4, 2, 0, -2, -3][-1] == -3 and -3 < 0, '105 hook: dawn -3 C, below freezing')
+ok(abs(3) == abs(-3) and -8 < -3 and 8 > 3, '105 line: opposites; -8 < -3')
+ok(5 - (-3) == 8 and 5 - 3 == 2, '105 guess: warmed 8 degrees (2 is the slip)')
+ok(-20 + 15 == -5 and min(20, 15) == 15, '105 add: -20 + 15 = -5 with 15 zero pairs')
+ok([a * 2 for a in (3, 2, 1, 0, -1, -2)] == [6, 4, 2, 0, -2, -4] and [a * -2 for a in (3, 2, 1, 0, -1, -2)] == [-6, -4, -2, 0, 2, 4], '105 times: the two columns of the pattern')
+ok(abs(-430) == 430 and 8849 - (-430) == 9279, '105 abs: |-430| = 430; P3 9,279 m')
+ok(-12 + 5 == -7 and -7 - 9 == -16, '105 try diver: -7 m then -16 m')
+ok(-273.15 < -89 < 0 < 100, '105 break: absolute zero below the coldest air measured')
+ok(-4 + 7 - (-2) == 5, '105 P1 5'); ok((-6) * (-3) == 18 and (-6) * 3 == -18, '105 P2 18 and -18')

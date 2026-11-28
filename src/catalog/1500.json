@@ -1,0 +1,223 @@
+{
+ "family": "1500",
+ "nodes": [
+  {
+   "code": "1501",
+   "title": "The sky above",
+   "real": "Naked-eye astronomy",
+   "blurb": "What you can see without a telescope, and what it means.",
+   "buildsOn": [
+    "301"
+   ],
+   "nearby": [
+    "817"
+   ],
+   "topics": [
+    "day and night",
+    "the seasons",
+    "the Moon and its phases",
+    "eclipses",
+    "planets as wanderers",
+    "constellations",
+    "star charts",
+    "ancient astronomy"
+   ]
+  },
+  {
+   "code": "1502",
+   "title": "Our solar system",
+   "real": "The solar system",
+   "blurb": "The Sun, eight planets and the rest of the neighborhood.",
+   "buildsOn": [
+    "1501"
+   ],
+   "nearby": [
+    "817"
+   ],
+   "topics": [
+    "the Sun",
+    "the inner planets",
+    "the gas giants",
+    "moons",
+    "asteroids and comets",
+    "dwarf planets",
+    "how the system formed",
+    "the habitable zone"
+   ]
+  },
+  {
+   "code": "1503",
+   "title": "Telescopes and light from far away",
+   "real": "Observational astronomy",
+   "blurb": "How we learned to see farther.",
+   "buildsOn": [
+    "1501"
+   ],
+   "nearby": [
+    "813"
+   ],
+   "topics": [
+    "refracting and reflecting telescopes",
+    "radio and infrared",
+    "space telescopes",
+    "spectra",
+    "distances to stars",
+    "brightness and magnitude",
+    "images and data",
+    "citizen astronomy"
+   ]
+  },
+  {
+   "code": "1504",
+   "title": "Stars",
+   "real": "Stellar astrophysics",
+   "blurb": "How stars shine, live and die.",
+   "buildsOn": [
+    "1503"
+   ],
+   "nearby": [
+    "902",
+    "909"
+   ],
+   "topics": [
+    "the Sun as a star",
+    "star colors and types",
+    "the H-R diagram",
+    "fusion",
+    "star birth",
+    "red giants",
+    "supernovae",
+    "white dwarfs and neutron stars"
+   ]
+  },
+  {
+   "code": "1505",
+   "title": "Black holes and the end of stars",
+   "real": "Compact objects",
+   "blurb": "The densest things in the universe.",
+   "buildsOn": [
+    "1504"
+   ],
+   "nearby": [
+    "910"
+   ],
+   "topics": [
+    "white dwarfs",
+    "neutron stars",
+    "pulsars",
+    "black holes",
+    "event horizons",
+    "accretion",
+    "gravitational waves",
+    "the first image"
+   ]
+  },
+  {
+   "code": "1506",
+   "title": "Galaxies",
+   "real": "Galactic astronomy",
+   "blurb": "Billions of stars in huge islands.",
+   "buildsOn": [
+    "1504"
+   ],
+   "nearby": [],
+   "topics": [
+    "the Milky Way",
+    "galaxy types",
+    "dark matter",
+    "galaxy collisions",
+    "the galactic center",
+    "clusters",
+    "active galaxies",
+    "the cosmic web"
+   ]
+  },
+  {
+   "code": "1507",
+   "title": "Worlds around other stars",
+   "real": "Exoplanets",
+   "blurb": "Finding and studying planets elsewhere.",
+   "buildsOn": [
+    "1502",
+    "1503"
+   ],
+   "nearby": [],
+   "topics": [
+    "how we find them",
+    "transits",
+    "wobbles",
+    "the first discoveries",
+    "hot Jupiters",
+    "super-Earths",
+    "atmospheres",
+    "life signs"
+   ]
+  },
+  {
+   "code": "1508",
+   "title": "Spaceflight",
+   "real": "Space exploration",
+   "blurb": "Rockets, probes and people beyond the Earth.",
+   "buildsOn": [
+    "1502"
+   ],
+   "nearby": [
+    "1110"
+   ],
+   "topics": [
+    "the space race",
+    "rockets",
+    "satellites",
+    "the Moon landings",
+    "space stations",
+    "robot explorers",
+    "Mars",
+    "the future of travel"
+   ]
+  },
+  {
+   "code": "1509",
+   "title": "Looking for life elsewhere",
+   "real": "Astrobiology",
+   "blurb": "What life needs, and where it might be.",
+   "buildsOn": [
+    "1507"
+   ],
+   "nearby": [
+    "1601"
+   ],
+   "topics": [
+    "what life needs",
+    "extremophiles",
+    "Mars",
+    "icy moons",
+    "the Drake equation",
+    "signals",
+    "the Fermi paradox",
+    "ethics of contact"
+   ]
+  },
+  {
+   "code": "1510",
+   "title": "From the Big Bang to now",
+   "real": "Cosmology for beginners",
+   "blurb": "Where everything came from, and where it's going.",
+   "buildsOn": [
+    "1506"
+   ],
+   "nearby": [
+    "911"
+   ],
+   "topics": [
+    "expanding space",
+    "the Big Bang",
+    "the cosmic microwave background",
+    "dark energy",
+    "the first stars",
+    "inflation",
+    "the fate of the universe",
+    "open questions"
+   ]
+  }
+ ]
+}

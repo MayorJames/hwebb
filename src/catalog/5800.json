@@ -1,0 +1,259 @@
+{
+ "family": "5800",
+ "nodes": [
+  {
+   "code": "5801",
+   "title": "Planning a trip",
+   "real": "Trip planning",
+   "blurb": "Where, when, how, and how much.",
+   "buildsOn": [
+    "305"
+   ],
+   "nearby": [],
+   "topics": [
+    "choosing a place",
+    "maps",
+    "booking",
+    "budget",
+    "packing",
+    "safety",
+    "visas and documents",
+    "itineraries"
+   ]
+  },
+  {
+   "code": "5802",
+   "title": "Finding your way",
+   "real": "Navigation",
+   "blurb": "Maps, compass, GPS and the stars.",
+   "buildsOn": [
+    "305"
+   ],
+   "nearby": [
+    "3901"
+   ],
+   "topics": [
+    "reading a map",
+    "compass",
+    "landmarks",
+    "GPS",
+    "celestial navigation",
+    "getting lost",
+    "route planning",
+    "navigating cities"
+   ]
+  },
+  {
+   "code": "5803",
+   "title": "Reading the weather",
+   "real": "Weather outdoors",
+   "blurb": "Clouds, wind and planning around the sky.",
+   "buildsOn": [
+    "305"
+   ],
+   "nearby": [
+    "1306"
+   ],
+   "topics": [
+    "clouds",
+    "wind",
+    "temperature",
+    "forecasts",
+    "storms",
+    "lightning",
+    "mountain weather",
+    "weather and safety"
+   ]
+  },
+  {
+   "code": "5804",
+   "title": "Camping",
+   "real": "Camping and shelter",
+   "blurb": "Sleeping outside, comfortably and safely.",
+   "buildsOn": [
+    "5801"
+   ],
+   "nearby": [],
+   "topics": [
+    "gear",
+    "choosing a site",
+    "tents",
+    "sleeping warm",
+    "cooking outdoors",
+    "leaving no trace",
+    "weather",
+    "camping with kids"
+   ]
+  },
+  {
+   "code": "5805",
+   "title": "Hiking and climbing",
+   "real": "Hiking and climbing",
+   "blurb": "Trails, packs and getting up high.",
+   "buildsOn": [
+    "5802"
+   ],
+   "nearby": [],
+   "topics": [
+    "planning a hike",
+    "footwear and clothing",
+    "pace and packs",
+    "trail etiquette",
+    "scrambling",
+    "rock climbing",
+    "altitude",
+    "safety"
+   ]
+  },
+  {
+   "code": "5806",
+   "title": "Paddling and sailing",
+   "real": "Boating and water travel",
+   "blurb": "Canoes, kayaks, sailboats and staying safe.",
+   "buildsOn": [
+    "5802"
+   ],
+   "nearby": [],
+   "topics": [
+    "safety on water",
+    "paddling",
+    "sailing",
+    "reading the water",
+    "knots",
+    "navigation on water",
+    "tides",
+    "weather on water"
+   ]
+  },
+  {
+   "code": "5807",
+   "title": "Wilderness skills",
+   "real": "Survival and bushcraft",
+   "blurb": "Fire, water, food and shelter in the wild.",
+   "buildsOn": [
+    "5804"
+   ],
+   "nearby": [],
+   "topics": [
+    "shelter",
+    "fire",
+    "water",
+    "food",
+    "signaling",
+    "knots",
+    "staying warm and dry",
+    "staying calm"
+   ]
+  },
+  {
+   "code": "5808",
+   "title": "First aid far from help",
+   "real": "Wilderness first aid",
+   "blurb": "Handling injuries when help is hours away.",
+   "buildsOn": [
+    "305"
+   ],
+   "nearby": [
+    "1905"
+   ],
+   "topics": [
+    "assessing",
+    "bleeding",
+    "sprains and breaks",
+    "heat and cold",
+    "bites and stings",
+    "carrying someone",
+    "calling for rescue",
+    "what to carry"
+   ]
+  },
+  {
+   "code": "5809",
+   "title": "Plants and animals outdoors",
+   "real": "Nature observation",
+   "blurb": "Identifying what you see outside.",
+   "buildsOn": [
+    "305"
+   ],
+   "nearby": [
+    "1606"
+   ],
+   "topics": [
+    "birds",
+    "trees",
+    "wildflowers",
+    "insects",
+    "tracks and signs",
+    "mushrooms",
+    "stars",
+    "keeping a nature journal"
+   ]
+  },
+  {
+   "code": "5810",
+   "title": "Travel across cultures",
+   "real": "Cultural travel",
+   "blurb": "Meeting other places with respect.",
+   "buildsOn": [
+    "305"
+   ],
+   "nearby": [
+    "4002"
+   ],
+   "topics": [
+    "learning before you go",
+    "manners and customs",
+    "food",
+    "language",
+    "markets",
+    "religion and holy places",
+    "photography",
+    "coming home"
+   ]
+  },
+  {
+   "code": "5811",
+   "title": "Being a good traveler",
+   "real": "Responsible and sustainable travel",
+   "blurb": "Leaving places better than you found them.",
+   "buildsOn": [
+    "305"
+   ],
+   "nearby": [
+    "1410"
+   ],
+   "topics": [
+    "travel and the climate",
+    "local economies",
+    "wildlife",
+    "crowds",
+    "culture",
+    "safety",
+    "ethics of tourism",
+    "slow travel"
+   ]
+  },
+  {
+   "code": "5812",
+   "title": "Ways to get around",
+   "real": "Cars, bikes and public transit",
+   "blurb": "Choosing and using ways to move.",
+   "buildsOn": [
+    "305"
+   ],
+   "nearby": [
+    "1109"
+   ],
+   "topics": [
+    "public transit",
+    "walking",
+    "cycling",
+    "driving basics",
+    "car care",
+    "trains and planes",
+    "ride sharing",
+    "commuting"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,277 @@
+{
+ "family": "5100",
+ "nodes": [
+  {
+   "code": "5101",
+   "title": "Telling stories live",
+   "real": "Theatre basics",
+   "blurb": "What a play needs, from stage to seats.",
+   "buildsOn": [
+    "001",
+    "005"
+   ],
+   "nearby": [
+    "3101"
+   ],
+   "topics": [
+    "what theatre is",
+    "stage",
+    "actors",
+    "script",
+    "audience",
+    "design",
+    "rehearsal",
+    "types of theatre"
+   ]
+  },
+  {
+   "code": "5102",
+   "title": "Acting",
+   "real": "Acting",
+   "blurb": "Voice, body and becoming a character.",
+   "buildsOn": [
+    "5101"
+   ],
+   "nearby": [],
+   "topics": [
+    "voice",
+    "movement",
+    "emotion",
+    "objectives",
+    "improvisation",
+    "text",
+    "rehearsal",
+    "screen and stage"
+   ]
+  },
+  {
+   "code": "5103",
+   "title": "Staging a show",
+   "real": "Directing and stagecraft",
+   "blurb": "Lights, sets, costumes and calling a show.",
+   "buildsOn": [
+    "5101"
+   ],
+   "nearby": [],
+   "topics": [
+    "directing",
+    "set design",
+    "lighting",
+    "sound",
+    "costumes",
+    "props",
+    "stage management",
+    "tech week"
+   ]
+  },
+  {
+   "code": "5104",
+   "title": "Dance",
+   "real": "Dance basics",
+   "blurb": "Movement, rhythm and expression.",
+   "buildsOn": [
+    "001",
+    "005"
+   ],
+   "nearby": [
+    "5001"
+   ],
+   "topics": [
+    "the body",
+    "rhythm",
+    "space",
+    "partnering",
+    "improvisation",
+    "choreography",
+    "warming up",
+    "performing"
+   ]
+  },
+  {
+   "code": "5105",
+   "title": "Dance around the world",
+   "real": "Dance forms and traditions",
+   "blurb": "Ballet, folk dance, hip-hop and more.",
+   "buildsOn": [
+    "5104"
+   ],
+   "nearby": [],
+   "topics": [
+    "ballet",
+    "modern dance",
+    "jazz and tap",
+    "folk dance",
+    "Indian classical dance",
+    "social dance",
+    "street dance",
+    "dance history"
+   ]
+  },
+  {
+   "code": "5106",
+   "title": "Comedy and improv",
+   "real": "Comedy and improvisation",
+   "blurb": "Making people laugh, on the spot and on script.",
+   "buildsOn": [
+    "5101"
+   ],
+   "nearby": [],
+   "topics": [
+    "what is funny",
+    "timing",
+    "stand-up",
+    "sketch",
+    "improv rules",
+    "satire",
+    "physical comedy",
+    "comedy history"
+   ]
+  },
+  {
+   "code": "5107",
+   "title": "Cameras and shots",
+   "real": "Film language",
+   "blurb": "How movies tell stories with pictures.",
+   "buildsOn": [
+    "001",
+    "005"
+   ],
+   "nearby": [
+    "4809"
+   ],
+   "topics": [
+    "shots",
+    "framing",
+    "camera movement",
+    "light",
+    "color",
+    "editing",
+    "sound",
+    "story structure"
+   ]
+  },
+  {
+   "code": "5108",
+   "title": "Cutting a film",
+   "real": "Editing and sound for film",
+   "blurb": "Where a film is really made.",
+   "buildsOn": [
+    "5107"
+   ],
+   "nearby": [],
+   "topics": [
+    "the cut",
+    "rhythm",
+    "continuity",
+    "montage",
+    "dialogue",
+    "music",
+    "sound effects",
+    "finishing"
+   ]
+  },
+  {
+   "code": "5109",
+   "title": "Making a film",
+   "real": "Filmmaking",
+   "blurb": "Script to screen.",
+   "buildsOn": [
+    "5107",
+    "5108"
+   ],
+   "nearby": [],
+   "topics": [
+    "an idea",
+    "script",
+    "planning",
+    "casting",
+    "shooting",
+    "directing actors",
+    "post-production",
+    "distributing"
+   ]
+  },
+  {
+   "code": "5110",
+   "title": "Film through time",
+   "real": "Film history and genres",
+   "blurb": "From silent films to streaming.",
+   "buildsOn": [
+    "5107"
+   ],
+   "nearby": [],
+   "topics": [
+    "early cinema",
+    "silent film",
+    "Hollywood",
+    "world cinema",
+    "documentary",
+    "genres",
+    "animation",
+    "streaming"
+   ]
+  },
+  {
+   "code": "5111",
+   "title": "Television and streaming",
+   "real": "Television and serial storytelling",
+   "blurb": "Stories told in episodes.",
+   "buildsOn": [
+    "5107"
+   ],
+   "nearby": [],
+   "topics": [
+    "broadcast TV",
+    "sitcoms and drama",
+    "news",
+    "reality",
+    "prestige TV",
+    "streaming",
+    "advertising",
+    "audiences"
+   ]
+  },
+  {
+   "code": "5112",
+   "title": "Circus, puppets and street art",
+   "real": "Other performance",
+   "blurb": "Performances outside the theatre.",
+   "buildsOn": [
+    "5101"
+   ],
+   "nearby": [],
+   "topics": [
+    "circus",
+    "puppetry",
+    "magic",
+    "street theater",
+    "spoken word",
+    "opera",
+    "musicals",
+    "festivals"
+   ]
+  },
+  {
+   "code": "5113",
+   "title": "Writing for stage and screen",
+   "real": "Screenwriting and playwriting",
+   "blurb": "Dialogue, scenes and structure.",
+   "buildsOn": [
+    "5101"
+   ],
+   "nearby": [
+    "3114"
+   ],
+   "topics": [
+    "the idea",
+    "structure",
+    "scenes",
+    "characters",
+    "dialogue",
+    "format",
+    "rewriting",
+    "adaptation"
+   ]
+  }
+ ]
+}

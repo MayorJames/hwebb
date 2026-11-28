@@ -1,0 +1,274 @@
+{
+ "family": "1300",
+ "nodes": [
+  {
+   "code": "1301",
+   "title": "Our rocky planet",
+   "real": "Earth structure and plate tectonics",
+   "blurb": "Core, mantle, crust and the plates that move.",
+   "buildsOn": [
+    "008",
+    "009"
+   ],
+   "nearby": [
+    "817",
+    "818"
+   ],
+   "topics": [
+    "layers of the Earth",
+    "how we know",
+    "plates and boundaries",
+    "earthquakes",
+    "volcanoes",
+    "mountain building",
+    "continental drift",
+    "the age of the Earth"
+   ]
+  },
+  {
+   "code": "1302",
+   "title": "Rocks and minerals",
+   "real": "Mineralogy and petrology",
+   "blurb": "What rocks are made of and how they form.",
+   "buildsOn": [
+    "1301"
+   ],
+   "nearby": [
+    "1202"
+   ],
+   "topics": [
+    "minerals",
+    "igneous rocks",
+    "sedimentary rocks",
+    "metamorphic rocks",
+    "the rock cycle",
+    "crystals",
+    "ores",
+    "gemstones"
+   ]
+  },
+  {
+   "code": "1303",
+   "title": "Shaping the surface",
+   "real": "Geomorphology",
+   "blurb": "Rivers, glaciers, wind and waves carving the land.",
+   "buildsOn": [
+    "1301"
+   ],
+   "nearby": [
+    "504"
+   ],
+   "topics": [
+    "weathering",
+    "erosion",
+    "soils",
+    "rivers and valleys",
+    "glaciers",
+    "deserts and wind",
+    "coasts",
+    "landslides"
+   ]
+  },
+  {
+   "code": "1304",
+   "title": "Reading the past in rock",
+   "real": "Stratigraphy and historical geology",
+   "blurb": "Layers, fossils and the story of Earth's history.",
+   "buildsOn": [
+    "1302",
+    "1303"
+   ],
+   "nearby": [],
+   "topics": [
+    "superposition",
+    "fossils",
+    "dating rocks",
+    "radiometric dating",
+    "the geologic time scale",
+    "mass extinctions",
+    "ice ages",
+    "how the continents moved"
+   ]
+  },
+  {
+   "code": "1305",
+   "title": "Oceans",
+   "real": "Oceanography",
+   "blurb": "Currents, tides, waves and life in the sea.",
+   "buildsOn": [
+    "008",
+    "009"
+   ],
+   "nearby": [
+    "808",
+    "807"
+   ],
+   "topics": [
+    "the ocean basins",
+    "seawater",
+    "waves",
+    "tides",
+    "currents and gyres",
+    "the ocean floor",
+    "ocean life",
+    "El Niño"
+   ]
+  },
+  {
+   "code": "1306",
+   "title": "Air and weather",
+   "real": "Meteorology",
+   "blurb": "Why the weather changes, and how it is forecast.",
+   "buildsOn": [
+    "008",
+    "009"
+   ],
+   "nearby": [
+    "809",
+    "808",
+    "503"
+   ],
+   "topics": [
+    "the atmosphere",
+    "pressure and wind",
+    "clouds and rain",
+    "fronts and storms",
+    "hurricanes",
+    "thunderstorms",
+    "weather maps",
+    "forecasting"
+   ]
+  },
+  {
+   "code": "1307",
+   "title": "Climate",
+   "real": "Climate science",
+   "blurb": "Long-term patterns, and what changes them.",
+   "buildsOn": [
+    "1306",
+    "1305"
+   ],
+   "nearby": [
+    "1404"
+   ],
+   "topics": [
+    "climate zones",
+    "the energy budget",
+    "the greenhouse effect",
+    "the carbon cycle",
+    "ice cores and proxies",
+    "climate models",
+    "feedbacks",
+    "past climate change"
+   ]
+  },
+  {
+   "code": "1308",
+   "title": "Water on and under the land",
+   "real": "Hydrology",
+   "blurb": "Rain, rivers, lakes and groundwater as one cycle.",
+   "buildsOn": [
+    "1306"
+   ],
+   "nearby": [
+    "505"
+   ],
+   "topics": [
+    "the water cycle",
+    "watersheds",
+    "streamflow",
+    "floods and droughts",
+    "groundwater",
+    "lakes and wetlands",
+    "snow and ice",
+    "water budgets"
+   ]
+  },
+  {
+   "code": "1309",
+   "title": "Energy and resources from the ground",
+   "real": "Economic geology",
+   "blurb": "Where oil, metals and minerals come from.",
+   "buildsOn": [
+    "1302",
+    "1304"
+   ],
+   "nearby": [],
+   "topics": [
+    "fossil fuels",
+    "metal ores",
+    "mining",
+    "water resources",
+    "construction materials",
+    "rare earths",
+    "exploration",
+    "sustainability of resources"
+   ]
+  },
+  {
+   "code": "1310",
+   "title": "Natural hazards",
+   "real": "Natural hazards and risk",
+   "blurb": "Earthquakes, floods, storms and volcanoes, and living with them.",
+   "buildsOn": [
+    "1301",
+    "1306",
+    "702"
+   ],
+   "nearby": [],
+   "topics": [
+    "earthquake hazards",
+    "volcanic hazards",
+    "tsunamis",
+    "floods",
+    "hurricanes and tornadoes",
+    "wildfires",
+    "risk maps",
+    "preparedness"
+   ]
+  },
+  {
+   "code": "1311",
+   "title": "Measuring the planet",
+   "real": "Geophysics and remote sensing",
+   "blurb": "Satellites, seismometers and the tools to see inside Earth.",
+   "buildsOn": [
+    "1301"
+   ],
+   "nearby": [
+    "810"
+   ],
+   "topics": [
+    "seismology",
+    "gravity and magnetism",
+    "GPS and geodesy",
+    "satellite imagery",
+    "radar",
+    "mapping from space",
+    "geophysical surveys",
+    "monitoring change"
+   ]
+  },
+  {
+   "code": "1312",
+   "title": "Soil",
+   "real": "Soil science",
+   "blurb": "The living skin of the land.",
+   "buildsOn": [
+    "1302",
+    "1303"
+   ],
+   "nearby": [],
+   "topics": [
+    "soil layers",
+    "texture and structure",
+    "soil life",
+    "nutrients",
+    "water in soil",
+    "erosion and conservation",
+    "soil and farming",
+    "soil and climate"
+   ]
+  }
+ ]
+}

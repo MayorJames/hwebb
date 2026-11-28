@@ -1,0 +1,282 @@
+{
+ "family": "1000",
+ "nodes": [
+  {
+   "code": "1001",
+   "title": "Collections and their rules",
+   "real": "Set theory",
+   "blurb": "Sets, members, and the sizes of infinity.",
+   "buildsOn": [
+    "006",
+    "010"
+   ],
+   "nearby": [],
+   "topics": [
+    "sets and members",
+    "subsets",
+    "unions and intersections",
+    "relations",
+    "functions as sets",
+    "counting infinite sets",
+    "Cantor's diagonal",
+    "paradoxes and axioms"
+   ]
+  },
+  {
+   "code": "1002",
+   "title": "Whole numbers, deeply",
+   "real": "Number theory",
+   "blurb": "Divisibility, remainders and the patterns inside the integers.",
+   "buildsOn": [
+    "108",
+    "609"
+   ],
+   "nearby": [],
+   "topics": [
+    "divisibility and gcd",
+    "modular arithmetic",
+    "Diophantine equations",
+    "Fermat and Euler",
+    "quadratic residues",
+    "how primes are spread",
+    "number theory in codes"
+   ]
+  },
+  {
+   "code": "1003",
+   "title": "Making limits exact",
+   "real": "Real analysis",
+   "blurb": "Sequences, limits and continuity, proved properly.",
+   "buildsOn": [
+    "404",
+    "415",
+    "1001"
+   ],
+   "nearby": [],
+   "topics": [
+    "sequences",
+    "epsilon and delta",
+    "completeness of the reals",
+    "continuity",
+    "differentiability",
+    "the Riemann integral",
+    "series that converge",
+    "uniform convergence"
+   ]
+  },
+  {
+   "code": "1004",
+   "title": "Number systems made of rules",
+   "real": "Abstract algebra",
+   "blurb": "Groups, rings and fields: structure without numbers.",
+   "buildsOn": [
+    "610",
+    "1001"
+   ],
+   "nearby": [
+    "1002"
+   ],
+   "topics": [
+    "groups",
+    "subgroups and cosets",
+    "homomorphisms",
+    "rings and ideals",
+    "fields",
+    "polynomial rings",
+    "Galois theory"
+   ]
+  },
+  {
+   "code": "1005",
+   "title": "Shapes that can stretch",
+   "real": "Topology",
+   "blurb": "What stays the same when a shape is bent but not torn.",
+   "buildsOn": [
+    "313",
+    "1001"
+   ],
+   "nearby": [],
+   "topics": [
+    "open sets",
+    "continuity without distance",
+    "connectedness",
+    "compactness",
+    "surfaces",
+    "the fundamental group",
+    "knots",
+    "manifolds"
+   ]
+  },
+  {
+   "code": "1006",
+   "title": "Calculus with complex numbers",
+   "real": "Complex analysis",
+   "blurb": "Smooth functions on the complex plane, and their surprises.",
+   "buildsOn": [
+    "606",
+    "512",
+    "1003"
+   ],
+   "nearby": [],
+   "topics": [
+    "analytic functions",
+    "Cauchy-Riemann equations",
+    "contour integrals",
+    "Cauchy's theorem",
+    "residues",
+    "conformal maps",
+    "the Riemann zeta function"
+   ]
+  },
+  {
+   "code": "1007",
+   "title": "Sizes and spaces of functions",
+   "real": "Measure theory and functional analysis",
+   "blurb": "A better integral, and spaces where functions are points.",
+   "buildsOn": [
+    "1003",
+    "505"
+   ],
+   "nearby": [],
+   "topics": [
+    "measure",
+    "the Lebesgue integral",
+    "Lp spaces",
+    "Banach spaces",
+    "Hilbert spaces",
+    "linear operators",
+    "Fourier analysis"
+   ]
+  },
+  {
+   "code": "1008",
+   "title": "Counting with cleverness",
+   "real": "Combinatorics and graph theory",
+   "blurb": "Counting, coloring and connecting, at scale.",
+   "buildsOn": [
+    "607",
+    "701",
+    "1001"
+   ],
+   "nearby": [],
+   "topics": [
+    "inclusion and exclusion",
+    "generating functions",
+    "Ramsey theory",
+    "graph coloring",
+    "matchings",
+    "network flows",
+    "the probabilistic method"
+   ]
+  },
+  {
+   "code": "1009",
+   "title": "Answers by approximation",
+   "real": "Numerical analysis",
+   "blurb": "How computers solve what formulas cannot.",
+   "buildsOn": [
+    "612",
+    "415"
+   ],
+   "nearby": [],
+   "topics": [
+    "floating-point numbers",
+    "root finding",
+    "interpolation",
+    "numerical integration",
+    "solving ODEs",
+    "solving linear systems",
+    "error and stability"
+   ]
+  },
+  {
+   "code": "1010",
+   "title": "Best choice under rules",
+   "real": "Optimization and operations research",
+   "blurb": "Finding the best answer when there are limits.",
+   "buildsOn": [
+    "513",
+    "612"
+   ],
+   "nearby": [
+    "1009"
+   ],
+   "topics": [
+    "linear programming",
+    "the simplex method",
+    "duality",
+    "integer programming",
+    "convex optimization",
+    "gradient methods",
+    "network optimization",
+    "dynamic programming"
+   ]
+  },
+  {
+   "code": "1011",
+   "title": "Systems that evolve",
+   "real": "Dynamical systems and chaos",
+   "blurb": "Fixed points, cycles, chaos and fractals.",
+   "buildsOn": [
+    "507",
+    "511"
+   ],
+   "nearby": [],
+   "topics": [
+    "iterated maps",
+    "fixed points and stability",
+    "bifurcations",
+    "chaos",
+    "the logistic map",
+    "fractals",
+    "strange attractors"
+   ]
+  },
+  {
+   "code": "1012",
+   "title": "What proof can and can't do",
+   "real": "Mathematical logic and computability",
+   "blurb": "Formal proof, Gödel, and what no program can decide.",
+   "buildsOn": [
+    "010",
+    "1001",
+    "611"
+   ],
+   "nearby": [],
+   "topics": [
+    "propositional logic",
+    "predicate logic",
+    "formal proofs",
+    "completeness",
+    "Gödel's incompleteness",
+    "computability",
+    "the halting problem",
+    "complexity"
+   ]
+  },
+  {
+   "code": "1013",
+   "title": "Calculus on curved spaces",
+   "real": "Differential geometry",
+   "blurb": "Curves, surfaces and manifolds, with calculus built in.",
+   "buildsOn": [
+    "504",
+    "1005",
+    "313"
+   ],
+   "nearby": [
+    "910"
+   ],
+   "topics": [
+    "curves and curvature",
+    "surfaces",
+    "the metric",
+    "geodesics",
+    "Gaussian curvature",
+    "manifolds",
+    "tensors",
+    "connections"
+   ]
+  }
+ ]
+}

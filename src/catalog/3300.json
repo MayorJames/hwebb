@@ -1,0 +1,315 @@
+{
+ "family": "3300",
+ "nodes": [
+  {
+   "code": "3301",
+   "title": "Wants, limits and choices",
+   "real": "Scarcity and opportunity cost",
+   "blurb": "Why every choice has a price.",
+   "buildsOn": [
+    "111"
+   ],
+   "nearby": [],
+   "topics": [
+    "scarcity",
+    "trade-offs",
+    "opportunity cost",
+    "incentives",
+    "specialization",
+    "the margin",
+    "thinking like an economist",
+    "models and data"
+   ]
+  },
+  {
+   "code": "3302",
+   "title": "Buyers, sellers and prices",
+   "real": "Supply and demand",
+   "blurb": "How prices form, and why they move.",
+   "buildsOn": [
+    "3301",
+    "205",
+    "209"
+   ],
+   "nearby": [],
+   "topics": [
+    "demand",
+    "supply",
+    "equilibrium",
+    "shifts",
+    "shortages and surpluses",
+    "price controls",
+    "markets in real life",
+    "auctions"
+   ]
+  },
+  {
+   "code": "3303",
+   "title": "Why prices respond",
+   "real": "Elasticity and consumer choice",
+   "blurb": "How much buyers and sellers react to price.",
+   "buildsOn": [
+    "3302"
+   ],
+   "nearby": [],
+   "topics": [
+    "elasticity",
+    "income and substitutes",
+    "consumer surplus",
+    "budget limits",
+    "taxes and who pays",
+    "subsidies",
+    "choice under risk",
+    "marginal thinking"
+   ]
+  },
+  {
+   "code": "3304",
+   "title": "Businesses and costs",
+   "real": "Theory of the firm",
+   "blurb": "What it costs to make things, and how firms decide.",
+   "buildsOn": [
+    "3302"
+   ],
+   "nearby": [],
+   "topics": [
+    "costs",
+    "revenue and profit",
+    "the margin",
+    "economies of scale",
+    "short run and long run",
+    "entry and exit",
+    "competition",
+    "profit and purpose"
+   ]
+  },
+  {
+   "code": "3305",
+   "title": "Markets that fail",
+   "real": "Externalities and public goods",
+   "blurb": "When prices leave something out.",
+   "buildsOn": [
+    "3302"
+   ],
+   "nearby": [],
+   "topics": [
+    "externalities",
+    "pollution",
+    "public goods",
+    "the commons",
+    "information problems",
+    "fixes",
+    "taxes and rules",
+    "markets and justice"
+   ]
+  },
+  {
+   "code": "3306",
+   "title": "Competing and not",
+   "real": "Monopoly and competition",
+   "blurb": "One seller, a few, or many.",
+   "buildsOn": [
+    "3304"
+   ],
+   "nearby": [],
+   "topics": [
+    "perfect competition",
+    "monopoly",
+    "oligopoly",
+    "cartels",
+    "market power",
+    "antitrust",
+    "platforms",
+    "innovation"
+   ]
+  },
+  {
+   "code": "3307",
+   "title": "Money and banks",
+   "real": "Money and banking",
+   "blurb": "What money is, and how banks create it.",
+   "buildsOn": [
+    "3301",
+    "111"
+   ],
+   "nearby": [],
+   "topics": [
+    "what money does",
+    "kinds of money",
+    "banks and lending",
+    "central banks",
+    "interest rates",
+    "the money supply",
+    "financial crises",
+    "digital money"
+   ]
+  },
+  {
+   "code": "3308",
+   "title": "The whole economy",
+   "real": "Macroeconomics",
+   "blurb": "Output, jobs and prices, added up.",
+   "buildsOn": [
+    "3301"
+   ],
+   "nearby": [],
+   "topics": [
+    "GDP",
+    "business cycles",
+    "aggregate demand and supply",
+    "saving and investment",
+    "the circular flow",
+    "measurement",
+    "national accounts",
+    "limits of GDP"
+   ]
+  },
+  {
+   "code": "3309",
+   "title": "Jobs and prices",
+   "real": "Unemployment and inflation",
+   "blurb": "Why people lose work and why money loses value.",
+   "buildsOn": [
+    "3308"
+   ],
+   "nearby": [],
+   "topics": [
+    "kinds of unemployment",
+    "the labor market",
+    "inflation",
+    "causes of inflation",
+    "costs",
+    "deflation",
+    "the Phillips curve",
+    "expectations"
+   ]
+  },
+  {
+   "code": "3310",
+   "title": "Growth",
+   "real": "Economic growth",
+   "blurb": "Why some places get rich, and why growth matters.",
+   "buildsOn": [
+    "3308"
+   ],
+   "nearby": [
+    "413"
+   ],
+   "topics": [
+    "what growth is",
+    "capital and labor",
+    "technology",
+    "institutions",
+    "growth over history",
+    "limits to growth",
+    "inequality",
+    "green growth"
+   ]
+  },
+  {
+   "code": "3311",
+   "title": "Trade between countries",
+   "real": "International trade and finance",
+   "blurb": "Why nations trade, and what exchange rates do.",
+   "buildsOn": [
+    "3302",
+    "3308"
+   ],
+   "nearby": [],
+   "topics": [
+    "gains from trade",
+    "comparative advantage",
+    "tariffs",
+    "trade deals",
+    "exchange rates",
+    "balance of payments",
+    "capital flows",
+    "globalization"
+   ]
+  },
+  {
+   "code": "3312",
+   "title": "Government and the economy",
+   "real": "Public economics and policy",
+   "blurb": "Taxes, spending and the role of the state.",
+   "buildsOn": [
+    "3305",
+    "3308"
+   ],
+   "nearby": [],
+   "topics": [
+    "taxes",
+    "public spending",
+    "budgets and debt",
+    "fiscal policy",
+    "monetary policy",
+    "welfare",
+    "regulation",
+    "evaluating policy"
+   ]
+  },
+  {
+   "code": "3313",
+   "title": "How people really decide",
+   "real": "Behavioral economics",
+   "blurb": "Where real choices differ from the textbook.",
+   "buildsOn": [
+    "3301"
+   ],
+   "nearby": [
+    "2405"
+   ],
+   "topics": [
+    "bounded rationality",
+    "biases",
+    "nudges",
+    "loss aversion",
+    "fairness",
+    "time and self-control",
+    "markets and emotion",
+    "critiques"
+   ]
+  },
+  {
+   "code": "3314",
+   "title": "Rich and poor countries",
+   "real": "Development economics",
+   "blurb": "Why gaps exist and how they might close.",
+   "buildsOn": [
+    "3310"
+   ],
+   "nearby": [],
+   "topics": [
+    "measuring poverty",
+    "history of inequality",
+    "health and education",
+    "institutions",
+    "aid",
+    "microfinance",
+    "trade and industry",
+    "population"
+   ]
+  },
+  {
+   "code": "3315",
+   "title": "Counting the economy",
+   "real": "Econometrics and economic data",
+   "blurb": "Using data to test economic ideas.",
+   "buildsOn": [
+    "709",
+    "3308"
+   ],
+   "nearby": [],
+   "topics": [
+    "economic data",
+    "indexes",
+    "correlation and cause",
+    "regression",
+    "experiments",
+    "forecasting",
+    "natural experiments",
+    "reading economic news"
+   ]
+  }
+ ]
+}

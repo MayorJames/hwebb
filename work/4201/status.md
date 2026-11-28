@@ -1,0 +1,1 @@
+2026-11-28T22:39Z | page-researcher | RESEARCHED | Core idea: a history is an argument from records, checked for who made it, when and why; guess 3 m letter vs 6 m memoir (trust-the-record misconception, Wineburg 1991 summary only); Archive kit and setting table need approval

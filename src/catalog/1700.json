@@ -1,0 +1,306 @@
+{
+ "family": "1700",
+ "nodes": [
+  {
+   "code": "1701",
+   "title": "The body's parts",
+   "real": "Human anatomy",
+   "blurb": "Bones, muscles, organs and how they fit together.",
+   "buildsOn": [
+    "006",
+    "008"
+   ],
+   "nearby": [
+    "1602"
+   ],
+   "topics": [
+    "body regions",
+    "the skeleton",
+    "muscles",
+    "skin",
+    "the chest and heart",
+    "the abdomen",
+    "the head and neck",
+    "reading anatomy pictures"
+   ]
+  },
+  {
+   "code": "1702",
+   "title": "Heart, blood and breath",
+   "real": "Circulatory and respiratory systems",
+   "blurb": "How oxygen reaches every cell.",
+   "buildsOn": [
+    "1701"
+   ],
+   "nearby": [],
+   "topics": [
+    "the heart",
+    "blood vessels",
+    "blood",
+    "blood pressure",
+    "the lungs",
+    "breathing",
+    "gas exchange",
+    "heart and lung disease"
+   ]
+  },
+  {
+   "code": "1703",
+   "title": "Fuel in, waste out",
+   "real": "Digestion, nutrition and excretion",
+   "blurb": "How food becomes energy and what the body discards.",
+   "buildsOn": [
+    "1701"
+   ],
+   "nearby": [],
+   "topics": [
+    "the digestive tract",
+    "enzymes",
+    "absorbing nutrients",
+    "the liver",
+    "the kidneys",
+    "urine and water balance",
+    "vitamins and minerals",
+    "the gut microbiome"
+   ]
+  },
+  {
+   "code": "1704",
+   "title": "Moving and holding",
+   "real": "Bones, joints and muscles",
+   "blurb": "What lets you stand, lift and walk.",
+   "buildsOn": [
+    "1701"
+   ],
+   "nearby": [
+    "802"
+   ],
+   "topics": [
+    "bone structure",
+    "joints",
+    "muscle fibers",
+    "how muscles contract",
+    "tendons and ligaments",
+    "posture",
+    "growth and repair",
+    "common injuries"
+   ]
+  },
+  {
+   "code": "1705",
+   "title": "Signals and messengers",
+   "real": "Nervous and endocrine systems",
+   "blurb": "The nerves and hormones that run the body.",
+   "buildsOn": [
+    "1701"
+   ],
+   "nearby": [
+    "811"
+   ],
+   "topics": [
+    "neurons and nerves",
+    "the spinal cord",
+    "reflexes",
+    "hormones",
+    "the pituitary",
+    "thyroid and adrenals",
+    "insulin and blood sugar",
+    "stress responses"
+   ]
+  },
+  {
+   "code": "1706",
+   "title": "Defending the body",
+   "real": "Immune system",
+   "blurb": "Cells and proteins that fight what doesn't belong.",
+   "buildsOn": [
+    "1702"
+   ],
+   "nearby": [
+    "1609"
+   ],
+   "topics": [
+    "barriers",
+    "innate immunity",
+    "white blood cells",
+    "antibodies",
+    "memory",
+    "allergies",
+    "autoimmunity",
+    "vaccines"
+   ]
+  },
+  {
+   "code": "1707",
+   "title": "How disease works",
+   "real": "Pathology and infectious disease",
+   "blurb": "What goes wrong, and what causes it.",
+   "buildsOn": [
+    "1706"
+   ],
+   "nearby": [
+    "1609"
+   ],
+   "topics": [
+    "what disease is",
+    "germs and infection",
+    "spread",
+    "inflammation",
+    "cancer",
+    "genetic disease",
+    "chronic disease",
+    "fever and symptoms"
+   ]
+  },
+  {
+   "code": "1708",
+   "title": "Growing, reproducing, aging",
+   "real": "Reproduction, development and aging",
+   "blurb": "Life from conception through old age.",
+   "buildsOn": [
+    "1705"
+   ],
+   "nearby": [
+    "1612"
+   ],
+   "topics": [
+    "reproductive systems",
+    "pregnancy",
+    "birth",
+    "childhood growth",
+    "puberty",
+    "adulthood",
+    "aging",
+    "death and dying"
+   ]
+  },
+  {
+   "code": "1709",
+   "title": "Medicines",
+   "real": "Pharmacology",
+   "blurb": "How drugs work, and how they're dosed and tested.",
+   "buildsOn": [
+    "1707"
+   ],
+   "nearby": [
+    "1211"
+   ],
+   "topics": [
+    "what a drug does",
+    "dosing and half-life",
+    "absorption and metabolism",
+    "side effects",
+    "antibiotics",
+    "pain relief",
+    "vaccines",
+    "drug development"
+   ]
+  },
+  {
+   "code": "1710",
+   "title": "How medicine tests ideas",
+   "real": "Clinical research and evidence",
+   "blurb": "Trials, studies and why testing matters.",
+   "buildsOn": [
+    "1707",
+    "705"
+   ],
+   "nearby": [],
+   "topics": [
+    "observation vs experiment",
+    "controlled trials",
+    "placebo and blinding",
+    "cohort and case-control studies",
+    "bias",
+    "meta-analysis",
+    "reading a study",
+    "evidence-based medicine"
+   ]
+  },
+  {
+   "code": "1711",
+   "title": "Seeing inside",
+   "real": "Medical imaging and diagnosis",
+   "blurb": "X-rays, scans and tests that find out what's wrong.",
+   "buildsOn": [
+    "1707"
+   ],
+   "nearby": [
+    "1113"
+   ],
+   "topics": [
+    "physical examination",
+    "blood tests",
+    "X-rays",
+    "CT scans",
+    "MRI",
+    "ultrasound",
+    "biopsies",
+    "how doctors reason"
+   ]
+  },
+  {
+   "code": "1712",
+   "title": "Healing with tools and hands",
+   "real": "Surgery and emergency care",
+   "blurb": "Operating, resuscitating and treating injuries.",
+   "buildsOn": [
+    "1707"
+   ],
+   "nearby": [],
+   "topics": [
+    "triage",
+    "bleeding and wounds",
+    "CPR",
+    "breaks and sprains",
+    "burns",
+    "anesthesia",
+    "surgery",
+    "recovery and rehabilitation"
+   ]
+  },
+  {
+   "code": "1713",
+   "title": "Healthy populations",
+   "real": "Public health and epidemiology",
+   "blurb": "Counting disease and stopping it spreading.",
+   "buildsOn": [
+    "1707",
+    "705"
+   ],
+   "nearby": [],
+   "topics": [
+    "counting cases",
+    "outbreaks",
+    "how diseases spread",
+    "vaccination programs",
+    "screening",
+    "clean water and sanitation",
+    "risk factors",
+    "global health"
+   ]
+  },
+  {
+   "code": "1714",
+   "title": "Caring well",
+   "real": "Nursing, ethics and the health system",
+   "blurb": "How care is given, paid for and decided.",
+   "buildsOn": [
+    "1713"
+   ],
+   "nearby": [
+    "2605"
+   ],
+   "topics": [
+    "what nurses and doctors do",
+    "hospitals and clinics",
+    "paying for care",
+    "patient rights",
+    "consent",
+    "end-of-life care",
+    "health inequality",
+    "medical ethics"
+   ]
+  }
+ ]
+}

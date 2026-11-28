@@ -1,0 +1,280 @@
+{
+ "family": "2300",
+ "nodes": [
+  {
+   "code": "2301",
+   "title": "Is that really true?",
+   "real": "Critical thinking",
+   "blurb": "Asking what a claim rests on before you accept it.",
+   "buildsOn": [
+    "005"
+   ],
+   "nearby": [],
+   "topics": [
+    "claims and evidence",
+    "reasons and conclusions",
+    "sources",
+    "what would change my mind",
+    "common traps",
+    "questions to ask",
+    "fact versus opinion",
+    "healthy doubt"
+   ]
+  },
+  {
+   "code": "2302",
+   "title": "Good and bad arguments",
+   "real": "Argumentation and fallacies",
+   "blurb": "How reasons fit together, and how they fail.",
+   "buildsOn": [
+    "2301",
+    "010"
+   ],
+   "nearby": [],
+   "topics": [
+    "premises and conclusions",
+    "valid and sound",
+    "strong and weak",
+    "common fallacies",
+    "straw men",
+    "appeals to authority",
+    "false dilemmas",
+    "arguing fairly"
+   ]
+  },
+  {
+   "code": "2303",
+   "title": "How we fool ourselves",
+   "real": "Cognitive biases",
+   "blurb": "The mental shortcuts that mislead everyone.",
+   "buildsOn": [
+    "2301",
+    "710"
+   ],
+   "nearby": [],
+   "topics": [
+    "confirmation bias",
+    "anchoring",
+    "availability",
+    "overconfidence",
+    "hindsight",
+    "sunk costs",
+    "framing",
+    "correcting for bias"
+   ]
+  },
+  {
+   "code": "2304",
+   "title": "How science finds out",
+   "real": "The scientific method",
+   "blurb": "Questions, tests and being willing to be wrong.",
+   "buildsOn": [
+    "2301"
+   ],
+   "nearby": [
+    "705"
+   ],
+   "topics": [
+    "observing",
+    "hypotheses",
+    "experiments",
+    "controls",
+    "replication",
+    "peer review",
+    "theories and laws",
+    "science's limits"
+   ]
+  },
+  {
+   "code": "2305",
+   "title": "Cause or coincidence",
+   "real": "Causal reasoning",
+   "blurb": "Telling what makes what happen.",
+   "buildsOn": [
+    "2304",
+    "709"
+   ],
+   "nearby": [],
+   "topics": [
+    "correlation",
+    "confounders",
+    "experiments versus observation",
+    "randomization",
+    "natural experiments",
+    "mechanisms",
+    "chains of cause",
+    "causal diagrams"
+   ]
+  },
+  {
+   "code": "2306",
+   "title": "Weighing evidence",
+   "real": "Reasoning under uncertainty",
+   "blurb": "Updating beliefs as the evidence comes in.",
+   "buildsOn": [
+    "2304",
+    "710"
+   ],
+   "nearby": [],
+   "topics": [
+    "probability as belief",
+    "base rates",
+    "updating",
+    "strength of evidence",
+    "false positives",
+    "expert judgment",
+    "calibration",
+    "changing your mind"
+   ]
+  },
+  {
+   "code": "2307",
+   "title": "Deciding",
+   "real": "Decision-making",
+   "blurb": "Choosing well with limited facts and time.",
+   "buildsOn": [
+    "2303",
+    "703"
+   ],
+   "nearby": [],
+   "topics": [
+    "options and outcomes",
+    "expected value",
+    "risk",
+    "trade-offs",
+    "regret",
+    "deciding in groups",
+    "decision rules",
+    "looking back"
+   ]
+  },
+  {
+   "code": "2308",
+   "title": "Solving problems and thinking up ideas",
+   "real": "Problem solving and creativity",
+   "blurb": "Stuck? Methods that help.",
+   "buildsOn": [
+    "011",
+    "2301"
+   ],
+   "nearby": [],
+   "topics": [
+    "stating the problem",
+    "working backward",
+    "analogies",
+    "brainstorming",
+    "constraints that help",
+    "incubation",
+    "trying small",
+    "learning from failure"
+   ]
+  },
+  {
+   "code": "2309",
+   "title": "Learning how to learn",
+   "real": "Metacognition and study",
+   "blurb": "Practice, memory and getting better on purpose.",
+   "buildsOn": [
+    "2303"
+   ],
+   "nearby": [
+    "2801"
+   ],
+   "topics": [
+    "how memory works",
+    "spacing",
+    "testing yourself",
+    "explaining",
+    "interleaving",
+    "feedback",
+    "focus",
+    "habits"
+   ]
+  },
+  {
+   "code": "2310",
+   "title": "Seeing the whole system",
+   "real": "Systems thinking",
+   "blurb": "Loops, delays and surprises in connected things.",
+   "buildsOn": [
+    "2305"
+   ],
+   "nearby": [
+    "815"
+   ],
+   "topics": [
+    "parts and wholes",
+    "feedback loops",
+    "delays",
+    "stocks and flows",
+    "unintended results",
+    "leverage points",
+    "models",
+    "limits of models"
+   ]
+  },
+  {
+   "code": "2311",
+   "title": "Telling who to trust",
+   "real": "Information literacy",
+   "blurb": "Finding, checking and using sources.",
+   "buildsOn": [
+    "2301"
+   ],
+   "nearby": [
+    "4103"
+   ],
+   "topics": [
+    "kinds of source",
+    "reading a source",
+    "expertise",
+    "motives and money",
+    "checking claims",
+    "lateral reading",
+    "primary and secondary",
+    "citing"
+   ]
+  },
+  {
+   "code": "2312",
+   "title": "Research methods",
+   "real": "Research methods",
+   "blurb": "Designing a study that can answer a question.",
+   "buildsOn": [
+    "2304",
+    "707"
+   ],
+   "nearby": [],
+   "topics": [
+    "asking a question",
+    "measuring",
+    "sampling",
+    "surveys",
+    "experiments",
+    "qualitative methods",
+    "analyzing",
+    "reporting honestly"
+   ]
+  },
+  {
+   "code": "2313",
+   "title": "What can't be known",
+   "real": "Uncertainty and the limits of knowledge",
+   "blurb": "Where knowing stops: chance, chaos and the unprovable.",
+   "buildsOn": [
+    "2306"
+   ],
+   "nearby": [],
+   "topics": [
+    "measurement limits",
+    "chaos",
+    "the unprovable",
+    "unknown unknowns",
+    "models and maps",
+    "expert disagreement",
+    "humility",
+    "living with doubt"
+   ]
+  }
+ ]
+}

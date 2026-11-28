@@ -1,0 +1,2 @@
+2026-11-28T22:38Z | page-researcher | RESEARCHED | Plan written: tour, core idea is describe religion without judging truth; guess uses 'religion is only opinion' (Ofsted 2021 via Church Times, search summary only); family 2700 has no cast or kit (blocker)
+2026-11-28T22:47Z | page-researcher | RESEARCHED | Revision 2: title kept; full Marx passage (Jolin and O'Malley 1970 via Wikipedia) in one Breaks-card aside, not a card; readings attributed; Marx timeline removed from card 8; 110-year readout removed

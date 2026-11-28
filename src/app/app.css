@@ -1,0 +1,117 @@
+/* VOICE everyday learning: a map you wander, quiet and exact
+   IDEA an orb web of ideas: ten family arms, first ideas at the center, each ring a few more steps out
+   PICTURE overview = the whole web with built pages as bright dew; a family = a tidy branch diagram, read top to bottom
+   COLOUR deep blueprint ground, pale ink threads, one hue per family; nothing glows unless it is in focus
+   TYPE Architects Daughter for map labels + Atkinson Hyperlegible for reading
+   LAYOUT map fills the screen; boxed contents-console top left; node pages slide up over the map */
+:root{--bg:#0d2f54;--ink:#e8f2ff;--quiet:#a9c4e4;--line:rgba(200,225,255,.5);--card:rgba(12,40,72,.94);--amt:#ff9a6b;--rate:#8fd3ff;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 "Atkinson Hyperlegible",system-ui,sans-serif;overflow:hidden}
+#map{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+#map.drag{cursor:grabbing}
+#map text{font-family:"Architects Daughter",cursive;paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+#web{transition:opacity .6s}
+#map.deep #web{opacity:.3}
+#web .ring{fill:none;stroke:rgba(200,225,255,.17);stroke-width:1}
+#web .spoke{stroke:rgba(200,225,255,.22);stroke-width:1}
+#web .frame{fill:none;stroke:rgba(200,225,255,.34);stroke-width:1.5}
+#web .pulse{fill:none;stroke:rgba(200,225,255,.5);stroke-width:1.2;opacity:0;transform-box:fill-box;transform-origin:center;animation:pulse 9s ease-out 2.4s infinite}
+@keyframes pulse{0%{transform:scale(.04);opacity:.55}70%{opacity:.12}100%{transform:scale(1);opacity:0}}
+#map .hub{cursor:pointer;transition:opacity .35s}
+#map .hub .band{stroke-linecap:round;opacity:.42;transition:opacity .3s}
+#map .hub.on .band{opacity:.85}
+#map .hub.off{opacity:.4}
+#map .hub .hcode{stroke:none;font-weight:700}
+#map .hub .lab text{pointer-events:auto}
+#map .hub .lab rect{cursor:pointer}
+#map.deep .hub{opacity:0;pointer-events:none}
+#map .nd{cursor:pointer}
+#map .nd.col{pointer-events:none}
+#map .nd.sel .ring{stroke:#ffd166;stroke-width:4.5px}
+#map .nd .dew{pointer-events:none}
+#map .stub{cursor:pointer}
+#map .stub text{stroke-width:3px}
+#edges path{fill:none;vector-effect:non-scaling-stroke;transition:stroke .3s}
+#edges path.flow{stroke-dasharray:8 7;animation:flow .9s linear infinite}
+#edges path.route{stroke-dasharray:10 6;animation:flow 1.4s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-15}}
+#tip{pointer-events:none}
+#tip rect{fill:var(--card);stroke:var(--line);stroke-width:1}
+#tip text{font:14px "Atkinson Hyperlegible",system-ui,sans-serif;fill:var(--ink);stroke:none}
+@media (prefers-reduced-motion:reduce){#web .pulse,#edges path.flow,#edges path.route{animation:none}#web .pulse{opacity:0}}
+.crumb[hidden]{display:none}
+.crumb{position:fixed;top:14px;left:340px;right:72px;z-index:4;display:flex;align-items:center;gap:12px;pointer-events:none}
+.crumb button{pointer-events:auto;font:inherit;font-size:15px;font-weight:700;color:var(--bg);background:var(--ink);border:0;border-radius:22px;padding:9px 16px;min-height:44px;cursor:pointer;flex:none}
+.crumb div{font:20px/1.2 "Architects Daughter",cursive;color:var(--ink);text-shadow:0 0 6px var(--bg),0 0 3px var(--bg)}
+.crumb div small{display:block;font-size:14px;color:var(--quiet)}
+.gridbg{position:fixed;inset:0;background-image:linear-gradient(rgba(190,220,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(190,220,255,.045) 1px,transparent 1px);background-size:24px 24px;pointer-events:none}
+.panel{position:fixed;top:14px;left:14px;width:310px;max-height:calc(100% - 28px);display:flex;flex-direction:column;background:var(--card);border:1.5px solid var(--line);border-radius:6px;z-index:5;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.tb{display:grid;grid-template-columns:1fr auto;border-bottom:1.5px solid var(--line)}
+.tb h1{margin:0;padding:8px 12px;font:20px/1.2 "Architects Daughter",cursive;letter-spacing:.01em}
+.tb .sheet{padding:8px 12px;border-left:1.5px solid var(--line);font:13px/1.3 "Architects Daughter",cursive;color:var(--quiet);text-align:right}
+.con{padding:10px 12px 6px;border-bottom:1px solid var(--line)}
+.con input{width:100%;font:inherit;font-size:16px;color:var(--ink);background:rgba(255,255,255,.05);border:1.5px solid var(--line);border-radius:8px;padding:9px 10px;min-height:44px}
+.con input:focus-visible,button:focus-visible{outline:3px solid var(--rate);outline-offset:2px}
+.out{font-size:14px;color:var(--quiet);margin:6px 0 2px;min-height:20px}
+.out button{font:inherit;color:var(--ink);background:none;border:0;border-bottom:1px dashed var(--line);padding:0;margin:0 2px;cursor:pointer;min-height:0}
+.scroll{overflow:auto;flex:1}
+.toc .rh{display:flex;justify-content:space-between;align-items:baseline;padding:14px 12px 6px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid rgba(200,225,255,.15)}
+.toc .rh small{font-weight:400;letter-spacing:0;color:var(--quiet)}
+.toc details{border-bottom:1px solid rgba(200,225,255,.15)}
+.toc summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 12px;min-height:40px;font-size:15px}
+.toc summary::-webkit-details-marker{display:none}
+.toc summary i,.chip i{width:12px;height:12px;border-radius:50%;flex:none}
+.toc summary b{font-weight:700;width:3em}
+.toc summary span{flex:1}
+.toc summary small{color:var(--quiet)}
+.toc ul{list-style:none;margin:0;padding:0 0 6px}
+.nb{display:flex;gap:8px;width:100%;text-align:left;font:inherit;font-size:14px;color:var(--ink);background:none;border:0;padding:6px 12px 6px 32px;cursor:pointer;min-height:34px;align-items:baseline}
+.nb:hover,.nb.sel{background:rgba(255,255,255,.07)}
+.nb code{font:13px "Architects Daughter",cursive;color:var(--quiet);flex:none;width:2.4em}
+.nb em{font-style:normal;color:var(--amt);margin-left:auto;font-size:12px}
+.card{border-top:1.5px solid var(--line);padding:12px;display:none}
+.card.on{display:block;max-height:58%;overflow:auto}
+.card h2{margin:2px 0 2px;font-size:18px;line-height:1.2}
+.card .rn{color:var(--quiet);font-size:14px;margin:0 0 6px}
+.card p{margin:0 0 8px;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 10px}
+.chip{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:13px;color:var(--ink);background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:14px;padding:3px 9px;cursor:pointer;min-height:30px}
+.lbl{font-size:12px;color:var(--quiet);margin:0}
+.btn{font:inherit;font-size:16px;color:var(--bg);background:var(--ink);border:0;border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;font-weight:700}
+.btn.ghost{background:none;color:var(--ink);border:1.5px solid var(--line);font-weight:400}
+.mtoggle{display:none}
+.legend{position:fixed;right:14px;bottom:12px;font:13px "Architects Daughter",cursive;color:var(--quiet);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:6px 10px;z-index:3}
+.cx{float:right;width:36px;height:36px;font-size:20px;color:var(--ink);background:none;border:1px solid var(--line);border-radius:8px;cursor:pointer;margin:-4px -2px 0 8px}
+.zoom{position:fixed;right:14px;top:14px;display:flex;flex-direction:column;gap:6px;z-index:3}
+.zoom button{width:44px;height:44px;font-size:20px;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:8px;cursor:pointer}
+.over{position:fixed;inset:16px;z-index:10;background:var(--bg);border:1.5px solid var(--line);border-radius:10px;display:flex;flex-direction:column;transform:translateY(105%);transition:transform .45s cubic-bezier(.2,.8,.2,1);box-shadow:0 -10px 40px rgba(0,0,0,.45)}
+.over.on{transform:none}
+.ohead{display:flex;align-items:center;gap:12px;padding:8px 10px 8px 16px;border-bottom:1.5px solid var(--line)}
+.ohead b{font:18px "Architects Daughter",cursive;color:var(--quiet)}
+.ohead span{flex:1;font-weight:700;font-size:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.obody{flex:1;position:relative;overflow:auto}
+.obody iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.brief{max-width:760px;margin:0 auto;padding:clamp(20px,4vw,48px) 20px}
+.brief h2{font-size:clamp(30px,4vw,44px);line-height:1.05;letter-spacing:-.02em;margin:6px 0 6px}
+.brief .tag{font:17px "Architects Daughter",cursive;color:var(--amt);margin:0}
+.brief table{border-collapse:collapse;width:100%;font-size:15px;margin-top:10px}
+.brief td{border-top:1px solid var(--line);padding:8px 6px;vertical-align:top}
+.brief td:first-child{color:var(--quiet);width:9em}
+.stamp{border:1.5px dashed var(--line);border-radius:8px;padding:12px 14px;margin:18px 0;color:var(--quiet)}
+@media (prefers-reduced-motion:reduce){.over{transition:none}}
+@media(max-width:700px){
+.panel{left:8px;right:8px;top:8px;width:auto;max-height:calc(100% - 16px)}
+.tb h1{font-size:18px}
+.mtoggle{display:block}
+.panel:not(.open) .scroll{display:none}
+.panel.open .card{display:none}
+.card.on{max-height:40vh}
+.zoom{top:auto;bottom:56px;right:10px}
+.crumb{top:auto;bottom:50px;left:8px;right:64px;gap:8px}
+.crumb button{font-size:14px;padding:8px 12px}
+.crumb div{font-size:15px}
+.crumb div small{font-size:12px}
+.legend{right:8px;bottom:8px;left:8px;text-align:center}
+.over{inset:0;border-radius:0}
+}

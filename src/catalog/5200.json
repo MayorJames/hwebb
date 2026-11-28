@@ -1,0 +1,250 @@
+{
+ "family": "5200",
+ "nodes": [
+  {
+   "code": "5201",
+   "title": "Tools and a safe shop",
+   "real": "Workshop basics",
+   "blurb": "Hand tools, power tools and not hurting yourself.",
+   "buildsOn": [
+    "008",
+    "011"
+   ],
+   "nearby": [
+    "1101"
+   ],
+   "topics": [
+    "measuring and marking",
+    "hand tools",
+    "power tools",
+    "safety",
+    "clamping and holding",
+    "fasteners",
+    "glues",
+    "setting up a shop"
+   ]
+  },
+  {
+   "code": "5202",
+   "title": "Wood",
+   "real": "Woodworking",
+   "blurb": "Cutting, joining and finishing wood.",
+   "buildsOn": [
+    "5201"
+   ],
+   "nearby": [],
+   "topics": [
+    "kinds of wood",
+    "reading grain",
+    "sawing",
+    "planing",
+    "joints",
+    "gluing and clamping",
+    "finishing",
+    "simple projects"
+   ]
+  },
+  {
+   "code": "5203",
+   "title": "Metal",
+   "real": "Metalworking",
+   "blurb": "Cutting, shaping and joining metal.",
+   "buildsOn": [
+    "5201"
+   ],
+   "nearby": [],
+   "topics": [
+    "kinds of metal",
+    "cutting",
+    "filing and drilling",
+    "bending",
+    "soldering",
+    "welding",
+    "forging",
+    "finishing"
+   ]
+  },
+  {
+   "code": "5204",
+   "title": "Clay",
+   "real": "Ceramics and pottery",
+   "blurb": "Shaping, firing and glazing.",
+   "buildsOn": [
+    "5201"
+   ],
+   "nearby": [],
+   "topics": [
+    "clay",
+    "hand building",
+    "the wheel",
+    "drying",
+    "firing",
+    "glazes",
+    "decoration",
+    "kilns"
+   ]
+  },
+  {
+   "code": "5205",
+   "title": "Thread and cloth",
+   "real": "Sewing and textiles",
+   "blurb": "Needle, thread and fabric.",
+   "buildsOn": [
+    "5201"
+   ],
+   "nearby": [],
+   "topics": [
+    "fibers and fabrics",
+    "hand stitches",
+    "the sewing machine",
+    "patterns",
+    "seams",
+    "mending",
+    "garments",
+    "embroidery"
+   ]
+  },
+  {
+   "code": "5206",
+   "title": "Knots and weaving",
+   "real": "Fiber arts",
+   "blurb": "Knitting, weaving, crochet and knots.",
+   "buildsOn": [
+    "5205"
+   ],
+   "nearby": [],
+   "topics": [
+    "knitting",
+    "crochet",
+    "weaving",
+    "knots",
+    "spinning",
+    "dyeing",
+    "felting",
+    "basketry"
+   ]
+  },
+  {
+   "code": "5207",
+   "title": "Paper and books",
+   "real": "Papercraft and bookbinding",
+   "blurb": "Folding, cutting and binding paper.",
+   "buildsOn": [
+    "5201"
+   ],
+   "nearby": [],
+   "topics": [
+    "kinds of paper",
+    "folding",
+    "cutting",
+    "collage",
+    "paper making",
+    "bookbinding",
+    "calligraphy",
+    "printing by hand"
+   ]
+  },
+  {
+   "code": "5208",
+   "title": "Glass and jewelry",
+   "real": "Jewelry and glasswork",
+   "blurb": "Small things made with fire and metal.",
+   "buildsOn": [
+    "5203"
+   ],
+   "nearby": [],
+   "topics": [
+    "metal jewelry",
+    "beads",
+    "wire",
+    "stones",
+    "glass",
+    "enamel",
+    "casting",
+    "finishing"
+   ]
+  },
+  {
+   "code": "5209",
+   "title": "Leather and bags",
+   "real": "Leatherwork",
+   "blurb": "Cutting, stitching and finishing leather.",
+   "buildsOn": [
+    "5201"
+   ],
+   "nearby": [],
+   "topics": [
+    "kinds of leather",
+    "tools",
+    "cutting",
+    "stitching",
+    "dyeing",
+    "belts and bags",
+    "care",
+    "history"
+   ]
+  },
+  {
+   "code": "5210",
+   "title": "Fixing things",
+   "real": "Repair and maintenance",
+   "blurb": "Making broken things work again.",
+   "buildsOn": [
+    "5201"
+   ],
+   "nearby": [],
+   "topics": [
+    "diagnosing",
+    "tools",
+    "electronics repair",
+    "bike repair",
+    "clothes",
+    "furniture",
+    "appliances",
+    "right to repair"
+   ]
+  },
+  {
+   "code": "5211",
+   "title": "Electronics for makers",
+   "real": "Maker electronics",
+   "blurb": "Circuits, microcontrollers and projects.",
+   "buildsOn": [
+    "5201"
+   ],
+   "nearby": [
+    "811"
+   ],
+   "topics": [
+    "circuits on a breadboard",
+    "LEDs and switches",
+    "sensors",
+    "microcontrollers",
+    "soldering",
+    "motors",
+    "projects",
+    "sharing designs"
+   ]
+  },
+  {
+   "code": "5212",
+   "title": "Cutting by machine",
+   "real": "Digital fabrication",
+   "blurb": "3D printers, laser cutters and CNC.",
+   "buildsOn": [
+    "5201"
+   ],
+   "nearby": [],
+   "topics": [
+    "3D printing",
+    "laser cutting",
+    "CNC routers",
+    "design files",
+    "materials",
+    "calibration",
+    "finishing",
+    "makerspaces"
+   ]
+  }
+ ]
+}

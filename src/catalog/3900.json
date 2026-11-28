@@ -1,0 +1,258 @@
+{
+ "family": "3900",
+ "nodes": [
+  {
+   "code": "3901",
+   "title": "Where things are",
+   "real": "Maps and spatial thinking",
+   "blurb": "Reading maps and thinking about place.",
+   "buildsOn": [
+    "305",
+    "301"
+   ],
+   "nearby": [],
+   "topics": [
+    "maps and symbols",
+    "scale",
+    "direction",
+    "coordinates",
+    "latitude and longitude",
+    "reading a map",
+    "map projections",
+    "mental maps"
+   ]
+  },
+  {
+   "code": "3902",
+   "title": "Making maps",
+   "real": "Cartography",
+   "blurb": "Turning the world into a flat picture.",
+   "buildsOn": [
+    "3901"
+   ],
+   "nearby": [],
+   "topics": [
+    "projections",
+    "surveying",
+    "symbols",
+    "color and layout",
+    "thematic maps",
+    "history of maps",
+    "maps that mislead",
+    "digital maps"
+   ]
+  },
+  {
+   "code": "3903",
+   "title": "Landforms and climate",
+   "real": "Physical geography",
+   "blurb": "Mountains, rivers, deserts and weather patterns.",
+   "buildsOn": [
+    "3901"
+   ],
+   "nearby": [
+    "1301"
+   ],
+   "topics": [
+    "landforms",
+    "rivers and lakes",
+    "coasts",
+    "climate zones",
+    "biomes",
+    "soils",
+    "weather patterns",
+    "change"
+   ]
+  },
+  {
+   "code": "3904",
+   "title": "People on the land",
+   "real": "Human geography",
+   "blurb": "How people use and shape the earth.",
+   "buildsOn": [
+    "3901"
+   ],
+   "nearby": [],
+   "topics": [
+    "population",
+    "settlement",
+    "culture and place",
+    "farming",
+    "industry",
+    "cities",
+    "movement",
+    "human impact"
+   ]
+  },
+  {
+   "code": "3905",
+   "title": "Where people live",
+   "real": "Population and settlement",
+   "blurb": "Why people are where they are.",
+   "buildsOn": [
+    "3904"
+   ],
+   "nearby": [],
+   "topics": [
+    "population distribution",
+    "density",
+    "rural and urban",
+    "migration",
+    "growth and decline",
+    "settlement patterns",
+    "housing",
+    "refugees"
+   ]
+  },
+  {
+   "code": "3906",
+   "title": "Cities",
+   "real": "Urban geography",
+   "blurb": "How cities grow, work and change.",
+   "buildsOn": [
+    "3905"
+   ],
+   "nearby": [],
+   "topics": [
+    "why cities form",
+    "city structure",
+    "transport",
+    "housing",
+    "neighborhoods",
+    "megacities",
+    "slums",
+    "planning"
+   ]
+  },
+  {
+   "code": "3907",
+   "title": "Resources and trade",
+   "real": "Economic geography",
+   "blurb": "Where things are made, grown and sold.",
+   "buildsOn": [
+    "3904"
+   ],
+   "nearby": [
+    "3311"
+   ],
+   "topics": [
+    "location of industry",
+    "agriculture",
+    "resources",
+    "trade routes",
+    "supply chains",
+    "development",
+    "regions of growth",
+    "ports and hubs"
+   ]
+  },
+  {
+   "code": "3908",
+   "title": "Regions of the world",
+   "real": "Regional geography",
+   "blurb": "Ways of dividing the world into regions.",
+   "buildsOn": [
+    "3903",
+    "3904"
+   ],
+   "nearby": [],
+   "topics": [
+    "what a region is",
+    "Africa",
+    "the Americas",
+    "Asia",
+    "Europe",
+    "the Middle East",
+    "Oceania",
+    "the polar regions"
+   ]
+  },
+  {
+   "code": "3909",
+   "title": "Mapping with computers",
+   "real": "Geographic information systems",
+   "blurb": "Layers of data on a map.",
+   "buildsOn": [
+    "3902"
+   ],
+   "nearby": [
+    "2201"
+   ],
+   "topics": [
+    "layers",
+    "vector and raster",
+    "GPS",
+    "remote sensing",
+    "spatial analysis",
+    "web maps",
+    "mapping data",
+    "ethics"
+   ]
+  },
+  {
+   "code": "3910",
+   "title": "Borders and power",
+   "real": "Political geography",
+   "blurb": "Countries, borders and who controls what.",
+   "buildsOn": [
+    "3904"
+   ],
+   "nearby": [
+    "3502"
+   ],
+   "topics": [
+    "borders",
+    "territory",
+    "sovereignty",
+    "geopolitics",
+    "maritime zones",
+    "disputed lands",
+    "electoral maps",
+    "the map and conflict"
+   ]
+  },
+  {
+   "code": "3911",
+   "title": "Hazards and place",
+   "real": "Environmental geography",
+   "blurb": "How places are shaped by, and shape, risk.",
+   "buildsOn": [
+    "3903"
+   ],
+   "nearby": [
+    "1310"
+   ],
+   "topics": [
+    "natural hazards",
+    "vulnerability",
+    "climate and place",
+    "water",
+    "land use",
+    "resources and conflict",
+    "conservation",
+    "adaptation"
+   ]
+  },
+  {
+   "code": "3912",
+   "title": "Globalization",
+   "real": "Globalization",
+   "blurb": "How the world got more connected.",
+   "buildsOn": [
+    "3907",
+    "3910"
+   ],
+   "nearby": [],
+   "topics": [
+    "trade",
+    "migration",
+    "communications",
+    "culture",
+    "companies",
+    "inequality",
+    "backlash",
+    "the future"
+   ]
+  }
+ ]
+}

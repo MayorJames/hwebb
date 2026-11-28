@@ -1,0 +1,274 @@
+{
+ "family": "2600",
+ "nodes": [
+  {
+   "code": "2601",
+   "title": "Questions with no lab",
+   "real": "What philosophy is",
+   "blurb": "The big questions, and how thinkers handle them.",
+   "buildsOn": [
+    "005"
+   ],
+   "nearby": [],
+   "topics": [
+    "what philosophy is",
+    "questions and answers",
+    "thought experiments",
+    "reasoning",
+    "doubt",
+    "history of the subject",
+    "how it differs from science",
+    "why bother"
+   ]
+  },
+  {
+   "code": "2602",
+   "title": "Good reasons",
+   "real": "Logic and argument",
+   "blurb": "Rules for following reasons from start to end.",
+   "buildsOn": [
+    "010",
+    "005",
+    "2601"
+   ],
+   "nearby": [],
+   "topics": [
+    "statements and arguments",
+    "validity",
+    "formal logic",
+    "truth tables",
+    "quantifiers",
+    "fallacies",
+    "paradoxes",
+    "logic and computers"
+   ]
+  },
+  {
+   "code": "2603",
+   "title": "What is real?",
+   "real": "Metaphysics",
+   "blurb": "Existence, time, causation and identity.",
+   "buildsOn": [
+    "2601"
+   ],
+   "nearby": [],
+   "topics": [
+    "what exists",
+    "time",
+    "space",
+    "cause and effect",
+    "free will",
+    "identity over time",
+    "possibility",
+    "objects and properties"
+   ]
+  },
+  {
+   "code": "2604",
+   "title": "How do we know?",
+   "real": "Epistemology",
+   "blurb": "Belief, truth, evidence and doubt.",
+   "buildsOn": [
+    "2601"
+   ],
+   "nearby": [
+    "2301"
+   ],
+   "topics": [
+    "knowledge and belief",
+    "justification",
+    "skepticism",
+    "perception",
+    "reason and experience",
+    "testimony",
+    "truth",
+    "bias"
+   ]
+  },
+  {
+   "code": "2605",
+   "title": "Right and wrong",
+   "real": "Ethics",
+   "blurb": "What makes actions good, and why.",
+   "buildsOn": [
+    "2601"
+   ],
+   "nearby": [],
+   "topics": [
+    "consequences",
+    "duties",
+    "virtues",
+    "rights",
+    "relativism",
+    "moral psychology",
+    "moral status",
+    "ethical dilemmas"
+   ]
+  },
+  {
+   "code": "2606",
+   "title": "Living a good life",
+   "real": "Virtue and happiness",
+   "blurb": "What a good life is, from the Greeks to now.",
+   "buildsOn": [
+    "2605"
+   ],
+   "nearby": [],
+   "topics": [
+    "happiness",
+    "virtue ethics",
+    "the Stoics",
+    "pleasure",
+    "meaning",
+    "death",
+    "friendship",
+    "work"
+   ]
+  },
+  {
+   "code": "2607",
+   "title": "How we should live together",
+   "real": "Political philosophy",
+   "blurb": "Authority, justice, liberty and equality.",
+   "buildsOn": [
+    "2605"
+   ],
+   "nearby": [],
+   "topics": [
+    "why a state",
+    "the social contract",
+    "justice",
+    "liberty",
+    "equality",
+    "property",
+    "democracy",
+    "global justice"
+   ]
+  },
+  {
+   "code": "2608",
+   "title": "Mind and body",
+   "real": "Philosophy of mind",
+   "blurb": "Consciousness, thought and what a mind is.",
+   "buildsOn": [
+    "2603"
+   ],
+   "nearby": [],
+   "topics": [
+    "dualism",
+    "the brain and the mind",
+    "consciousness",
+    "intentionality",
+    "other minds",
+    "free will",
+    "personal identity",
+    "machine minds"
+   ]
+  },
+  {
+   "code": "2609",
+   "title": "What science is",
+   "real": "Philosophy of science",
+   "blurb": "What counts as a good theory, and whether science finds truth.",
+   "buildsOn": [
+    "2604"
+   ],
+   "nearby": [
+    "2304"
+   ],
+   "topics": [
+    "induction",
+    "falsification",
+    "paradigms",
+    "explanation",
+    "realizm",
+    "theory change",
+    "values and science",
+    "limits"
+   ]
+  },
+  {
+   "code": "2610",
+   "title": "Beauty and meaning",
+   "real": "Aesthetics",
+   "blurb": "What art is, why we judge beauty, and what it means.",
+   "buildsOn": [
+    "2601"
+   ],
+   "nearby": [],
+   "topics": [
+    "what art is",
+    "beauty",
+    "taste",
+    "interpretation",
+    "art and emotion",
+    "art and morality",
+    "nature",
+    "the sublime"
+   ]
+  },
+  {
+   "code": "2611",
+   "title": "Words and meaning",
+   "real": "Philosophy of language",
+   "blurb": "How words refer, mean and mislead.",
+   "buildsOn": [
+    "2602"
+   ],
+   "nearby": [
+    "2905"
+   ],
+   "topics": [
+    "meaning and reference",
+    "names",
+    "truth",
+    "speech acts",
+    "vagueness",
+    "metaphor",
+    "private language",
+    "language and thought"
+   ]
+  },
+  {
+   "code": "2612",
+   "title": "Thinkers of the East and South",
+   "real": "Non-Western philosophy",
+   "blurb": "Chinese, Indian, Islamic and African traditions.",
+   "buildsOn": [
+    "2601"
+   ],
+   "nearby": [],
+   "topics": [
+    "Confucian thought",
+    "Daoism",
+    "Buddhist philosophy",
+    "Indian schools",
+    "Islamic philosophy",
+    "African philosophy",
+    "Indigenous thought",
+    "dialogue across traditions"
+   ]
+  },
+  {
+   "code": "2613",
+   "title": "Existence and meaning",
+   "real": "Existentialism and modern thought",
+   "blurb": "Freedom, absurdity and finding meaning.",
+   "buildsOn": [
+    "2605",
+    "2603"
+   ],
+   "nearby": [],
+   "topics": [
+    "Kierkegaard",
+    "Nietzsche",
+    "Heidegger",
+    "Sartre",
+    "absurdism",
+    "authenticity",
+    "phenomenology",
+    "meaning today"
+   ]
+  }
+ ]
+}

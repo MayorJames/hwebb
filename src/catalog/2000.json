@@ -1,0 +1,271 @@
+{
+ "family": "2000",
+ "nodes": [
+  {
+   "code": "2001",
+   "title": "Telling a computer what to do",
+   "real": "Programming basics",
+   "blurb": "Instructions, one step at a time, in a language a machine reads.",
+   "buildsOn": [
+    "608",
+    "007"
+   ],
+   "nearby": [],
+   "topics": [
+    "what a program is",
+    "steps in order",
+    "your first program",
+    "running and errors",
+    "input and output",
+    "comments and style",
+    "reading code",
+    "choosing a language"
+   ]
+  },
+  {
+   "code": "2002",
+   "title": "Remembering things",
+   "real": "Variables, types and data",
+   "blurb": "Names for values, and what kind of thing each one is.",
+   "buildsOn": [
+    "2001"
+   ],
+   "nearby": [],
+   "topics": [
+    "variables",
+    "numbers",
+    "text",
+    "true and false",
+    "lists",
+    "dictionaries",
+    "converting types",
+    "mutable and immutable"
+   ]
+  },
+  {
+   "code": "2003",
+   "title": "Deciding and repeating",
+   "real": "Control flow",
+   "blurb": "If, else, and loops: making programs choose and repeat.",
+   "buildsOn": [
+    "2001"
+   ],
+   "nearby": [],
+   "topics": [
+    "conditions",
+    "if and else",
+    "comparing",
+    "while loops",
+    "for loops",
+    "nesting",
+    "stopping early",
+    "patterns for loops"
+   ]
+  },
+  {
+   "code": "2004",
+   "title": "Packaging steps",
+   "real": "Functions and modules",
+   "blurb": "Reusable pieces with names and inputs.",
+   "buildsOn": [
+    "2002",
+    "2003"
+   ],
+   "nearby": [],
+   "topics": [
+    "defining functions",
+    "arguments and returns",
+    "scope",
+    "recursion",
+    "modules and libraries",
+    "documentation",
+    "pure functions",
+    "breaking a problem down"
+   ]
+  },
+  {
+   "code": "2005",
+   "title": "Organizing data",
+   "real": "Data structures",
+   "blurb": "Lists, stacks, trees and tables, and when to use each.",
+   "buildsOn": [
+    "2004",
+    "608"
+   ],
+   "nearby": [],
+   "topics": [
+    "arrays",
+    "linked lists",
+    "stacks and queues",
+    "hash tables",
+    "trees",
+    "heaps",
+    "graphs",
+    "choosing a structure"
+   ]
+  },
+  {
+   "code": "2006",
+   "title": "Fast and slow",
+   "real": "Algorithms and complexity",
+   "blurb": "Searching, sorting and how running time grows.",
+   "buildsOn": [
+    "2005",
+    "107"
+   ],
+   "nearby": [],
+   "topics": [
+    "searching",
+    "sorting",
+    "big-O",
+    "divide and conquer",
+    "recursion revisited",
+    "greedy methods",
+    "dynamic programming",
+    "hard problems"
+   ]
+  },
+  {
+   "code": "2007",
+   "title": "Objects and ideas",
+   "real": "Object-oriented and functional programming",
+   "blurb": "Two ways to organize big programs.",
+   "buildsOn": [
+    "2004"
+   ],
+   "nearby": [],
+   "topics": [
+    "objects and classes",
+    "inheritance",
+    "interfaces",
+    "state",
+    "first-class functions",
+    "map and filter",
+    "immutability",
+    "choosing a style"
+   ]
+  },
+  {
+   "code": "2008",
+   "title": "When things go wrong",
+   "real": "Debugging and testing",
+   "blurb": "Finding bugs and proving code works.",
+   "buildsOn": [
+    "2004"
+   ],
+   "nearby": [],
+   "topics": [
+    "reading errors",
+    "print debugging",
+    "debuggers",
+    "unit tests",
+    "edge cases",
+    "test-driven development",
+    "bug reports",
+    "code review"
+   ]
+  },
+  {
+   "code": "2009",
+   "title": "Building programs together",
+   "real": "Software engineering",
+   "blurb": "Teams, versions and long-lived code.",
+   "buildsOn": [
+    "2008",
+    "2007"
+   ],
+   "nearby": [],
+   "topics": [
+    "requirements",
+    "version control",
+    "branches and merges",
+    "design and architecture",
+    "code review",
+    "continuous integration",
+    "maintenance",
+    "open source"
+   ]
+  },
+  {
+   "code": "2010",
+   "title": "Storing data for good",
+   "real": "Databases",
+   "blurb": "Tables, queries and keeping data safe.",
+   "buildsOn": [
+    "2005"
+   ],
+   "nearby": [],
+   "topics": [
+    "tables and keys",
+    "SQL basics",
+    "joins",
+    "indexes",
+    "transactions",
+    "normalization",
+    "NoSQL",
+    "backups"
+   ]
+  },
+  {
+   "code": "2011",
+   "title": "Web pages and apps",
+   "real": "Web development",
+   "blurb": "How pages and apps are built and served.",
+   "buildsOn": [
+    "2004"
+   ],
+   "nearby": [],
+   "topics": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "the browser",
+    "servers and requests",
+    "APIs",
+    "frameworks",
+    "accessibility"
+   ]
+  },
+  {
+   "code": "2012",
+   "title": "Languages that make languages",
+   "real": "Compilers and programming languages",
+   "blurb": "How code becomes something a machine runs.",
+   "buildsOn": [
+    "2007",
+    "611"
+   ],
+   "nearby": [],
+   "topics": [
+    "parsing",
+    "syntax trees",
+    "types",
+    "compilers and interpreters",
+    "memory management",
+    "garbage collection",
+    "language design",
+    "domain-specific languages"
+   ]
+  },
+  {
+   "code": "2013",
+   "title": "Many things at once",
+   "real": "Concurrency and parallelism",
+   "blurb": "Threads, locks and doing work in parallel.",
+   "buildsOn": [
+    "2007"
+   ],
+   "nearby": [],
+   "topics": [
+    "processes and threads",
+    "race conditions",
+    "locks",
+    "message passing",
+    "async code",
+    "parallel algorithms",
+    "GPUs",
+    "deadlock"
+   ]
+  }
+ ]
+}

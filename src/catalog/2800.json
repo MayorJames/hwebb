@@ -1,0 +1,252 @@
+{
+ "family": "2800",
+ "nodes": [
+  {
+   "code": "2801",
+   "title": "How people learn",
+   "real": "Learning science",
+   "blurb": "What research says about how learning works.",
+   "buildsOn": [
+    "005",
+    "707"
+   ],
+   "nearby": [
+    "2403"
+   ],
+   "topics": [
+    "memory and practice",
+    "spaced learning",
+    "feedback",
+    "motivation",
+    "prior knowledge",
+    "attention",
+    "transfer",
+    "myths about learning"
+   ]
+  },
+  {
+   "code": "2802",
+   "title": "Teaching",
+   "real": "Pedagogy",
+   "blurb": "Methods for helping others learn.",
+   "buildsOn": [
+    "2801"
+   ],
+   "nearby": [],
+   "topics": [
+    "explaining",
+    "questioning",
+    "modeling",
+    "guided practice",
+    "discussion",
+    "projects",
+    "differentiation",
+    "classroom management"
+   ]
+  },
+  {
+   "code": "2803",
+   "title": "Making a lesson",
+   "real": "Curriculum and instruction design",
+   "blurb": "Choosing goals, activities and checks.",
+   "buildsOn": [
+    "2802"
+   ],
+   "nearby": [],
+   "topics": [
+    "learning goals",
+    "sequencing",
+    "activities",
+    "materials",
+    "time",
+    "checking understanding",
+    "backward design",
+    "adapting"
+   ]
+  },
+  {
+   "code": "2804",
+   "title": "Checking what was learned",
+   "real": "Assessment",
+   "blurb": "Tests, feedback and what grades mean.",
+   "buildsOn": [
+    "2802"
+   ],
+   "nearby": [],
+   "topics": [
+    "purposes of assessment",
+    "quizzes and tests",
+    "rubrics",
+    "feedback",
+    "grading",
+    "standardized tests",
+    "portfolios",
+    "fairness"
+   ]
+  },
+  {
+   "code": "2805",
+   "title": "Schools and systems",
+   "real": "Education systems",
+   "blurb": "How schooling is organized around the world.",
+   "buildsOn": [
+    "2802"
+   ],
+   "nearby": [],
+   "topics": [
+    "history of schools",
+    "levels of schooling",
+    "public and private",
+    "teachers",
+    "funding",
+    "curricula",
+    "testing and standards",
+    "comparing countries"
+   ]
+  },
+  {
+   "code": "2806",
+   "title": "Learning differences",
+   "real": "Special education and inclusion",
+   "blurb": "Supporting every learner.",
+   "buildsOn": [
+    "2801"
+   ],
+   "nearby": [],
+   "topics": [
+    "kinds of difference",
+    "dyslexia and reading",
+    "ADHD",
+    "autism",
+    "giftedness",
+    "individual plans",
+    "assistive tools",
+    "inclusion"
+   ]
+  },
+  {
+   "code": "2807",
+   "title": "Learning with screens",
+   "real": "Educational technology",
+   "blurb": "Tools, online courses and when tech helps.",
+   "buildsOn": [
+    "2802"
+   ],
+   "nearby": [],
+   "topics": [
+    "learning software",
+    "online courses",
+    "video",
+    "games",
+    "AI tutors",
+    "digital divide",
+    "screen time",
+    "privacy"
+   ]
+  },
+  {
+   "code": "2808",
+   "title": "Early childhood",
+   "real": "Early childhood education",
+   "blurb": "Play, language and the first years of learning.",
+   "buildsOn": [
+    "2801"
+   ],
+   "nearby": [],
+   "topics": [
+    "play",
+    "language",
+    "early math",
+    "social skills",
+    "preschool",
+    "reading readiness",
+    "parents as teachers",
+    "learning outdoors"
+   ]
+  },
+  {
+   "code": "2809",
+   "title": "Learning at any age",
+   "real": "Adult and lifelong learning",
+   "blurb": "Studying after school.",
+   "buildsOn": [
+    "2801"
+   ],
+   "nearby": [],
+   "topics": [
+    "how adults learn",
+    "skills training",
+    "college later in life",
+    "apprenticeships",
+    "self-study",
+    "workplace learning",
+    "learning communities",
+    "career change"
+   ]
+  },
+  {
+   "code": "2810",
+   "title": "Studying well",
+   "real": "Study skills",
+   "blurb": "Reading, notes, memory and exams.",
+   "buildsOn": [
+    "2801"
+   ],
+   "nearby": [
+    "2309"
+   ],
+   "topics": [
+    "planning",
+    "reading actively",
+    "notes",
+    "memory methods",
+    "practice problems",
+    "writing",
+    "test taking",
+    "managing stress"
+   ]
+  },
+  {
+   "code": "2811",
+   "title": "Learning outside school",
+   "real": "Informal learning",
+   "blurb": "Museums, libraries, hobbies and everyday learning.",
+   "buildsOn": [
+    "2801"
+   ],
+   "nearby": [],
+   "topics": [
+    "museums",
+    "libraries",
+    "apprenticeship",
+    "play",
+    "online communities",
+    "mentors",
+    "learning by making",
+    "travel"
+   ]
+  },
+  {
+   "code": "2812",
+   "title": "Who gets to learn",
+   "real": "Education and equity",
+   "blurb": "Access, inequality and what could change it.",
+   "buildsOn": [
+    "2805"
+   ],
+   "nearby": [
+    "3805"
+   ],
+   "topics": [
+    "history of access",
+    "funding gaps",
+    "language and culture",
+    "gender and education",
+    "poverty",
+    "school choice",
+    "global education",
+    "reform"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+[
+ {
+  "id": 0,
+  "name": "Mathematics and logic",
+  "short": "Mathematics and logic",
+  "tiny": "Math",
+  "hue": 212
+ },
+ {
+  "id": 1,
+  "name": "Physics and engineering",
+  "short": "Physics and engineering",
+  "tiny": "Physics",
+  "hue": 22
+ },
+ {
+  "id": 2,
+  "name": "Chemistry, Earth and space",
+  "short": "Chemistry, Earth and space",
+  "tiny": "Earth",
+  "hue": 175
+ },
+ {
+  "id": 3,
+  "name": "Life and health",
+  "short": "Life and health",
+  "tiny": "Life",
+  "hue": 135
+ },
+ {
+  "id": 4,
+  "name": "Computing and information",
+  "short": "Computing",
+  "tiny": "Computing",
+  "hue": 240
+ },
+ {
+  "id": 5,
+  "name": "Mind and knowledge",
+  "short": "Mind and knowledge",
+  "tiny": "Mind",
+  "hue": 270
+ },
+ {
+  "id": 6,
+  "name": "Language and literature",
+  "short": "Language",
+  "tiny": "Language",
+  "hue": 300
+ },
+ {
+  "id": 7,
+  "name": "Society and power",
+  "short": "Society and power",
+  "tiny": "Society",
+  "hue": 0
+ },
+ {
+  "id": 8,
+  "name": "The past",
+  "short": "The past",
+  "tiny": "History",
+  "hue": 50
+ },
+ {
+  "id": 9,
+  "name": "Arts and design",
+  "short": "Arts and design",
+  "tiny": "Arts",
+  "hue": 335
+ },
+ {
+  "id": 10,
+  "name": "Everyday life",
+  "short": "Everyday life",
+  "tiny": "Daily life",
+  "hue": 85
+ }
+]

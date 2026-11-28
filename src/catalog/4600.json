@@ -1,0 +1,213 @@
+{
+ "family": "4600",
+ "nodes": [
+  {
+   "code": "4601",
+   "title": "Africa",
+   "real": "History and culture of Africa",
+   "blurb": "A vast continent, from first humans to today.",
+   "buildsOn": [
+    "305",
+    "003"
+   ],
+   "nearby": [
+    "4311",
+    "3908"
+   ],
+   "topics": [
+    "geography",
+    "early peoples",
+    "kingdoms and empires",
+    "the slave trade",
+    "colonial rule",
+    "independence",
+    "societies and cultures today",
+    "arts and music"
+   ]
+  },
+  {
+   "code": "4602",
+   "title": "The Middle East and North Africa",
+   "real": "History and culture of the Middle East",
+   "blurb": "Crossroads of three continents.",
+   "buildsOn": [
+    "305",
+    "003"
+   ],
+   "nearby": [
+    "3908"
+   ],
+   "topics": [
+    "geography",
+    "ancient civilizations",
+    "the rise of Islam",
+    "empires",
+    "Ottomans",
+    "the modern states",
+    "oil and conflict",
+    "arts and daily life"
+   ]
+  },
+  {
+   "code": "4603",
+   "title": "South Asia",
+   "real": "History and culture of South Asia",
+   "blurb": "India, Pakistan, Bangladesh, Sri Lanka and neighbors.",
+   "buildsOn": [
+    "305",
+    "003"
+   ],
+   "nearby": [
+    "3908"
+   ],
+   "topics": [
+    "geography",
+    "early civilizations",
+    "kingdoms and empires",
+    "the Mughals",
+    "British rule",
+    "independence and partition",
+    "the modern states",
+    "cultures and arts"
+   ]
+  },
+  {
+   "code": "4604",
+   "title": "East Asia",
+   "real": "History and culture of East Asia",
+   "blurb": "China, Korea, Japan and Mongolia.",
+   "buildsOn": [
+    "305",
+    "003"
+   ],
+   "nearby": [
+    "3908"
+   ],
+   "topics": [
+    "geography",
+    "dynasties",
+    "Korea",
+    "Japan",
+    "the Qing",
+    "modernization",
+    "communism and wars",
+    "culture and arts"
+   ]
+  },
+  {
+   "code": "4605",
+   "title": "Southeast Asia and the Pacific",
+   "real": "History and culture of Southeast Asia and Oceania",
+   "blurb": "Islands, kingdoms and seas.",
+   "buildsOn": [
+    "305",
+    "003"
+   ],
+   "nearby": [
+    "3908"
+   ],
+   "topics": [
+    "geography",
+    "early peoples",
+    "kingdoms",
+    "trade",
+    "colonial rule",
+    "independence",
+    "Pacific cultures",
+    "Australia and New Zealand"
+   ]
+  },
+  {
+   "code": "4606",
+   "title": "Europe",
+   "real": "History and culture of Europe",
+   "blurb": "A small continent with a huge past.",
+   "buildsOn": [
+    "305",
+    "003"
+   ],
+   "nearby": [
+    "3908"
+   ],
+   "topics": [
+    "geography",
+    "Greece and Rome",
+    "the Middle Ages",
+    "the early modern period",
+    "revolutions",
+    "world wars",
+    "the European Union",
+    "cultures and languages"
+   ]
+  },
+  {
+   "code": "4607",
+   "title": "North America",
+   "real": "History and culture of North America",
+   "blurb": "Indigenous nations, colonies and the United States and Canada.",
+   "buildsOn": [
+    "305",
+    "003"
+   ],
+   "nearby": [
+    "3908"
+   ],
+   "topics": [
+    "first peoples",
+    "colonial settlement",
+    "independence",
+    "expansion and slavery",
+    "the Civil War",
+    "immigration",
+    "the modern nations",
+    "cultures and arts"
+   ]
+  },
+  {
+   "code": "4608",
+   "title": "Latin America and the Caribbean",
+   "real": "History and culture of Latin America",
+   "blurb": "From the Maya and Inca to modern states.",
+   "buildsOn": [
+    "305",
+    "003"
+   ],
+   "nearby": [
+    "3908"
+   ],
+   "topics": [
+    "geography",
+    "first peoples",
+    "conquest and colonies",
+    "independence",
+    "the Caribbean",
+    "dictatorships and democracy",
+    "economies",
+    "cultures and arts"
+   ]
+  },
+  {
+   "code": "4609",
+   "title": "Russia and Central Asia",
+   "real": "History and culture of Russia and Central Asia",
+   "blurb": "Steppes, tsars and the Soviet Union.",
+   "buildsOn": [
+    "305",
+    "003"
+   ],
+   "nearby": [
+    "3908"
+   ],
+   "topics": [
+    "geography",
+    "early states",
+    "the Mongols",
+    "the tsars",
+    "revolution",
+    "the Soviet Union",
+    "Central Asian republics",
+    "cultures and arts"
+   ]
+  }
+ ]
+}

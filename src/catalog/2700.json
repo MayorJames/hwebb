@@ -1,0 +1,265 @@
+{
+ "family": "2700",
+ "nodes": [
+  {
+   "code": "2701",
+   "title": "What religion is for",
+   "real": "The study of religion",
+   "blurb": "How religion is studied, without taking sides.",
+   "buildsOn": [
+    "001"
+   ],
+   "nearby": [],
+   "topics": [
+    "what religion is",
+    "how it is studied",
+    "belief and practice",
+    "sacred and ordinary",
+    "community",
+    "origins of religion",
+    "the world's traditions",
+    "words and symbols"
+   ]
+  },
+  {
+   "code": "2702",
+   "title": "Stories of gods and heroes",
+   "real": "Mythology",
+   "blurb": "Creation stories, gods and heroes around the world.",
+   "buildsOn": [
+    "2701"
+   ],
+   "nearby": [],
+   "topics": [
+    "what myths do",
+    "creation myths",
+    "flood myths",
+    "gods and goddesses",
+    "heroes and quests",
+    "trickster tales",
+    "myths of death",
+    "myths today"
+   ]
+  },
+  {
+   "code": "2703",
+   "title": "Hinduism",
+   "real": "Hinduism",
+   "blurb": "One of the oldest living traditions, with many forms.",
+   "buildsOn": [
+    "2701"
+   ],
+   "nearby": [],
+   "topics": [
+    "origins",
+    "the Vedas",
+    "gods and goddesses",
+    "dharma and karma",
+    "the Upanishads",
+    "yoga",
+    "festivals",
+    "Hinduism today"
+   ]
+  },
+  {
+   "code": "2704",
+   "title": "Buddhism",
+   "real": "Buddhism",
+   "blurb": "The path taught by the Buddha, and its schools.",
+   "buildsOn": [
+    "2701"
+   ],
+   "nearby": [],
+   "topics": [
+    "the Buddha's life",
+    "the Four Noble Truths",
+    "the Eightfold Path",
+    "schools",
+    "meditation",
+    "monastic life",
+    "spread across Asia",
+    "Buddhism today"
+   ]
+  },
+  {
+   "code": "2705",
+   "title": "Judaism",
+   "real": "Judaism",
+   "blurb": "The Hebrew Bible, the law and a long history.",
+   "buildsOn": [
+    "2701"
+   ],
+   "nearby": [],
+   "topics": [
+    "the Hebrew Bible",
+    "covenant and law",
+    "the Talmud",
+    "holidays and the Sabbath",
+    "the diaspora",
+    "movements",
+    "the Holocaust and Israel",
+    "Judaism today"
+   ]
+  },
+  {
+   "code": "2706",
+   "title": "Christianity",
+   "real": "Christianity",
+   "blurb": "The life and teaching of Jesus, and a worldwide faith.",
+   "buildsOn": [
+    "2701"
+   ],
+   "nearby": [],
+   "topics": [
+    "Jesus",
+    "the Bible",
+    "the early church",
+    "Catholic, Orthodox and Protestant",
+    "worship",
+    "saints and monks",
+    "Christianity and society",
+    "Christianity today"
+   ]
+  },
+  {
+   "code": "2707",
+   "title": "Islam",
+   "real": "Islam",
+   "blurb": "The Quran, the Prophet and the five pillars.",
+   "buildsOn": [
+    "2701"
+   ],
+   "nearby": [],
+   "topics": [
+    "Muhammad",
+    "the Quran",
+    "the five pillars",
+    "Sunni and Shia",
+    "law and scholars",
+    "Sufism",
+    "spread and culture",
+    "Islam today"
+   ]
+  },
+  {
+   "code": "2708",
+   "title": "Chinese traditions",
+   "real": "Confucianism, Daoism and folk religion",
+   "blurb": "Ways of living and ritual in China.",
+   "buildsOn": [
+    "2701"
+   ],
+   "nearby": [],
+   "topics": [
+    "Confucius",
+    "the Analects",
+    "Daoism",
+    "the Dao De Jing",
+    "ancestor honoring",
+    "temples",
+    "Chinese Buddhism",
+    "modern practice"
+   ]
+  },
+  {
+   "code": "2709",
+   "title": "Sikhism, Jainism and other traditions",
+   "real": "Sikhism, Jainism, Shinto and others",
+   "blurb": "Smaller faiths with big ideas.",
+   "buildsOn": [
+    "2701"
+   ],
+   "nearby": [],
+   "topics": [
+    "Sikhism",
+    "Jainism",
+    "Shinto",
+    "Zoroastrianism",
+    "the Baha'i faith",
+    "Rastafari",
+    "new religious movements",
+    "how traditions mix"
+   ]
+  },
+  {
+   "code": "2710",
+   "title": "Indigenous and folk traditions",
+   "real": "Indigenous and folk religion",
+   "blurb": "Faith tied to land, ancestors and community.",
+   "buildsOn": [
+    "2701"
+   ],
+   "nearby": [],
+   "topics": [
+    "oral traditions",
+    "sacred places",
+    "spirits and ancestors",
+    "ceremony",
+    "healing",
+    "African traditions",
+    "Native American traditions",
+    "Pacific traditions"
+   ]
+  },
+  {
+   "code": "2711",
+   "title": "Doubt and unbelief",
+   "real": "Atheism, agnosticism and secular humanism",
+   "blurb": "Ways of living without religion.",
+   "buildsOn": [
+    "2701"
+   ],
+   "nearby": [],
+   "topics": [
+    "arguments for and against god",
+    "agnosticism",
+    "secularism",
+    "humanism",
+    "ethics without religion",
+    "freethought history",
+    "the nonreligious today",
+    "interfaith dialogue"
+   ]
+  },
+  {
+   "code": "2712",
+   "title": "How religion is practiced",
+   "real": "Ritual, prayer and pilgrimage",
+   "blurb": "What people do: worship, festivals and holy journeys.",
+   "buildsOn": [
+    "2701"
+   ],
+   "nearby": [],
+   "topics": [
+    "prayer",
+    "ritual",
+    "sacred texts",
+    "holy days",
+    "pilgrimage",
+    "food rules",
+    "birth and death rites",
+    "clothing and symbols"
+   ]
+  },
+  {
+   "code": "2713",
+   "title": "Religion in the modern world",
+   "real": "Religion, politics and science",
+   "blurb": "Faith, state and knowledge today.",
+   "buildsOn": [
+    "2701"
+   ],
+   "nearby": [],
+   "topics": [
+    "church and state",
+    "religious freedom",
+    "fundamentalism",
+    "religion and science",
+    "secularization",
+    "religion and violence",
+    "migration and faith",
+    "religion and media"
+   ]
+  }
+ ]
+}

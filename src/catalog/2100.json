@@ -1,0 +1,218 @@
+{
+ "family": "2100",
+ "nodes": [
+  {
+   "code": "2101",
+   "title": "Inside the box",
+   "real": "Computer architecture",
+   "blurb": "Processors, memory and how instructions run.",
+   "buildsOn": [
+    "611"
+   ],
+   "nearby": [
+    "819"
+   ],
+   "topics": [
+    "bits and bytes",
+    "logic gates",
+    "the CPU",
+    "instructions",
+    "memory hierarchy",
+    "caches",
+    "pipelines",
+    "GPUs and accelerators"
+   ]
+  },
+  {
+   "code": "2102",
+   "title": "The program that runs programs",
+   "real": "Operating systems",
+   "blurb": "Processes, files and sharing one machine between many tasks.",
+   "buildsOn": [
+    "2101"
+   ],
+   "nearby": [
+    "2004"
+   ],
+   "topics": [
+    "what an OS does",
+    "processes",
+    "scheduling",
+    "memory",
+    "files",
+    "devices and drivers",
+    "users and permissions",
+    "virtual machines"
+   ]
+  },
+  {
+   "code": "2103",
+   "title": "Storing bits",
+   "real": "Memory and storage",
+   "blurb": "From transistors to disks to the cloud.",
+   "buildsOn": [
+    "2101"
+   ],
+   "nearby": [],
+   "topics": [
+    "RAM",
+    "flash",
+    "hard disks",
+    "file systems",
+    "compression",
+    "RAID and backup",
+    "encoding",
+    "data on the move"
+   ]
+  },
+  {
+   "code": "2104",
+   "title": "Computers talking",
+   "real": "Computer networks",
+   "blurb": "How machines send messages to each other.",
+   "buildsOn": [
+    "2102"
+   ],
+   "nearby": [
+    "816"
+   ],
+   "topics": [
+    "links and signals",
+    "packets",
+    "addresses",
+    "routing",
+    "TCP and reliability",
+    "Wi-Fi",
+    "Ethernet",
+    "network performance"
+   ]
+  },
+  {
+   "code": "2105",
+   "title": "The Internet and the web",
+   "real": "Internet and the web",
+   "blurb": "How a page gets to your screen.",
+   "buildsOn": [
+    "2104"
+   ],
+   "nearby": [],
+   "topics": [
+    "the history",
+    "DNS",
+    "HTTP",
+    "the web",
+    "browsers",
+    "servers and CDNs",
+    "email",
+    "standards and governance"
+   ]
+  },
+  {
+   "code": "2106",
+   "title": "Keeping secrets and checking identity",
+   "real": "Cryptography in practice",
+   "blurb": "Encryption, signatures and passwords.",
+   "buildsOn": [
+    "2105",
+    "609",
+    "012"
+   ],
+   "nearby": [],
+   "topics": [
+    "symmetric encryption",
+    "public keys",
+    "hashing",
+    "digital signatures",
+    "certificates and HTTPS",
+    "passwords",
+    "two-factor",
+    "blockchain"
+   ]
+  },
+  {
+   "code": "2107",
+   "title": "Programs in the cloud",
+   "real": "Cloud and distributed systems",
+   "blurb": "Many computers acting as one.",
+   "buildsOn": [
+    "2105"
+   ],
+   "nearby": [
+    "2013"
+   ],
+   "topics": [
+    "data centers",
+    "virtualization",
+    "containers",
+    "scaling",
+    "replication",
+    "consensus",
+    "failures",
+    "costs"
+   ]
+  },
+  {
+   "code": "2108",
+   "title": "Small computers everywhere",
+   "real": "Embedded systems and the Internet of Things",
+   "blurb": "Chips inside cars, thermostats and toys.",
+   "buildsOn": [
+    "2101"
+   ],
+   "nearby": [
+    "1106"
+   ],
+   "topics": [
+    "microcontrollers",
+    "sensors",
+    "real-time systems",
+    "low power",
+    "wireless",
+    "smart homes",
+    "updates",
+    "safety"
+   ]
+  },
+  {
+   "code": "2109",
+   "title": "Pictures from numbers",
+   "real": "Computer graphics",
+   "blurb": "How a screen draws a world.",
+   "buildsOn": [
+    "2101",
+    "305"
+   ],
+   "nearby": [],
+   "topics": [
+    "pixels",
+    "vectors",
+    "3D models",
+    "rendering",
+    "light and shadow",
+    "textures",
+    "animation",
+    "game engines"
+   ]
+  },
+  {
+   "code": "2110",
+   "title": "Hackers and defenders",
+   "real": "Cybersecurity",
+   "blurb": "How systems get attacked, and how they're protected.",
+   "buildsOn": [
+    "2106"
+   ],
+   "nearby": [],
+   "topics": [
+    "threats",
+    "malware",
+    "phishing",
+    "software flaws",
+    "networks and firewalls",
+    "authentication",
+    "incident response",
+    "privacy"
+   ]
+  }
+ ]
+}

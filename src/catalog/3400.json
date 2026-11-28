@@ -1,0 +1,300 @@
+{
+ "family": "3400",
+ "nodes": [
+  {
+   "code": "3401",
+   "title": "How a business works",
+   "real": "Business basics",
+   "blurb": "Customers, costs and what makes a company tick.",
+   "buildsOn": [
+    "111",
+    "005"
+   ],
+   "nearby": [
+    "3304"
+   ],
+   "topics": [
+    "what a business is",
+    "customers",
+    "products and prices",
+    "costs and revenue",
+    "ownership",
+    "the business plan",
+    "competition",
+    "stakeholders"
+   ]
+  },
+  {
+   "code": "3402",
+   "title": "Keeping the books",
+   "real": "Accounting",
+   "blurb": "Recording and reading a company's money.",
+   "buildsOn": [
+    "111",
+    "3401"
+   ],
+   "nearby": [],
+   "topics": [
+    "double-entry",
+    "the balance sheet",
+    "income statement",
+    "cash flow",
+    "costs",
+    "budgeting",
+    "auditing",
+    "reading financial statements"
+   ]
+  },
+  {
+   "code": "3403",
+   "title": "Money for companies",
+   "real": "Corporate finance",
+   "blurb": "Raising money, investing it and valuing a firm.",
+   "buildsOn": [
+    "3402",
+    "111"
+   ],
+   "nearby": [],
+   "topics": [
+    "financing choices",
+    "debt and equity",
+    "time value of money",
+    "valuing projects",
+    "risk and return",
+    "stock markets",
+    "mergers",
+    "dividends"
+   ]
+  },
+  {
+   "code": "3404",
+   "title": "Finding customers",
+   "real": "Marketing",
+   "blurb": "Understanding what people want and telling them about it.",
+   "buildsOn": [
+    "3401"
+   ],
+   "nearby": [
+    "2409"
+   ],
+   "topics": [
+    "customers and segments",
+    "research",
+    "product",
+    "price",
+    "place",
+    "promotion",
+    "brands",
+    "digital marketing"
+   ]
+  },
+  {
+   "code": "3405",
+   "title": "Making and delivering",
+   "real": "Operations and supply chains",
+   "blurb": "Getting things made and to the customer.",
+   "buildsOn": [
+    "3401"
+   ],
+   "nearby": [
+    "1108"
+   ],
+   "topics": [
+    "processes",
+    "capacity",
+    "quality",
+    "inventory",
+    "logistics",
+    "suppliers",
+    "lean methods",
+    "services"
+   ]
+  },
+  {
+   "code": "3406",
+   "title": "Starting something",
+   "real": "Entrepreneurship",
+   "blurb": "Turning an idea into a business.",
+   "buildsOn": [
+    "3401"
+   ],
+   "nearby": [],
+   "topics": [
+    "ideas and problems",
+    "testing demand",
+    "business models",
+    "funding",
+    "the first customers",
+    "hiring",
+    "failing and pivoting",
+    "scaling"
+   ]
+  },
+  {
+   "code": "3407",
+   "title": "Leading people",
+   "real": "Management and leadership",
+   "blurb": "Getting work done through others.",
+   "buildsOn": [
+    "3401"
+   ],
+   "nearby": [
+    "2409"
+   ],
+   "topics": [
+    "what managers do",
+    "leading teams",
+    "motivation",
+    "delegating",
+    "feedback",
+    "decision-making",
+    "culture",
+    "leading change"
+   ]
+  },
+  {
+   "code": "3408",
+   "title": "Hiring and teams",
+   "real": "Human resources",
+   "blurb": "Finding, paying and growing people.",
+   "buildsOn": [
+    "3407"
+   ],
+   "nearby": [],
+   "topics": [
+    "hiring",
+    "interviewing",
+    "onboarding",
+    "pay and benefits",
+    "reviews",
+    "training",
+    "fairness at work",
+    "letting people go"
+   ]
+  },
+  {
+   "code": "3409",
+   "title": "Strategy",
+   "real": "Business strategy",
+   "blurb": "Where to compete and how to win.",
+   "buildsOn": [
+    "3401",
+    "3404"
+   ],
+   "nearby": [],
+   "topics": [
+    "goals",
+    "competitors",
+    "advantage",
+    "positioning",
+    "costs versus difference",
+    "growth",
+    "partnerships",
+    "reading a market"
+   ]
+  },
+  {
+   "code": "3410",
+   "title": "Business and the law",
+   "real": "Business law and contracts",
+   "blurb": "The rules a company works under.",
+   "buildsOn": [
+    "3401"
+   ],
+   "nearby": [
+    "3601"
+   ],
+   "topics": [
+    "business forms",
+    "contracts",
+    "employment law",
+    "property and IP",
+    "liability",
+    "regulation",
+    "taxes",
+    "ethics"
+   ]
+  },
+  {
+   "code": "3411",
+   "title": "Projects that finish",
+   "real": "Project management",
+   "blurb": "Planning and finishing work on time.",
+   "buildsOn": [
+    "3407"
+   ],
+   "nearby": [],
+   "topics": [
+    "scope",
+    "schedules",
+    "budgets",
+    "risks",
+    "teams",
+    "agile methods",
+    "communicating",
+    "reviewing"
+   ]
+  },
+  {
+   "code": "3412",
+   "title": "Data for decisions",
+   "real": "Business analytics",
+   "blurb": "Using numbers to run a business better.",
+   "buildsOn": [
+    "3401",
+    "708"
+   ],
+   "nearby": [],
+   "topics": [
+    "metrics",
+    "dashboards",
+    "forecasting",
+    "A/B tests",
+    "customer analytics",
+    "pricing",
+    "experiments",
+    "telling the story"
+   ]
+  },
+  {
+   "code": "3413",
+   "title": "Selling and negotiating",
+   "real": "Sales and negotiation",
+   "blurb": "Finding common ground and closing a deal.",
+   "buildsOn": [
+    "3404"
+   ],
+   "nearby": [],
+   "topics": [
+    "listening to customers",
+    "presenting",
+    "objections",
+    "price",
+    "negotiation",
+    "relationships",
+    "ethics",
+    "follow-up"
+   ]
+  },
+  {
+   "code": "3414",
+   "title": "Nonprofits and social enterprise",
+   "real": "Nonprofit management",
+   "blurb": "Organizations that work for a mission.",
+   "buildsOn": [
+    "3407"
+   ],
+   "nearby": [],
+   "topics": [
+    "mission",
+    "funding",
+    "boards",
+    "volunteers",
+    "fundraising",
+    "measuring impact",
+    "social enterprise",
+    "partnerships"
+   ]
+  }
+ ]
+}
