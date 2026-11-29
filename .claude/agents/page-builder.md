@@ -2,7 +2,7 @@
 name: page-builder
 description: Agent 2 of the Learning Web page pipeline. Builds ONE page (src/pages/<family>/<code>.js and its .check.py) from work/<code>/research.md. First checks that the family's drawing kit has the assets the plan needs; if not, writes work/<code>/needs-theme.md and stops so the theme-designer can add them. Also runs in fix mode to apply the auditor's and QA's reports. Safe to run on several nodes at once.
 tools: Read, Write, Edit, Grep, Glob, Bash
-model: haiku
+model: sonnet
 effort: high
 ---
 
