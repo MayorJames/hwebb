@@ -1,6 +1,6 @@
 # Learning Web
 
-A map of what people learn (11 realms, 59 families, 757 themes, from counting to quantum physics, chemistry, history, music and cooking). Built nodes open as scrolling, animated lessons in a blueprint / *Thing Explainer* style; the rest show a brief. 58 pages exist, all in families 0–9 (`python tools/pipeline.py reviews` lists them).
+A map of what people learn (11 realms, 59 families, 757 themes, from counting to quantum physics, chemistry, history, music and cooking). Built nodes open as scrolling, animated lessons in a blueprint / *Thing Explainer* style; the rest show a brief. 62 pages exist: families 0–9, plus the first tours of families 27, 32 and 42 (2701, 3201, 4201) (`python tools/pipeline.py reviews` lists them).
 
 ## Where things are
 

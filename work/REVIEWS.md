@@ -6,12 +6,15 @@ What each built page has and has not been reviewed for, and how many times. Gene
 - **owed** = reviews still needed: an audit or QA whose last result was not a pass, or that never ran, and a copy edit that never ran.
 - Pages marked *live (pre-pipeline)* were built with their own answer checks and hand screenshot review, and have had no independent agent review unless a number shows below.
 
-**59 built pages. 59 are owed at least one review. 4 have had an audit, 1 a QA pass, 0 a copy edit.**
+**62 built pages. 62 are owed at least one review. 6 have had an audit, 4 a QA pass, 2 a copy edit.**
 
 | Page | Title | Published | Builds | Fix passes | Audits | QA | Copy edits | State | Owed |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 008 | How big, how long, how heavy | no | 1 | 1 | 1 (fix) | 1 (fix) | 0 | deferred | audit, qa, copy |
 | 111 | Prices and interest | no | 1 | 0 | 0 | 0 | 0 | held | audit, qa, copy |
+| 2701 | What religion is for | yes | 1 | 1 | 1 (fix) | 3 (fix) | 1 | published | audit, qa |
+| 3201 | How to learn a language | yes | 1 | 1 | 1 (fix) | 3 (fix) | 1 | published | audit, qa |
+| 4201 | What happened, and how do we know | yes | 1 | 1 | 0 | 3 (fix) | 0 | published unreviewed | audit, qa, copy |
 | 001 | Marks that stand for things | yes | 0 | 0 | 0 | 0 | 0 | live (pre-pipeline) | audit, qa, copy |
 | 002 | How many? | yes | 0 | 0 | 0 | 0 | 0 | live (pre-pipeline) | audit, qa, copy |
 | 003 | A line of numbers | yes | 0 | 0 | 0 | 0 | 0 | live (pre-pipeline) | audit, qa, copy |

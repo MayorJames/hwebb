@@ -27,7 +27,7 @@ const gN = () => (typeof NODES !== 'undefined' ? NODES : []), gB = () => (typeof
 function nodeLink(code) {
   const n = gN().find(r => r[0] === code); if (!n) return '';
   const v = gB()[code];
-  const hue = gC()[+code[0]]?.[2] ?? 205;
+  const hue = gC()[Math.floor(+code.split(".")[0] / 100)]?.[2] ?? 205;
   const inner = `<i style="background:hsl(${hue} 70% 60%)"></i>${code} ${esc(n[1])}`;
   if (!v) return `<span class="nchip plan" title="Planned">${inner}</span>`;
   return `<a class="nchip" href="#node-${code}" data-open="${code}">${inner}</a>`;
@@ -40,7 +40,7 @@ function insideList(code) {
 }
 
 function buildPage(P) {
-  const cls = gC()[+P.code[0]] || ['000', '', 205, ''];
+  const cls = gC()[Math.floor(+P.code.split(".")[0] / 100)] || ['000', '', 205, ''];
   root.style.setProperty('--hue', cls[2]);
   document.title = `${P.code} ${P.title} · Learning Web`;
   const firstGuess = P.cards.findIndex(k => k[6]);
@@ -96,6 +96,11 @@ function initEngine(PG) {
     sg.forEach((s, i) => { s.hold = i === 0 ? 0 : s.s + (s.e - s.s) * CA; });
     return {el, Ls: null, stage: el.querySelector('.stage'), cards, sheets, seg: sg, total, guessIdx: cards.map((c, i) => c.dataset.guess ? i : -1).filter(i => i >= 0)};
   });
+  /* scroll cue: mark a card while text is hidden past its top or bottom edge (16 px slack, so padding and the pin tab do not count) */
+  const cue = c => { const max = c.scrollHeight - c.clientHeight, more = max > 16; c.classList.toggle('more-below', more && c.scrollTop < max - 16); c.classList.toggle('more-above', more && c.scrollTop > 16); };
+  pairs.forEach(P => P.cards.forEach(c => { c.addEventListener('scroll', () => cue(c), {passive: true}); new MutationObserver(() => cue(c)).observe(c, {childList: true, subtree: true, attributes: true, attributeFilter: ['hidden', 'disabled']}); cue(c); }));
+  const cueAll = () => pairs.forEach(P => P.cards.forEach(cue));
+  addEventListener('resize', cueAll); addEventListener('load', cueAll); setTimeout(cueAll, 400);
   const lockedBy = (P, i) => { for (const g of P.guessIdx) if (g < i && !guesses[P.cards[g].dataset.guess]) return g; return -1; };
   const resetKeys = () => pairs.forEach(P => Object.values(P.sheets).forEach(s => s.key = ''));
   function drawSheet(P, scene, step, p) {
@@ -106,7 +111,13 @@ function initEngine(PG) {
     if (sh.key === key) return; sh.key = key;
     const out = SCENES[scene](W, H, step, p, guesses);
     sh.svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
-    sh.svg.innerHTML = out.svg; sh.read.innerHTML = out.read; sh.svg.setAttribute('aria-label', out.label);
+    /* every sheet is its own <svg> in one document, and url(#id) resolves to the FIRST element with that id, which may sit on a hidden sheet.
+       So give each id a per-sheet suffix (patterns, gradients, clips) and rewrite its references. */
+    const suf = '-' + String(scene).replace(/[^\w-]/g, '');
+    let svg = out.svg;
+    const ids = [...new Set([...svg.matchAll(/\sid="([^"]+)"/g)].map(m => m[1]))];
+    for (const id of ids) svg = svg.split(`id="${id}"`).join(`id="${id}${suf}"`).split(`url(#${id})`).join(`url(#${id}${suf})`).split(`href="#${id}"`).join(`href="#${id}${suf}"`);
+    sh.svg.innerHTML = svg; sh.read.innerHTML = out.read; sh.svg.setAttribute('aria-label', out.label);
   }
   let needMore = false, pending = false;
   function updatePair(P) {
@@ -208,8 +219,8 @@ function initEngine(PG) {
       lock.hidden = true; redo.hidden = false; fb.className = 'fb gfb ' + (ok ? 'ok' : 'no'); fb.textContent = ok ? card.dataset.ok : card.dataset.no;
     };
     gb.forEach(b => b.addEventListener('click', () => { pick = b.dataset.g; gb.forEach(x => x.setAttribute('aria-pressed', x === b)); lock.disabled = false; }));
-    lock.addEventListener('click', () => { if (!pick) return; guesses[id] = pick; store.set('cs-g-' + id, pick); show(); resetKeys(); frame(); });
-    redo.addEventListener('click', () => { delete guesses[id]; store.set('cs-g-' + id, ''); pick = null; gb.forEach(x => { x.disabled = false; x.setAttribute('aria-pressed', 'false'); }); lock.hidden = false; lock.disabled = true; redo.hidden = true; fb.textContent = ''; resetKeys(); frame(); });
+    lock.addEventListener('click', () => { if (!pick) return; guesses[id] = pick; store.set('cs-g-' + id, pick); show(); resetKeys(); frame(); const d = fb.getBoundingClientRect().bottom - card.getBoundingClientRect().bottom; if (d > -10) card.scrollTop += d + 14; /* bring the explanation into the card's window (the card scrolls, the page does not) */ });
+    redo.addEventListener('click', () => { delete guesses[id]; store.set('cs-g-' + id, ''); pick = null; gb.forEach(x => { x.disabled = false; x.setAttribute('aria-pressed', 'false'); }); lock.hidden = false; lock.disabled = true; redo.hidden = true; fb.textContent = ''; card.scrollTop = 0; resetKeys(); frame(); });
     const saved = store.get('cs-g-' + id); if (saved) { guesses[id] = saved; show(); }
   });
   pairs.forEach(P => P.cards.forEach((c, j) => {

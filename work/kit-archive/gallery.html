@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Archive kit gallery</title>
+<style>
+:root{--bg:#10365f;--sheet:#123d6b;--ink:#e8f2ff;--quiet:#a9c4e4;--line:rgba(200,225,255,.55);--grid:rgba(190,220,255,.07);--grid2:rgba(190,220,255,.14);--rate:#8fd3ff;--amt:#ff9a6b;--card:rgba(13,46,82,.95);--ok:#9be3a8;--no:#ffb3a1;--red:#ff7a7a;--yel:#ffd166;--grn:#9be3a8;--wood:#c9a37a;color-scheme:dark}
+[data-sheet=paper]{--bg:#f3eee1;--sheet:#f7f3e8;--ink:#14365f;--quiet:#4f6788;--line:rgba(20,54,95,.5);--grid:rgba(22,58,107,.06);--grid2:rgba(22,58,107,.12);--rate:#1f6fc0;--amt:#d4502a;--card:rgba(250,247,238,.97);--ok:#1f7a3a;--no:#b03a1e;--red:#c0392b;--yel:#b07d00;--grn:#1f7a3a;--wood:#8a5a2b;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,sans-serif;background:#222;color:#ddd}
+h2{font:600 15px system-ui,sans-serif;margin:18px 10px 6px;color:#eee}
+section{background:var(--bg);color:var(--ink);padding:8px 8px 14px}
+.grid{display:grid;grid-template-columns:1fr;gap:10px}
+@media (min-width:800px){.grid{grid-template-columns:1fr 1fr 1fr}}
+figure{margin:0;background:var(--sheet);border:1px solid var(--grid2);border-radius:6px;padding:6px}
+figure svg{display:block;width:100%;height:auto;overflow:visible}
+figcaption{font:12px system-ui,sans-serif;color:var(--quiet);padding:2px 2px 0}
+</style>
+</head>
+<body>
+<!-- engine helpers: copied from src/page/engine.js (the minimal set the kit uses) -->
+<script>
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const ease = p => { p = clamp(p); return p * p * (3 - 2 * p); };
+const lerp = (a, b, t) => a + (b - a) * t;
+const fmt = (x, d = 2) => String(Math.round(x * 10 ** d) / 10 ** d);
+const f1 = v => (+v).toFixed(1);
+function txt(x, y, s, o = {}) {
+  const a = o.anchor ? ` text-anchor="${o.anchor}"` : '', w = o.weight ? ` font-weight="${o.weight}"` : '', op = o.op != null ? ` opacity="${(+o.op).toFixed(2)}"` : '';
+  return `<text x="${f1(x)}" y="${f1(y)}" font-size="${o.size || 14}" fill="${o.fill || 'var(--ink)'}"${a}${w}${op}>${s}</text>`;
+}
+const cell = (l, v, on) => `<div class="${on ? 'on' : ''}"><span>${l}</span><b>${v}</b></div>`;
+const seg = (x1, y1, x2, y2, c = 'var(--ink)', w = 1.5, d = '', op = 1) => `<line x1="${f1(x1)}" y1="${f1(y1)}" x2="${f1(x2)}" y2="${f1(y2)}" stroke="${c}" stroke-width="${w}"${d ? ` stroke-dasharray="${d}"` : ''}${op < 1 ? ` opacity="${op.toFixed(2)}"` : ''}/>`;
+const dot = (x, y, c = 'var(--amt)', r = 5) => `<circle cx="${f1(x)}" cy="${f1(y)}" r="${r}" fill="${c}"/>`;
+</script>
+<script src="../../src/kits/archive.js"></script>
+<script>
+/* every piece once at default arguments, then a few option variants */
+const PIECES = [
+  ['table (default)', () => AR.table(20, 70, 200)],
+  ['box (default, lid open)', () => AR.box(40, 40, 160, 110)],
+  ['box (lid shut)', () => AR.box(40, 50, 160, 110, {lid: 0})],
+  ['letter (default)', () => AR.letter(30, 16, 180, 140)],
+  ['letter (date, tear, tilt)', () => AR.letter(30, 16, 180, 140, {date: '4 May 1832', tear: true, rot: -4, lines: 4})],
+  ['back (default)', () => AR.back(30, 16, 180, 140)],
+  ['back (note, stamp)', () => AR.back(30, 16, 180, 140, {note: 'Read 12 May\nfiled by hand', stamp: 'FILED'})],
+  ['lamp (default, on)', () => AR.lamp(120, 160, 140)],
+  ['lamp (off)', () => AR.lamp(120, 160, 140, false)],
+  ['glass (default)', () => AR.glass(120, 92, 50)],
+  ['glass (handle down-right)', () => AR.glass(120, 92, 50, Math.PI / 4)],
+  ['tracing (default)', () => AR.tracing(40, 26, 160, 120)],
+  ['tracing over letter, two copies', () => AR.letter(30, 20, 150, 120, {sign: false}) + AR.tracing(30, 20, 150, 120, {dx: 10, op: .8})],
+  ['volume (default, shut)', () => AR.volume(70, 30, 110, 120)],
+  ['volume (open, date)', () => AR.volume(50, 30, 150, 120, {open: true, date: '1 May'})],
+  ['page (default)', () => AR.page(30, 16, 180, 140)],
+  ['page (date)', () => AR.page(30, 16, 180, 140, {date: '1 May 1851'})],
+  ['strip (default, no ticks)', () => AR.strip(20, 280, 60, [])],
+  ['strip (dated ticks)', () => AR.strip(20, 280, 80, [
+      {t: -431, label: '431 BCE'}, {t: 79, label: '79 CE'}, {t: 104, about: true, label: '104 CE'},
+      {t: 1508, label: '1508'}, {t: 1824}, {t: 2018, hi: true}], {range: [-450, 2030]})],
+  ['wallscale (default, no marks)', () => AR.wallscale(60, 160, 20, [])],
+  ['wallscale (two marks)', () => AR.wallscale(60, 160, 20, [{m: 3, tag: '(a)'}, {m: 6, tag: '(b)', dash: true, unknown: true}], {max: 7})]
+];
+function render(sheetEl, prefix) {
+  const grid = document.createElement('div');
+  grid.className = 'grid';
+  PIECES.forEach(([name, fn]) => {
+    const fig = document.createElement('figure');
+    let body = fn();
+    if (prefix) body = body.replace(/arhatch/g, prefix);
+    fig.innerHTML = `<svg viewBox="0 0 300 190" preserveAspectRatio="xMidYMid meet">${AR.HATCH.replace(/arhatch/g, prefix || 'arhatch')}${body}</svg><figcaption>${name}</figcaption>`;
+    grid.appendChild(fig);
+  });
+  sheetEl.appendChild(grid);
+}
+document.addEventListener('DOMContentLoaded', () => {
+  render(document.getElementById('blue'), '');
+  render(document.getElementById('paper'), 'arhatchp');
+});
+</script>
+<h2>Blueprint sheet</h2>
+<section id="blue" data-sheet="blue"></section>
+<h2>Paper sheet</h2>
+<section id="paper" data-sheet="paper"></section>
+</body>
+</html>

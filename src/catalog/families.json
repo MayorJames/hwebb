@@ -275,7 +275,7 @@
   "short": "Religion",
   "theme": "The Temple Steps",
   "hue": 283,
-  "kit": null,
+  "kit": "steps",
   "tiny": "Religion",
   "realm": 5
  },
@@ -325,7 +325,7 @@
   "short": "World languages",
   "theme": "The Phrasebook",
   "hue": 322,
-  "kit": null,
+  "kit": "phrasebook",
   "tiny": "Languages",
   "realm": 6
  },
@@ -425,7 +425,7 @@
   "short": "Doing history",
   "theme": "The Archive",
   "hue": 28,
-  "kit": null,
+  "kit": "archive",
   "tiny": "Method",
   "realm": 8
  },

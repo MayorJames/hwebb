@@ -52,7 +52,7 @@ button:disabled{opacity:.45;cursor:not-allowed}
 .snap{position:absolute;left:0;height:1px;width:1px;scroll-snap-align:start}
 .stage{position:sticky;top:0;height:100svh;display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:32px;padding:20px 72px 20px max(5vw,16px);overflow:hidden}
 .cards{position:relative}
-.card{position:absolute;left:0;right:0;top:11svh;max-width:33rem;background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:18px 20px;will-change:transform;max-height:calc(100svh - 14svh - 20px);overflow:auto}
+.card{position:absolute;left:0;right:0;top:11svh;max-width:33rem;background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:18px 20px;will-change:transform;max-height:calc(100svh - 14svh - 20px);overflow:auto;overflow-x:hidden}
 .card.bound{border-color:var(--amt)}
 .card .pin{position:absolute;right:-9px;top:44px;width:16px;height:16px;transform:rotate(45deg);background:var(--card);border-top:1.5px solid var(--amt);border-right:1.5px solid var(--amt);opacity:0}
 .card.locked .body{display:none}
@@ -123,3 +123,7 @@ a.nchip:hover{border-color:var(--ink)}
 .src li{margin-bottom:6px}
 .howto{border-left:3px solid var(--fam);padding-left:12px}
 @media(max-width:520px){.read b{white-space:normal;font-size:14px;line-height:1.2}.read span{font-size:12px;line-height:1.2;display:block}}
+/* scroll cue: engine.js sets .more-below / .more-above on a card only while text is hidden past that edge */
+.card.more-below{box-shadow:inset 0 -14px 10px -10px color-mix(in srgb,var(--amt) 55%,transparent)}
+.card.more-above{box-shadow:inset 0 14px 10px -10px color-mix(in srgb,var(--amt) 55%,transparent)}
+.card.more-above.more-below{box-shadow:inset 0 -14px 10px -10px color-mix(in srgb,var(--amt) 55%,transparent),inset 0 14px 10px -10px color-mix(in srgb,var(--amt) 55%,transparent)}
